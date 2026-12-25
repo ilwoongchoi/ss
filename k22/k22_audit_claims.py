@@ -1,0 +1,86 @@
+# -*- coding: utf-8 -*-
+"""K22 문서가 주장하는 수치를 표에서 다시 계산해 대조한다. 불일치만 보고.
+산출: K22_CLAIM_CHECK.md
+"""
+import csv, collections, re
+
+rows=list(csv.DictReader(open('K22_MASTER_FULL_128.csv',encoding='utf-8')))
+H=list(rows[0].keys())
+ok, bad = [], []
+def chk(name, got, want):
+    (ok if got==want else bad).append((name, got, want))
+
+chk('행 수', len(rows), 128)
+chk('열 수', len(H), 62)
+chk('슬롯 1..128 유일', sorted(int(r['슬롯']) for r in rows)==list(range(1,129)), True)
+chk('K22 유일', len({r['K22'] for r in rows}), 128)
+chk('원소 유일', len({r['원소'] for r in rows}), 128)
+chk('암석 유일', len({r['암석'] for r in rows}), 128)
+chk('토양 유일', len({r['토양(L4)'] for r in rows}), 128)
+chk('나라 유일', len({r['나라'] for r in rows}), 128)
+chk('시간 유일', len({r['시간'] for r in rows}), 120)
+chk('시간×랩 유일', len({(r['시간'],r['랩']) for r in rows}), 128)
+
+v=collections.Counter(r['벡터구분'] for r in rows)
+chk('15벡터 행', v['15벡터'], 109); chk('비벡터 행', v['비벡터'], 19)
+fam=collections.Counter(r['벡터계열'] for r in rows if r['벡터구분']=='15벡터')
+chk('계열 R1b', fam['R1b'], 32); chk('계열 R1a-I1', fam['R1a-I1'], 27)
+chk('계열 J1-J2', fam['J1-J2'], 39); chk('계열 E1b1b-G2a', fam['E1b1b-G2a'], 11)
+chk('벡터그룹 15', len({r['벡터그룹'] for r in rows if r['벡터구분']=='15벡터'}), 15)
+nv=collections.Counter(r['벡터태그'].strip().lower() for r in rows if r['벡터구분']=='비벡터')
+chk('비벡터 women', nv['women']+nv['woman'], 8)
+chk('비벡터 subsaharan', nv['subsaharan'], 4)
+chk('비벡터 sucrose', nv['sucrose'], 4)
+chk('비벡터 redhead', nv['redhead'], 1)
+chk('비벡터 빈칸', nv[''], 2)
+
+car=collections.Counter(r['캐리어(b5-b7)'].split('→')[-1].strip() for r in rows)
+chk('캐리어 8종', len(car), 8); chk('캐리어 각 16', sorted(car.values()), [16]*8)
+w=collections.Counter(r['w성별'].strip() for r in rows)
+chk('w성별 Z0', w['Z0'], 120); chk('w성별 W+', w['W+'], 4); chk('w성별 W-', w['W-'], 4)
+chk('과거 행', sum(1 for r in rows if '과거' in r['과거/현재']), 16)
+chk('self-deceit yes', sum(1 for r in rows if r['self-deceit'].strip().lower()=='yes'), 2)
+
+g=collections.Counter(int(r['g(위도밴드)']) for r in rows)
+chk('g분포', [g[i] for i in range(8)], [80,5,5,21,3,2,3,9])
+
+# K22 산술 = 4096*K10 + 512*g + 16*h + 2*m + c
+arith=sum(1 for r in rows if 4096*int(r['K10'])+512*int(r['g(위도밴드)'])+16*int(r['h'])+2*int(r['m'])+int(r['c'])==int(r['K22']))
+chk('K22 산술 128/128', arith, 128)
+
+# 입자 축: 입자(L1) + 특수입자 합쳐 유일
+part=[(r['특수입자(22비트 xlsx)'].strip() or r['입자(L1)'].strip()) for r in rows]
+chk('입자축 유일', len(set(part)), 128)
+
+# 낙하선 5정류장 시간 단조 + 엔진 벡터 조인
+def mins(t):
+    hh,mm=t.split(':'); return int(hh)*60+int(mm)
+stops=[(int(r['슬롯']),r) for r in rows if re.match(r'낙하선 [1-5]/5',r['낙하선'].strip())]
+stops.sort(key=lambda x:int(x[1]['낙하선'].split()[1].split('/')[0]))
+seq=[mins(r['시간']) for _,r in stops]
+unwrap=[]; day=0; prev=None
+for m in seq:
+    if prev is not None and m<prev: day+=1
+    unwrap.append(m+1440*day); prev=m
+chk('낙하선 정류장 수', len(stops), 5)
+chk('낙하선 시간 단조', unwrap==sorted(unwrap), True)
+chk('낙하선 종점=29', stops[-1][0] if stops else None, 29)
+by_slot={int(r['슬롯']):r for r in rows}
+chk('3/5 차드 벡터=두바이 엔진 벡터', by_slot[126]['벡터그룹']==by_slot[49]['벡터그룹'], True)
+chk('5/5 마다가스카르 벡터=이라크 엔진 벡터', by_slot[29]['벡터그룹']==by_slot[43]['벡터그룹'], True)
+
+# XYZ 유일
+xyz=list(csv.DictReader(open('K22_XYZ_128.csv',encoding='utf-8')))
+xyzH=list(xyz[0].keys())
+zcols=[k for k in xyzH if k.strip().lower() in ('x','y','z','x_km','y_km','z_km')]
+if len(zcols)!=3: raise SystemExit('XYZ 좌표 열 인식 실패: %s'%xyzH)
+keys=[tuple(round(float(x[k]),3) for k in zcols) for x in xyz]
+chk('XYZ 행', len(xyz), 128); chk('XYZ 유일', len(set(keys)), 128)
+chk('g=위도역산 128/128', sum(1 for x in xyz if x['g일치'].strip() in ('O','o','Y','y','True','1','○')), 128)
+
+chk('CoQ_연계 기입 행', sum(1 for r in rows if r['CoQ_연계'].strip()), 24)
+print('통과 %d / 전체 %d'%(len(ok), len(ok)+len(bad)))
+for b in bad: print('  불일치:',b)
+lines=['# K22 문서 주장 수치 재계산 대조','',f'검증 {len(ok)+len(bad)}항목, 통과 {len(ok)}, 불일치 {len(bad)}.','','| 항목 | 재계산 | 문서/기대 | 판정 |','|---|---|---|---|']
+lines+=[f'| {n} | {gv} | {wv} | {"통과" if (n,gv,wv) in ok else "**불일치**"} |' for n,gv,wv in ok+bad]
+open('K22_CLAIM_CHECK.md','w',encoding='utf-8').write('\n'.join(lines)+'\n')
