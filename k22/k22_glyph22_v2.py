@@ -12,11 +12,14 @@ rows=list(csv.DictReader(open('K22_MASTER_FULL_128.csv',encoding='utf-8')))
 def decode(r):
     mb=r['MBTI×혈액형×성별']            # e.g. ENTP×AB×M
     letters=mb.split('×')[0]
-    b1,b2,b3,b4=[1 if ch in 'ENTJ' else 0 for ch in letters]   # E,S,T,J =1
+    # §2: 비트=1 if E,S,T,J else 0 — 자리별 명시 매핑(문자 포함검사 금지: 'N'이 'ENTJ'에 들어있어 반전됨)
+    b1,b2,b3,b4=(1 if letters[0]=='E' else 0, 1 if letters[1]=='S' else 0,
+                 1 if letters[2]=='T' else 0, 1 if letters[3]=='J' else 0)
     blood,sex=mb.split('×')[1],mb.split('×')[2]
     b5b7=(blood,sex)
     carrier=r['캐리어(b5-b7)'].strip()
-    col=PCOL.get(carrier.lower(),'#888')
+    pname=carrier.split('→')[-1].strip().lower()
+    col=PCOL[pname]  # 8종 전부 정의됨, 미정의면 KeyError로 즉시 실패
     g=int(r['g(위도밴드)']); h=int(r['h']); m=int(r['m']); c=int(r['c'])
     gates=[int(r['b11빙상']),int(r['b12밤캐리어']),int(r['b13오로라'])]
     deceit=1 if r['self-deceit'].strip().lower() in ('yes','y','1') else 0
@@ -72,9 +75,9 @@ def glyph(cx,cy,R,r):
     s.append(f'<circle cx="{cx+R*0.7:.1f}" cy="{cy-R*0.7:.1f}" r="4.5" fill="{"#111" if d["deceit"] else "none"}" stroke="#111" stroke-width="1.4"/>')
     # 오비탈
     s+=orbit_path(cx,cy,R,d)
-    s.append(f'<text x="{cx}" y="{cy+R+58}" font-size="11" text-anchor="middle" font-family="sans-serif">{r["시간"]} {r["나라"]}</text>')
-    s.append(f'<text x="{cx}" y="{cy+R+71}" font-size="9.5" text-anchor="middle" fill="#666" font-family="sans-serif">{d["mb"]}×{d["blood"]}×{d["sex"]} · {d["carrier"]} · 벡터 {r["벡터그룹"]}</text>')
-    s.append(f'<text x="{cx}" y="{cy+R+84}" font-size="9.5" text-anchor="middle" fill="#999" font-family="sans-serif">g{d["g"]} h{d["h"]} m{d["m"]} c{d["c"]} · K22 {r["K22"]}</text>')
+    s.append(f'<text x="{cx}" y="{cy+R+56}" font-size="11" text-anchor="middle" font-family="sans-serif">{r["시간"]} {r["나라"]}</text>')
+    s.append(f'<text x="{cx}" y="{cy+R+68}" font-size="9.5" text-anchor="middle" fill="#666" font-family="sans-serif">{d["mb"]}×{d["blood"]}×{d["sex"]} · {d["carrier"]} · 벡터 {r["벡터그룹"]}</text>')
+    s.append(f'<text x="{cx}" y="{cy+R+78}" font-size="9.5" text-anchor="middle" fill="#999" font-family="sans-serif">g{d["g"]} h{d["h"]} m{d["m"]} c{d["c"]} · K22 {r["K22"]}</text>')
     return s
 
 # 유일성 검증 (물리 22비트 전체)
@@ -84,13 +87,13 @@ for r in rows:
     pats.add((d['b1'],d['b2'],d['b3'],d['b4'],d['blood'],d['sex'],d['w'],d['deceit'],d['past'],tuple(d['gates']),d['h'],d['m'],d['c']))
 print('22비트 물리 패턴 고유:',len(pats),'/128')
 
-COLS,RW=16,8; CW,CH=128,196; R=46
+COLS,RW=16,8; CW,CH=200,256; R=46
 p=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{COLS*CW}" height="{RW*CH+46}" viewBox="0 0 {COLS*CW} {RW*CH+46}"><rect width="{COLS*CW}" height="{RW*CH+46}" fill="#fff"/>']
 p.append('<text x="10" y="18" font-size="12.5" font-family="sans-serif">K22 128개체 22비트 물리 글리프: 중심=오비탈(b1 n크기·b2 l모양·b3 방향·b4 스핀, 색=b5-b7 캐리어) · 가는점선 실루엣=과거(중성미자) · 점선외곽고리=해양(b22) · 보라32틱=b14-18 · 주황8분절=b19-21 · 초록3호=b11-13 게이트 · W±/Z0=b8 · 검은점=b9 수크로스</text>')
 for i,r in enumerate(rows):
-    p+=glyph((i%COLS)*CW+CW/2,(i//COLS)*CH+CH/2+16,R,r)
+    p+=glyph((i%COLS)*CW+CW/2,(i//COLS)*CH+CH/2,R,r)
 p.append('</svg>')
-open('K22_ORBITAL_GLYPHS.svg','w',encoding='utf-8').write(''.join(p)); print('128 그리드',len(''.join(p)))
+open('K22_ORBITAL_GLYPHS.svg','w',encoding='utf-8').write('\n'.join(p)); print('128 그리드',len('\n'.join(p)))
 
 sel=['113','4','126','28','29','43','49']; by={r['슬롯']:r for r in rows}
 CW2,CH2=230,250; R2=64
@@ -99,4 +102,4 @@ q.append('<text x="10" y="18" font-size="12" font-family="sans-serif">낙하선 
 for i,sl in enumerate(sel):
     q+=glyph(i*CW2+CW2/2,CH2/2+10,R2,by[sl])
 q.append('</svg>')
-open('K22_ORBITAL_DROPLINE.svg','w',encoding='utf-8').write(''.join(q)); print('낙하선',len(''.join(q)))
+open('K22_ORBITAL_DROPLINE.svg','w',encoding='utf-8').write('\n'.join(q)); print('낙하선',len('\n'.join(q)))
