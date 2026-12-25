@@ -40,7 +40,7 @@
 39,07:07,1,Ti(22),surface phonon polariton,ESTJ×A×F,Turkey,ilmenite turkey,Chromic Petric Andosol,2,0,0,0,J2,01110,R0/HV 캅카스·지중해,111,0,156910
 40,07:18,1,Ag(47),+dislon,ESFP×A×M,spanish,conglomerate redhead women,Chromic Petric Technosol,2,0,0,0,R1b-L21,10111,H/J/T/V 유럽신석기,110,0,161148
 41,07:30,1,Fe(26),phason / Stonewall Jackson (bulk longitudinal optical phonon),ISTJ×A×F,america,ironstone lebanon,Ferric Ferralsol,2,0,0,0,Q1a,10100,H/J/T/V 유럽신석기,110,0,165196
-42,07:41,1,Pu(94),plasmariton,ISFP×A×M,papua,shale 영국,,0,0,0,0,M/S,11100,M 아시아·오세아니아,001,1,168387
+42,07:41,1,Pu(94),plasmariton,ISFP×A×M,papua,shale 영국,Petric Calcisol,0,0,0,0,M/S,11100,M 아시아·오세아니아,001,1,168387
 43,07:52,1,Ta(73),neutral D meson,ESFP×A×F,iraq,mudstone 러시아,Chromic Petric Fluvisol,0,0,0,0,T1a,01100,N/W/X 서아시아,100,0,172232
 44,08:03,1,Li(3),antineutron,ESFJ×A×M,philipines,pegmatite germany,Sodic Petric Gypsisol,0,0,0,0,O1a/O1b,10010,M 아시아·오세아니아,001,1,176419
 45,08:15,1,He(2),antitriton,ISFP×A×F,sami,opal helvetti,Oxyaquic Luvic Gypsisol,7,1,1,1,N1c,10001,U/K 유럽수렵,101,0,184090
@@ -89,7 +89,7 @@
 88,16:18,1,Ru(44),negative pion,INFP×B×M,namibia,chlorite schist yemen,Chromic Luvic Alisol,0,0,0,0,E1b1a,00010,L0-L6 아프리카,000,0,356384
 89,16:30,1,Lv(116),Bc+ meson,ENTJ×B×F,tuvalu,talc schist turkey,Technic Luvic Vertisol,0,0,0,0,C1,00111,M 아시아·오세아니아,001,1,360563
 90,16:41,1,Og(118),top quark,INTJ×B×F,chinese,epidosite redhead women,Technic Albic Vertisol,0,0,0,0,O2,10011,B 동아시아·태평양,011,0,364854
-91,16:52,1,Gd(64),gamma photon,ENFJ×B×M,swede,graphite sweden,,7,1,1,1,I1,10000,U/K 유럽수렵,101,0,372490
+91,16:52,1,Gd(64),gamma photon,ENFJ×B×M,swede,graphite sweden,Chromic Cumulic Histosol,7,1,1,1,I1,10000,U/K 유럽수렵,101,0,372490
 92,17:03,1,Cr(24),surface longitudinal acoustic phonon,ENFP×B×F,taiwan,chromite helvetti,Ferric Petric Cambisol,0,0,0,0,O2,10011,B 동아시아·태평양,011,1,373047
 93,17:15,1,Zr(40),Spinon,INFJ×B×M,uganda,zircon 예먼,Chromic Luvic Kastanozem,0,0,0,0,E1b1a,00010,L0-L6 아프리카,000,0,376864
 94,17:26,1,Pa(91),-kaon,INFP×B×F,japanese,corundum germany,Technic Luvic Retisol,0,0,0,0,D2,00110,B 동아시아·태평양,011,1,381031
@@ -101,7 +101,7 @@
 100,18:33,1,Po(84),helical Dirac fermion,ESTP×B×F,bangladesh,agate 영국,Luvic Solonetz,0,0,0,0,R2,10101,M 아시아·오세아니아,001,0,405842
 101,18:45,1,W(74),strange neutral B meson,ISTP×B×F,thai,jadeite redhead,Chromic Luvic Fluvisol,0,0,0,0,O1a/O1b,10010,M 아시아·오세아니아,001,0,409890
 102,18:56,1,At(85),K-short meson,ISTJ×B×M,croatia,nephrite ukraine,Salic Petric Umbrisol,3,0,1,0,I2,01111,H/J/T/V 유럽신석기,110,0,415484
-103,19:07,1,Er(68),exciton polariton,ESTJ×B×F,Russia,kimberlite russia,,6,1,1,0,R1a,10110,H/J/T/V 유럽신석기,110,0,421228
+103,19:07,1,Er(68),exciton polariton,ESTJ×B×F,Russia,kimberlite russia,Chromic Vertisol,6,1,1,0,R1a,10110,H/J/T/V 유럽신석기,110,0,421228
 104,19:18,1,Mg(12),tau,ESFP×B×M,haiti,dolostone russia,Calcaric Albic Anthrosol,0,0,0,0,E1b1a,00010,H/J/T/V 유럽신석기,110,1,421933
 105,19:30,1,Ga(31),charm quark (surface longitudinal optical phonon),ISTJ×B×F,india,turquoise 영국,Stagnic Albic Vitrisol,0,0,0,0,H,01010,L0-L6 아프리카,000,0,426144
 106,19:41,1,Fl(114),Bs-zero meson,ISFP×B×M,belorussia,lapis lazuli belorussia,Technic Cumulic Vertisol,5,1,1,0,R1a,10110,H/J/T/V 유럽신석기,110,0,433004
@@ -115,7 +115,7 @@
 114,21:22,1,Nh(113),Dirac electron,INFJ×AB×F,syria,anthracite oman,Technic Cumulic Solonetz,0,0,0,0,J1,01101,N/W/X 서아시아,100,0,463064
 115,21:45,1,Sm(62),eta meson,ESTP×AB×F,tajikistan,amber ukraine,Cutanic Luvic Podzol,1,0,0,0,R1a,10110,L0-L6 아프리카,000,0,467808
 116,22:07,1,Ge(32),intersubband polariton,ESTJ×AB×M,polynesia,jet oman,Brunic Petric Arenosol,0,0,0,0,C1,00111,M 아시아·오세아니아,001,1,471155
-117,22:30,1,U(92),plexciton,ISTP×AB×F,lebanon,chondrite lebanon,,0,0,0,0,J2,01110,R0/HV 캅카스·지중해,111,0,475374
+117,22:30,1,U(92),plexciton,ISTP×AB×F,lebanon,chondrite lebanon,Cumulic Regosol,0,0,0,0,J2,01110,R0/HV 캅카스·지중해,111,0,475374
 118,22:52,1,Mt(109),electron hole,ISTJ×AB×M,mozambique,pallasite morocco,Technic Luvic Gleysol,0,0,0,0,E1b1a,00010,L0-L6 아프리카,000,0,479264
 119,23:15,1,F(9),axion,ESTJ×AB×F,moai,fluorite redhead women,Salic Albic Podzol,0,0,0,0,Q1a,10100,A/C/D 시베리아·아메리카,010,1,483653
 120,23:37,1,V(23),plasmariton (랩2),ESFP×AB×M,macedonia,tektite ukraine,Chromic Cumulic Arenosol,3,0,1,0,R1b-Z2103,11010,H/J/T/V 유럽신석기,110,0,489388
