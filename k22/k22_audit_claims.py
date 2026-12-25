@@ -126,6 +126,11 @@ fp=[('K22(10진수)',int,'K22',int),('g(위도체제)',int,'g(위도밴드)',int
     ('b14-18',lambda v:bb(v,5),'h',int),('b19-21',lambda v:bb(v,3),'m',int),('b22지각',int,'c',int)]
 fsame=sum(1 for r in fl for ka,fa,km,fm in fp if fa(r[ka].strip())==fm(ms[r['슬롯']][km].strip()))
 chk('filled원장↔마스터 640/640', fsame, 640)
+# 특수 10행 원소 자리표시자
+ph=[r for r in rows if r['입자(L1)'].strip()=='원문 PDF에 별도 매핑 없음']
+chk('입자 플레이스홀더 행', len(ph), 10)
+chk('그 10행 원소도 자리표시자', sum(1 for r in ph if 'placeholder' in r['원소'] or r['원소'].split('_')[-1].isdigit()), 10)
+chk('슬롯51 원소', by_slot[51]['원소'], 'Ca(20)')
 chk('CoQ_연계 기입 행', sum(1 for r in rows if r['CoQ_연계'].strip()), 24)
 print('통과 %d / 전체 %d'%(len(ok), len(ok)+len(bad)))
 for b in bad: print('  불일치:',b)
