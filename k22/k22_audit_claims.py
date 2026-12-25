@@ -78,6 +78,26 @@ keys=[tuple(round(float(x[k]),3) for k in zcols) for x in xyz]
 chk('XYZ 행', len(xyz), 128); chk('XYZ 유일', len(set(keys)), 128)
 chk('g=위도역산 128/128', sum(1 for x in xyz if x['g일치'].strip() in ('O','o','Y','y','True','1','○')), 128)
 
+# 앵커 ↔ 마스터 22비트 필드 (앵커는 5비트·3비트 이진 표기, 마스터는 10진)
+anc=list(csv.DictReader(open('K22_22BIT_ANCHOR.csv',encoding='utf-8')))
+ms={r['슬롯']:r for r in rows}
+def b(x,w):
+    x=x.strip()
+    return int(x,2) if x and set(x)<=set('01') and len(x)==w else None
+pairs=[('K22(10진수)',lambda v:int(float(v)),'K22',lambda v:int(float(v))),
+       ('g(위도체제)',lambda v:int(float(v)),'g(위도밴드)',lambda v:int(float(v))),
+       ('b14-18',lambda v:b(v,5),'h',lambda v:int(float(v))),
+       ('b19-21',lambda v:b(v,3),'m',lambda v:int(float(v))),
+       ('b22지각',lambda v:int(float(v)),'c',lambda v:int(float(v)))]
+same=0; blank=0; diff=[]
+for r in anc:
+    for ka,fa,km,fm in pairs:
+        if r[ka].strip()=='' : blank+=1; continue
+        if fa(r[ka])==fm(ms[r['슬롯']][km]): same+=1
+        else: diff.append((r['슬롯'],ka,r[ka].strip(),ms[r['슬롯']][km].strip()))
+chk('앵커 22비트 필드 일치(공백 제외)', same, len(anc)*5-blank)
+chk('앵커 공백 셀', blank, 45)
+chk('앵커 불일치 셀', len(diff), 0)
 chk('CoQ_연계 기입 행', sum(1 for r in rows if r['CoQ_연계'].strip()), 24)
 print('통과 %d / 전체 %d'%(len(ok), len(ok)+len(bad)))
 for b in bad: print('  불일치:',b)
