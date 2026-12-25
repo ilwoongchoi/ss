@@ -98,6 +98,34 @@ for r in anc:
 chk('앵커 22비트 필드 일치(공백 제외)', same, len(anc)*5-blank)
 chk('앵커 공백 셀', blank, 45)
 chk('앵커 불일치 셀', len(diff), 0)
+# 축 라우팅·코드북
+chk('MBTI키 유일', len({r['MBTI×혈액형×성별'] for r in rows}), 128)
+chk('회로노드 유일', len({r['회로노드'] for r in rows}), 128)
+h2l=collections.defaultdict(set); l2h=collections.defaultdict(set)
+m2l=collections.defaultdict(set); l2m=collections.defaultdict(set)
+for r in rows:
+    h2l[r['h']].add(r['부계하플로'].strip()); l2h[r['부계하플로'].strip()].add(r['h'])
+    m2l[r['m']].add(r['모계mtDNA'].strip()); l2m[r['모계mtDNA'].strip()].add(r['m'])
+chk('부계 h 사용 코드', len(h2l), 28)
+chk('부계 h↔라벨 1:1', all(len(v)==1 for v in h2l.values()) and all(len(v)==1 for v in l2h.values()), True)
+chk('모계 m 코드', len(m2l), 8)
+chk('모계 m↔라벨 1:1', all(len(v)==1 for v in m2l.values()) and all(len(v)==1 for v in l2m.values()), True)
+axes=[len({(r['시간'],r['랩']) for r in rows}), len({r['원소'] for r in rows}), len(set(part)),
+      len({r['MBTI×혈액형×성별'] for r in rows}), len({r['회로노드'] for r in rows}), len({r['K22'] for r in rows})]
+chk('6축 라우팅 768/768', sum(axes), 6*128)
+clean=lambda n: re.sub(r'\s*\([^)]*\)\s*$','',n).strip()
+soils={clean(r['토양(L4)']) for r in rows}
+chk('토양 이름 유일(주석 제거)', len(soils), 128)
+chk('주석 붙은 토양 셀', sum(1 for r in rows if clean(r['토양(L4)'])!=r['토양(L4)'].strip()), 10)
+chk('토양 기본졸 종류', len({s.split()[-1] for s in soils}), 34)
+# filled 원장 ↔ 마스터
+fl=list(csv.DictReader(open('K22-master-128-filled.csv',encoding='utf-8-sig')))
+def bb(x,w):
+    x=x.strip(); return int(x,2) if x and set(x)<=set('01') and len(x)==w else None
+fp=[('K22(10진수)',int,'K22',int),('g(위도체제)',int,'g(위도밴드)',int),
+    ('b14-18',lambda v:bb(v,5),'h',int),('b19-21',lambda v:bb(v,3),'m',int),('b22지각',int,'c',int)]
+fsame=sum(1 for r in fl for ka,fa,km,fm in fp if fa(r[ka].strip())==fm(ms[r['슬롯']][km].strip()))
+chk('filled원장↔마스터 640/640', fsame, 640)
 chk('CoQ_연계 기입 행', sum(1 for r in rows if r['CoQ_연계'].strip()), 24)
 print('통과 %d / 전체 %d'%(len(ok), len(ok)+len(bad)))
 for b in bad: print('  불일치:',b)
