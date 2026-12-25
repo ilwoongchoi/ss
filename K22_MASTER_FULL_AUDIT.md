@@ -54,3 +54,12 @@
 ## 공간좌표
 
 각 행 마지막 열 = `(K10, g, h, m, c) · L1 → L2 → L3 → L4`. 한 슬롯이 4층에 수직으로 쌓이고 22비트 주소가 그 점의 좌표다.
+
+## 8D·시간·포논 좌표 (이번 추가)
+
+표 끝 5열: `8D차원` / `캐리어(b5-b7)` / `혈액형캐리어` / `t윈도우` / `포논8모드`
+
+- b5-b7(혈액형×성별) → 8D 차원 전수 잠금 (UNIVERSE_22BIT_STRUCTURE_FINAL §3): A여=gamma(photon), A남=nu(w_boson), B여=r(neutrino), B남=p(higgs), O여=s(quark), O남=d(tau), AB여=h(gluon), AB남=g(muon). 결과: **8차원 × 16행 = 128, 정확히 균등 분할** (2^3이 꽉 참).
+- 혈액형 캐리어 원점 (§2 b5-b6): A=양전자 공간, B=중성자 공간, O=중성자 물질, AB=양전자+중성자.
+- t윈도우 (§12 토로이드): 0-3 AB스파크(Sun/proton r+s) / 3-9 A축적(Earth/photon γ+h) / 9-15 O저장(Moon/z p+nu) / 15-21 B극한(CoMag/w+gluon g+γ) / 21-3 AB랩(Barnard/quark+higgs g+d).
+- 포논 8모드 (§10 교반 연산자 기저): bulk LO=Fe/41, bulk LA=Ca/51, bulk TA=K/96, bulk TO=Xe/110, surface LA=Cr/92, surface TA=No/102, surface LO=Ga/105, surface TO=Cd/107 — **8/8 행 등재**.
