@@ -527,6 +527,37 @@ if os.path.exists('K22_SPHERE3D.csv'):
     chk('§40 장거리 5개 평균 6342km', round(sum(d for d in _L40 if d>=2500)/5), 6342)
     chk('§40 최장 간선 10075km', round(max(_L40)), 10075)
 
+# --- 일상 계산(§41) 대조 ---
+if os.path.exists('K22_EVERYDAY.csv'):
+    _e=list(csv.DictReader(open('K22_EVERYDAY.csv',encoding='utf-8')))
+    chk('§41 11행', len(_e), 11)
+    chk('§41 8열', len(_e[0]), 8)
+    chk('§41 K22축 전부 없음', {r['K22축'] for r in _e}, {'없음'})
+    chk('§41 플란테인 6단', sum(1 for r in _e if r['항목'].startswith('플란테인')), 6)
+    chk('§41 36h 차단 70Hz', [r['차단주파수Hz'] for r in _e if r['항목']=='플란테인 36h'], ['70'])
+    chk('§41 36h 투과 0.329', [r['투과100Hz'] for r in _e if r['항목']=='플란테인 36h'], ['0.329'])
+import math as _m41
+chk('§41 RS2 13.47g', round(100*0.35*0.77*0.50,2), 13.47)
+chk('§41 발효 k 0.0385/h', round(_m41.log(2)/18,4), 0.0385)
+_rs2=100*0.35*0.77*0.50
+_gas36=_rs2*(1-_m41.exp(-_m41.log(2)/18*36))*300/1000
+chk('§41 36h 총기체 3.03L', round(_gas36,2), 3.03)
+_film=0.000150/0.35
+chk('§41 막 0.429mm', round(_film*1000,3), 0.429)
+_mimpl=1.5e6/412.0
+chk('§41 임피던스비 3641', round(_mimpl), 3641)
+_const=2*343/(_mimpl*2*_m41.pi)
+chk('§41 문턱상수 0.0300', round(_const,4), 0.03)
+chk('§41 0.429mm 차단 70.0Hz', round(_const/_film,1), 70.0)
+_kk=2*_m41.pi*100/343.0
+_T=1/(1+0.25*(_mimpl-1/_mimpl)**2*_m41.sin(_kk*_film)**2)
+chk('§41 100Hz 투과 0.329', round(_T,3), 0.329)
+chk('§41 반사율 0.9989', round(((1.5e6-412)/(1.5e6+412))**2,4), 0.9989)
+chk('§41 탄산수 방출 1.38L', round((3.5-0.75)*0.5,2), 1.38)
+chk('§41 카페인 8h 99.0mg', round(300*0.5**(8/5),1), 99.0)
+chk('§41 소금 Na 102.7mmol', round(6/58.44*1000,1), 102.7)
+chk('§41 BAC 0.42g/L', round(20/(0.68*70),2), 0.42)
+
 print('통과 %d / 전체 %d'%(len(ok), len(ok)+len(bad)))
 for b in bad: print('  불일치:',b)
 lines=['# K22 문서 주장 수치 재계산 대조','',f'검증 {len(ok)+len(bad)}항목, 통과 {len(ok)}, 불일치 {len(bad)}.','','| 항목 | 재계산 | 문서/기대 | 판정 |','|---|---|---|---|']
