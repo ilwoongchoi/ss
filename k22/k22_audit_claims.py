@@ -148,6 +148,12 @@ chk('america L2', ame[0]['음식생화학분자(L2)'].strip().upper(), 'SODIUM D
 leb=[r for r in rows if r['벡터그룹']=='lebanon']
 chk('lebanon 그룹 과거 행', [r['슬롯'] for r in leb if '과거' in r['과거/현재']], ['41'])
 # 폐기입자 축 전수 확인
+chk('원소 열 고유 문자열', len({r['원소'].strip() for r in rows}), 128)
+_bl={}
+for r in rows:
+    mm=re.match(r'[A-Za-z_0-9 ]+×([ABO]+)×([MF])', r['MBTI×혈액형×성별'].strip())
+    if mm: _bl[mm.group(1)+mm.group(2)]=_bl.get(mm.group(1)+mm.group(2),0)+1
+chk('혈액×성별 조합 균등', sorted(_bl.values()), [16]*8)
 chk('폐기입자 고유', len({r['폐기입자'].strip() for r in rows}), 128)
 chk('입자(L1) 고유', len({r['입자(L1)'].strip() for r in rows}), 119)
 chk('빈칸 총수', sum(1 for r in rows for v in r.values() if not str(v).strip()), 581)
