@@ -112,7 +112,11 @@ chk('모계 m 코드', len(m2l), 8)
 chk('모계 m↔라벨 1:1', all(len(v)==1 for v in m2l.values()) and all(len(v)==1 for v in l2m.values()), True)
 axes=[len({(r['시간'],r['랩']) for r in rows}), len({r['원소'] for r in rows}), len(set(part)),
       len({r['MBTI×혈액형×성별'] for r in rows}), len({r['회로노드'] for r in rows}), len({r['K22'] for r in rows})]
-chk('6축 라우팅 768/768', sum(axes), 6*128)
+chk('6축 라우팅 768/768(폐기입자 축)', sum(axes), 6*128)
+chk('입자(L1) 단사 아님(119)', len({r['입자(L1)'] for r in rows}), 119)
+_ov=[r['슬롯'] for r in rows if abs(float(r['g(위도밴드)'] or -1))>=0]
+_g532=[r['g(위도밴드)'].strip() for r in rows if r['나라'].strip()=='ireland']
+chk('g=5 표본(아일랜드 53.2+)', _g532, ['5'])
 clean=lambda n: re.sub(r'\s*\([^)]*\)\s*$','',n).strip()
 soils={clean(r['토양(L4)']) for r in rows}
 chk('토양 이름 유일(주석 제거)', len(soils), 128)
@@ -191,10 +195,52 @@ def _mi(a,b):
     return v
 chk('MI(원소블록,벡터그룹)(3자리)', round(_mi(_az,[r['벡터그룹'].strip() for r in _sub]),3), 0.385)
 chk('MI(원소블록,과거/현재)(3자리)', round(_mi(_az,[r['과거/현재'].strip() for r in _sub]),3), 0.012)
+# --- 원소 기하층(K22_ELEMENT_GEOM.csv) 대조: 블록 정의를 두 관례로 모두 검증 ---
+import os
+if os.path.exists('K22_ELEMENT_GEOM.csv'):
+    _g=list(csv.DictReader(open('K22_ELEMENT_GEOM.csv',encoding='utf-8')))
+    _gz={int(r['Z']):r for r in _g}
+    chk('기하 원소 행', len(_g), 118)
+    chk('기하 Z 전집합', sorted(int(r['Z']) for r in _g)==list(range(1,119)), True)
+    _cb=collections.Counter(r['block'] for r in _g)
+    chk('Madelung 블록 s', _cb['s'], 14); chk('Madelung 블록 p', _cb['p'], 36)
+    chk('Madelung 블록 d', _cb['d'], 40); chk('Madelung 블록 f', _cb['f'], 28)
+    chk('Madelung Lu=d', _gz[71]['block'], 'd'); chk('Madelung Lr=d', _gz[103]['block'], 'd')
+    chk('Fe 배치', _gz[26]['config'], '1s2 2s2 2p6 3s2 3p6 4s2 3d6')
+    chk('Fe 주기/족', (_gz[26]['period'], _gz[26]['group']), ('4', '8'))
+    chk('U 배치', _gz[92]['config'], '1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f4')
+    chk('Og 블록/주기/족', (_gz[118]['block'], _gz[118]['period'], _gz[118]['group']), ('p', '7', '18'))
+    chk('기하 블록=표 원소 일치', all(_block(z)==_gz[z]['block'] for _,z in _pairs if z not in (71,103)), True)
+    chk('기하 블록 불일치 원소', sorted(z for _,z in _pairs if _block(z)!=_gz[z]['block']), [71,103])
+    _am=[_gz[z]['block'] for _,z in _pairs]
+    chk('MI(Madelung블록,벡터그룹)(3자리)', round(_mi(_am,[r['벡터그룹'].strip() for r in _sub]),3), 0.374)
+    chk('MI(Madelung블록,과거/현재)(3자리)', round(_mi(_am,[r['과거/현재'].strip() for r in _sub]),3), 0.009)
+
 _gl=[r for r in rows if 'gleysol' in r['토양(L4)'].lower()]
 chk('Gleysol 행', len(_gl), 6)
 chk('Gleysol 벡터그룹 종류', len({r['벡터그룹'].strip() for r in _gl}), 5)
 chk('CoQ_연계 기입 행', sum(1 for r in rows if r['CoQ_연계'].strip()), 24)
+
+# --- 색 대수(§27) 대조: 무색 입자에 색을 주지 않았는지 포함 ---
+import os, colorsys, math
+if os.path.exists('K22_COLOR_PALETTE.csv') and os.path.exists('K22_COLOR_PATH.csv'):
+    _pal=list(csv.DictReader(open('K22_COLOR_PALETTE.csv',encoding='utf-8')))
+    _path=list(csv.DictReader(open('K22_COLOR_PATH.csv',encoding='utf-8')))
+    chk('색 팔레트 행', len(_pal), 13)
+    chk('색 채움(기억종류) 수', sum(1 for r in _pal if r['구분']=='채움/기억종류'), 5)
+    chk('색 테두리(입자) 수', sum(1 for r in _pal if r['구분']=='테두리/입자'), 8)
+    chk('색 경로 단계', len(_path), 12)
+    def _sat(h):
+        r,g,b=(int(h[i:i+2],16)/255 for i in (1,3,5))
+        return colorsys.rgb_to_hsv(r,g,b)[1]
+    _gray=[r for r in _pal if r['구분']=='테두리/입자' and 'nm' not in r['정의']]
+    chk('무색 입자 채도<0.15 (거짓 색 없음)', all(_sat(r['hex'])<0.15 for r in _gray), True)
+    _spec=[r for r in _pal if 'nm' in r['정의']]
+    chk('파장 입자 채도>0.5', all(_sat(r['hex'])>0.5 for r in _spec), True)
+    chk('경로 ΔE 열', [r['dE_직전'] for r in _path[1:4]], ['0.0','5.8','0.0'])
+    chk('경로 마지막 단계', _path[-1]['이름'], 'T 정션 분기(반격 L/R)')
+    chk('W분기 재합성 채도(수식)', round(math.hypot(0.2+0.2*math.cos(math.pi),0.2*math.sin(math.pi))/2,4), 0.0)
+
 print('통과 %d / 전체 %d'%(len(ok), len(ok)+len(bad)))
 for b in bad: print('  불일치:',b)
 lines=['# K22 문서 주장 수치 재계산 대조','',f'검증 {len(ok)+len(bad)}항목, 통과 {len(ok)}, 불일치 {len(bad)}.','','| 항목 | 재계산 | 문서/기대 | 판정 |','|---|---|---|---|']

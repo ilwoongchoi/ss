@@ -19,8 +19,8 @@
 | `K22_COUNTRY_VECTOR_MAP.csv` | 11KB | 129 | 128행 나라→벡터 사전 |
 | `K22_22BIT_ANCHOR.csv` | 18KB | 129 | 앵커 원본 22비트 16열 |
 | `K22-master-128-filled.csv` | 19KB | 129 | 앵커 공백 9행(22·39·51·53·58·69·86·103·111) 채움 원장 — 640/640 마스터와 일치 |
-| `K22_MASTER_FULL_AUDIT.md` | 24KB | 266 | **감사 정본** §1-§25 (열·빈칸·종점·오염 제거·원소 축) |
-| `K22_CLAIM_CHECK.md` | 4KB | 77 | 문서 주장 수치 자동 대조 결과(81/81) |
+| `K22_MASTER_FULL_AUDIT.md` | 33KB | 358 | **감사 정본** §1-§27 (열·빈칸·종점·오염 제거·원소 축·단면 층서·색 대수) |
+| `K22_CLAIM_CHECK.md` | 5KB | 114 | 문서 주장 수치 자동 대조 결과(**108/108**) |
 | `K22_ERRATA_xlsx_입자.md` | 4KB | 27 | 구 AI xlsx `입자` 열 오염 8건 격리·원값 보존 |
 | `K22_VECTOR15.md` | 4KB | 84 | 15벡터 109행 전개 |
 | `K22_BIT_BUDGET.md` | 4KB | 46 | 비트 예산 전수 계산(코어22 + 확장86, 원소 7비트 필요) |
@@ -29,6 +29,14 @@
 | `K22_COQ_RULE.md` | 2KB | 42 | CoQ_연계 열 출처·규칙·커버리지(24/128, 유도 열) |
 | `K22_SPACE_COORDINATES.md` | 3KB | 55 | g=위도 확정, 3D 좌표 규칙 |
 | `K22_GEOLOGY_ROW_AUDIT.md` | 2KB | 48 | 암석×g 대조 — **구판, 폐기 배너** + 재계산 §3-4 |
+| `K22_ELEMENT_GEOM.csv` | 8KB | 119 | 원소 기하 118행: Z·블록·주기·족·최외각(n,l)·Madelung 전자배치 |
+| `k22_crosssection.py` | 13KB | 221 | 단면 생성기(원소 오비탈 단면·물 사슬·캐리어 링·운반 동사·색-파장) |
+| `K22_CROSSSECTION.svg` | 88KB | 188 | 단면 5패널(§26) |
+| `K22_SHEET_COLOR_LOGIC.md` | 6KB | 76 | **색 대수 스펙**: 셀 채움/테두리/분기 회전 8규칙 + 검산(§27) |
+| `k22_color_logic.py` | 14KB | 246 | 색 대수 생성기(OKLab·파장→sRGB·12단계·T정션) |
+| `K22_COLOR_PALETTE.csv` | 1KB | 14 | 채움 5색 + 입자 8색 hex |
+| `K22_COLOR_PATH.csv` | 1KB | 13 | 12단계 경로: 채움·테두리·합성 hex, ΔE |
+| `K22_COLOR_PATH.svg` | 15KB | 193 | 색 대수 4패널(팔레트·경로·T정션·규칙표) |
 | `K22_VEC22_GLYPH_RULE.md` | 3KB | 49 | 글리프 규칙 = 22비트 물리 정의 판(현행) |
 | `K22_FILE_MANIFEST.md` | 3KB | 66 | 이 목록 |
 | `K22_ORBITAL_GLYPHS.svg` | 840KB | 6531 | 128개 오비탈 글리프 그리드(현행) |
@@ -38,7 +46,7 @@
 | `k22_vector_columns.py` | 2KB | 45 | 벡터그룹/계열/구분 재생성기(태그→3열, 멱등) |
 | `k22_glyph22_v2.py` | 6KB | 105 | 오비탈 글리프 생성기(22비트 물리) |
 | `k22_verify_glyph22.py` | 4KB | 79 | 글리프 독립검증기(128셀×11항목) |
-| `k22_audit_claims.py` | 12KB | 162 | 문서 수치 재계산기(81항목) |
+| `k22_audit_claims.py` | 12KB | 162 | 문서 수치 재계산기(83항목) |
 | `k22_glyph22.py` | 3KB | 76 | **폐기** 19축 글리프 생성기 |
 | `k22_xyz_builder.py` | 2KB | 50 | XYZ 생성기 |
 | `k22_geo_ref.py` | 2KB | 29 | 지리 기준점 |
@@ -90,5 +98,5 @@
 2. 낙하선 종점 확정 = 슬롯 29 (표 기재 + 시간 단조 + 엔진 벡터 조인 3중 근거).
 3. CoQ_연계 열을 유도 열로 문서화(`K22_COQ_RULE.md`), 슬롯 110 유도값 1행 추가.
 4. 루트 구판 3파일 정리(CSV 미러 동기화, MD 2개 포인터화), 지질 감사 폐기 배너.
-5. 문서 수치 자동 대조기 `k22_audit_claims.py` 신설 — **81/81 통과** (§22-23 반영).
+5. 문서 수치 자동 대조기 `k22_audit_claims.py` 신설 — **108/108 통과** (§22-27 반영).
 6. `tools/xlsx.py` — openpyxl 없는 환경용 최소 xlsx 리더(zip+xml). 업로드 xlsx를 직접 대조할 때 쓴다.
