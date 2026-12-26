@@ -20,7 +20,7 @@
 | `K22_22BIT_ANCHOR.csv` | 18KB | 129 | 앵커 원본 22비트 16열 |
 | `K22-master-128-filled.csv` | 19KB | 129 | 앵커 공백 9행(22·39·51·53·58·69·86·103·111) 채움 원장 — 640/640 마스터와 일치 |
 | `K22_MASTER_FULL_AUDIT.md` | 33KB | 358 | **감사 정본** §1-§27 (열·빈칸·종점·오염 제거·원소 축·단면 층서·색 대수) |
-| `K22_CLAIM_CHECK.md` | 5KB | 114 | 문서 주장 수치 자동 대조 결과(**108/108**) |
+| `K22_CLAIM_CHECK.md` | 5KB | 123 | 문서 주장 수치 자동 대조 결과(**117/117**) |
 | `K22_ERRATA_xlsx_입자.md` | 4KB | 27 | 구 AI xlsx `입자` 열 오염 8건 격리·원값 보존 |
 | `K22_VECTOR15.md` | 4KB | 84 | 15벡터 109행 전개 |
 | `K22_BIT_BUDGET.md` | 4KB | 46 | 비트 예산 전수 계산(코어22 + 확장86, 원소 7비트 필요) |
@@ -37,6 +37,12 @@
 | `K22_COLOR_PALETTE.csv` | 1KB | 14 | 채움 5색 + 입자 8색 hex |
 | `K22_COLOR_PATH.csv` | 1KB | 13 | 12단계 경로: 채움·테두리·합성 hex, ΔE |
 | `K22_COLOR_PATH.svg` | 15KB | 193 | 색 대수 4패널(팔레트·경로·T정션·규칙표) |
+| `K22_APPEARANCE_AXES.md` | 6KB | 114 | **지각 채널 대장 스펙**: 원문 3624-3641 파싱·6축 접기·전수 거리(§28) |
+| `k22_appearance.py` | 12KB | 210 | 채널 배정 생성기(OKLCH·CIELAB·NCS·HSV 좌표 + 거리 검산) |
+| `K22_APPEARANCE_CHANNELS.csv` | 2KB | 16 | 15개체 × 17지각좌표 |
+| `K22_APPEARANCE_FOLD.csv` | 1KB | 7 | 이름 19 → 독립축 6 |
+| `K22_APPEARANCE_PROPOSAL.csv` | 2KB | 16 | 제안 배정(L 사다리 + 비색 분리) |
+| `K22_APPEARANCE.svg` | 28KB | 250 | 지각 채널 3패널(스와치·소유권 격자·접기표) |
 | `K22_VEC22_GLYPH_RULE.md` | 3KB | 49 | 글리프 규칙 = 22비트 물리 정의 판(현행) |
 | `K22_FILE_MANIFEST.md` | 3KB | 66 | 이 목록 |
 | `K22_ORBITAL_GLYPHS.svg` | 840KB | 6531 | 128개 오비탈 글리프 그리드(현행) |
@@ -98,5 +104,5 @@
 2. 낙하선 종점 확정 = 슬롯 29 (표 기재 + 시간 단조 + 엔진 벡터 조인 3중 근거).
 3. CoQ_연계 열을 유도 열로 문서화(`K22_COQ_RULE.md`), 슬롯 110 유도값 1행 추가.
 4. 루트 구판 3파일 정리(CSV 미러 동기화, MD 2개 포인터화), 지질 감사 폐기 배너.
-5. 문서 수치 자동 대조기 `k22_audit_claims.py` 신설 — **108/108 통과** (§22-27 반영).
+5. 문서 수치 자동 대조기 `k22_audit_claims.py` 신설 — **117/117 통과** (§22-28 반영).
 6. `tools/xlsx.py` — openpyxl 없는 환경용 최소 xlsx 리더(zip+xml). 업로드 xlsx를 직접 대조할 때 쓴다.

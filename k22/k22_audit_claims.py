@@ -241,6 +241,23 @@ if os.path.exists('K22_COLOR_PALETTE.csv') and os.path.exists('K22_COLOR_PATH.cs
     chk('경로 마지막 단계', _path[-1]['이름'], 'T 정션 분기(반격 L/R)')
     chk('W분기 재합성 채도(수식)', round(math.hypot(0.2+0.2*math.cos(math.pi),0.2*math.sin(math.pi))/2,4), 0.0)
 
+
+# --- 지각 채널 대장(§28) 대조 ---
+if os.path.exists('K22_APPEARANCE_CHANNELS.csv') and os.path.exists('K22_APPEARANCE_FOLD.csv'):
+    _ap=list(csv.DictReader(open('K22_APPEARANCE_CHANNELS.csv',encoding='utf-8')))
+    _fo=list(csv.DictReader(open('K22_APPEARANCE_FOLD.csv',encoding='utf-8')))
+    chk('지각 채널 개체', len(_ap), 15)
+    chk('개체별 소유채널 고유', len({r['소유채널'] for r in _ap}), 15)
+    chk('독립축 수', len(_fo), 6)
+    chk('접힌 이름 총수', sum(int(r['묶이는 이름 수']) for r in _fo), 19)
+    chk('Y축 묶임 수', int([r for r in _fo if r['독립축'].startswith('Y')][0]['묶이는 이름 수']), 9)
+    _g=[r for r in _ap if r['그레이스케일']=='예']
+    chk('그레이스케일 개체', len(_g), 2)
+    _d={r['이름']:r for r in _ap}
+    chk('lghq/오메가 둘 다 명도>=0.95', all(float(_d[k]['명도V'])>=0.95 for k in ('lghq','오메가바리온')), True)
+    chk('lghq/오메가 휘도차<0.06', abs(float(_d['lghq']['휘도Y'])-float(_d['오메가바리온']['휘도Y']))<0.06, True)
+    chk('명도=1-암도', all(abs(float(r['명도V'])+float(r['암도K'])-1)<1e-9 for r in _ap), True)
+
 print('통과 %d / 전체 %d'%(len(ok), len(ok)+len(bad)))
 for b in bad: print('  불일치:',b)
 lines=['# K22 문서 주장 수치 재계산 대조','',f'검증 {len(ok)+len(bad)}항목, 통과 {len(ok)}, 불일치 {len(bad)}.','','| 항목 | 재계산 | 문서/기대 | 판정 |','|---|---|---|---|']

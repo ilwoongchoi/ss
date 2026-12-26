@@ -1,0 +1,351 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1620" viewBox="0 0 1500 1620">
+<rect width="1500" height="1620" fill="#0d1117"/>
+<style>text{font-family:'Noto Sans KR','DejaVu Sans',sans-serif}
+.t{font-size:22px;font-weight:700;fill:#e8ecf1}.s{font-size:11px;fill:#9aa7b8}
+.l{font-size:13px;font-weight:600;fill:#e8ecf1}.n{font-size:11px;fill:#c9d3e0}.h{font-size:10px;fill:#7d8b9c}</style>
+<text class="t" x="40" y="44">K22 지각 채널 배정 — notes3 3624-3641 원문 그대로</text>
+<text class="s" x="40" y="66">개체마다 다른 좌표 하나를 준다: 휘도·명도·암도·검정도·whiteness·그레이스케일·크로마·채도·색감·색차·색상·빨간도·연보라도·투명·탁도·선명함·두께·광량</text>
+<text class="t" x="40" y="112">A. 15개체 스와치 — 채움=색, 테두리 두께=thickness, 알파=투명, blur=탁도</text>
+<rect x="40" y="130" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="50" y="140" width="80" height="80" rx="4" fill="#7d8792" fill-opacity="0.72" stroke="#000" stroke-width="2"/>
+<text class="l" x="140" y="158">양성자</text>
+<text class="n" x="140" y="176">탁도 haze</text>
+<text class="h" x="140" y="192">Y0.239 V0.573 K0.427 W0.492</text>
+<text class="h" x="140" y="206">C0.02 s0.032 h250.0 a-0.9</text>
+<text class="h" x="140" y="220">3626행</text>
+<rect x="330" y="130" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="340" y="140" width="80" height="80" rx="4" fill="#1e2320" fill-opacity="0.28" stroke="#000" stroke-width="1"/>
+<text class="l" x="430" y="158">protium</text>
+<text class="n" x="430" y="176">투명→암도</text>
+<text class="h" x="430" y="192">Y0.0159 V0.138 K0.862 W0.116</text>
+<text class="h" x="430" y="206">C0.01 s0.04 h160.0 a-1.2</text>
+<text class="h" x="430" y="220">3627행</text>
+<rect x="620" y="130" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="630" y="140" width="80" height="80" rx="4" fill="#cde1f0" fill-opacity="1.0" stroke="#000" stroke-width="2"/>
+<text class="l" x="720" y="158">음성 파이온</text>
+<text class="n" x="720" y="176">brightness</text>
+<text class="h" x="720" y="192">Y0.7326 V0.942 K0.058 W0.804</text>
+<text class="h" x="720" y="206">C0.03 s0.033 h240.0 a-1.9</text>
+<text class="h" x="720" y="220">3629행</text>
+<rect x="910" y="130" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="140" width="80" height="80" rx="4" fill="#d300cc" fill-opacity="1.0" stroke="#000" stroke-width="3"/>
+<text class="l" x="1010" y="158">타우</text>
+<text class="n" x="1010" y="176">크로마</text>
+<text class="h" x="1010" y="192">Y0.1816 V0.826 K0.174 W0.0</text>
+<text class="h" x="1010" y="206">C0.275 s0.456 h330.0 a29.8</text>
+<text class="h" x="1010" y="220">3630행</text>
+<rect x="1200" y="130" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="1210" y="140" width="80" height="80" rx="4" fill="#b44957" fill-opacity="1.0" stroke="#000" stroke-width="3"/>
+<text class="l" x="1300" y="158">뮤온</text>
+<text class="n" x="1300" y="176">색감 tone</text>
+<text class="h" x="1300" y="192">Y0.151 V0.706 K0.294 W0.284</text>
+<text class="h" x="1300" y="206">C0.14 s0.255 h15.0 a16.9</text>
+<text class="h" x="1300" y="220">3631행</text>
+<rect x="40" y="248" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="50" y="258" width="80" height="80" rx="4" fill="#060606" fill-opacity="1.0" stroke="#000" stroke-width="2"/>
+<text class="l" x="140" y="276">뮤온 뉴트리노</text>
+<text class="n" x="140" y="294">검정도</text>
+<text class="h" x="140" y="310">Y0.0017 V0.022 K0.978 W0.022</text>
+<text class="h" x="140" y="324">C0.0 s0.0 h89.9 a0.0</text>
+<text class="h" x="140" y="338">3631행</text>
+<rect x="330" y="248" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="340" y="258" width="80" height="80" rx="4" fill="#636363" fill-opacity="1.0" stroke="#000" stroke-width="1"/>
+<text class="l" x="430" y="276">전자</text>
+<text class="n" x="430" y="294">그레이스케일</text>
+<text class="h" x="430" y="310">Y0.125 V0.389 K0.611 W0.389</text>
+<text class="h" x="430" y="324">C0.0 s0.0 h89.9 a0.0</text>
+<text class="h" x="430" y="338">3632행</text>
+<rect x="620" y="248" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="630" y="258" width="80" height="80" rx="4" fill="#ffc400" fill-opacity="1.0" stroke="#000" stroke-width="1"/>
+<text class="l" x="720" y="276">광자</text>
+<text class="n" x="720" y="294">크로마(고)</text>
+<text class="h" x="720" y="310">Y0.6092 V1.0 K0.0 W0.0</text>
+<text class="h" x="720" y="324">C0.174 s0.205 h86.7 a1.2</text>
+<text class="h" x="720" y="338">3633행</text>
+<rect x="910" y="248" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="258" width="80" height="80" rx="4" fill="#cc2a1b" fill-opacity="1.0" stroke="#000" stroke-width="2"/>
+<text class="l" x="1010" y="276">수산화기</text>
+<text class="n" x="1010" y="294">빨간도</text>
+<text class="h" x="1010" y="310">Y0.1458 V0.801 K0.199 W0.104</text>
+<text class="h" x="1010" y="324">C0.2 s0.364 h30.0 a21.7</text>
+<text class="h" x="1010" y="338">3633행</text>
+<rect x="1200" y="248" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="1210" y="258" width="80" height="80" rx="4" fill="#ffae00" fill-opacity="1.0" stroke="#000" stroke-width="4"/>
+<text class="l" x="1300" y="276">sodium diphosphate</text>
+<text class="n" x="1300" y="294">선명함+레몬노랑</text>
+<text class="h" x="1300" y="310">Y0.5139 V1.0 K0.0 W0.0</text>
+<text class="h" x="1300" y="324">C0.17 s0.211 h75.2 a5.5</text>
+<text class="h" x="1300" y="338">3635행</text>
+<rect x="40" y="366" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="50" y="376" width="80" height="80" rx="4" fill="#f6ede0" fill-opacity="1.0" stroke="#000" stroke-width="2"/>
+<text class="l" x="140" y="394">lghq</text>
+<text class="n" x="140" y="412">광량</text>
+<text class="h" x="140" y="428">Y0.8567 V0.963 K0.037 W0.878</text>
+<text class="h" x="140" y="442">C0.02 s0.021 h80.0 a0.4</text>
+<text class="h" x="140" y="456">3636행</text>
+<rect x="330" y="366" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="340" y="376" width="80" height="80" rx="4" fill="#00d3e4" fill-opacity="0.85" stroke="#000" stroke-width="2"/>
+<text class="l" x="430" y="394">수증기 polariton</text>
+<text class="n" x="430" y="412">크로마(저)</text>
+<text class="h" x="430" y="428">Y0.5208 V0.895 K0.105 W0.0</text>
+<text class="h" x="430" y="442">C0.135 s0.171 h205.4 a-15.3</text>
+<text class="h" x="430" y="456">3637행</text>
+<rect x="620" y="366" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="630" y="376" width="80" height="80" rx="4" fill="#d6b7ff" fill-opacity="1.0" stroke="#000" stroke-width="2"/>
+<text class="l" x="720" y="394">포논</text>
+<text class="n" x="720" y="412">채도+연보라도</text>
+<text class="h" x="720" y="428">Y0.5536 V1.0 K0.0 W0.718</text>
+<text class="h" x="720" y="442">C0.104 s0.125 h303.8 a7.2</text>
+<text class="h" x="720" y="456">3639행</text>
+<rect x="910" y="366" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="376" width="80" height="80" rx="4" fill="#bf9380" fill-opacity="1.0" stroke="#000" stroke-width="2"/>
+<text class="l" x="1010" y="394">양성 파이온</text>
+<text class="n" x="1010" y="412">색차 ΔE</text>
+<text class="h" x="1010" y="428">Y0.3354 V0.749 K0.251 W0.501</text>
+<text class="h" x="1010" y="442">C0.06 s0.086 h45.0 a5.3</text>
+<text class="h" x="1010" y="456">3640행</text>
+<rect x="1200" y="366" width="270" height="100" rx="6" fill="#161b22" stroke="#2d3748"/>
+<rect x="1210" y="376" width="80" height="80" rx="4" fill="#f6f5ee" fill-opacity="1.0" stroke="#000" stroke-width="5"/>
+<text class="l" x="1300" y="394">오메가바리온</text>
+<text class="n" x="1300" y="412">색상+휘도+whiteness</text>
+<text class="h" x="1300" y="428">Y0.9136 V0.966 K0.034 W0.933</text>
+<text class="h" x="1300" y="442">C0.01 s0.01 h100.0 a-0.2</text>
+<text class="h" x="1300" y="456">3641행</text>
+<text class="t" x="40" y="530">B. 채널 소유권 — 한 개체가 한 열을 점유한다 (충돌 2건: 크로마 3중, 색감 2중)</text>
+<text class="h" x="290" y="556"></text>
+<text class="h" x="300" y="556" text-anchor="middle">휘도Y</text>
+<text class="h" x="372" y="556" text-anchor="middle">명도V</text>
+<text class="h" x="444" y="556" text-anchor="middle">암도K</text>
+<text class="h" x="516" y="556" text-anchor="middle">whitenessW</text>
+<text class="h" x="588" y="556" text-anchor="middle">그레이스케일</text>
+<text class="h" x="660" y="556" text-anchor="middle">크로마C</text>
+<text class="h" x="732" y="556" text-anchor="middle">채도s</text>
+<text class="h" x="804" y="556" text-anchor="middle">색상h</text>
+<text class="h" x="876" y="556" text-anchor="middle">빨간도a</text>
+<text class="h" x="948" y="556" text-anchor="middle">투명α</text>
+<text class="h" x="1020" y="556" text-anchor="middle">두께w</text>
+<text class="n" x="44" y="590">1. 양성자</text>
+<rect x="272" y="572" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="572" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="572" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="572" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="572" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="572" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="572" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="572" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="572" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="572" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="953" y="595" text-anchor="middle" style="fill:#000">●</text>
+<rect x="992" y="572" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="634">2. protium</text>
+<rect x="272" y="616" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="616" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="616" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="449" y="639" text-anchor="middle" style="fill:#000">●</text>
+<rect x="488" y="616" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="616" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="616" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="616" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="616" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="616" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="616" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="953" y="639" text-anchor="middle" style="fill:#000">●</text>
+<rect x="992" y="616" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="678">3. 음성 파이온</text>
+<rect x="272" y="660" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="660" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="660" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="660" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="660" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="660" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="660" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="660" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="660" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="660" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="660" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="722">4. 타우</text>
+<rect x="272" y="704" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="704" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="704" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="704" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="704" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="704" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="665" y="727" text-anchor="middle" style="fill:#000">●</text>
+<rect x="704" y="704" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="704" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="704" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="704" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="704" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="766">5. 뮤온</text>
+<rect x="272" y="748" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="748" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="748" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="748" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="748" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="748" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="748" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="748" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="748" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="748" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="748" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="810">6. 뮤온 뉴트리노</text>
+<rect x="272" y="792" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="792" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="792" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="792" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="792" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="593" y="815" text-anchor="middle" style="fill:#000">●</text>
+<rect x="632" y="792" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="792" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="792" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="792" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="792" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="792" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="854">7. 전자</text>
+<rect x="272" y="836" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="836" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="836" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="836" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="836" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="593" y="859" text-anchor="middle" style="fill:#000">●</text>
+<rect x="632" y="836" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="836" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="836" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="836" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="836" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="836" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="898">8. 광자</text>
+<rect x="272" y="880" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="880" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="880" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="880" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="880" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="880" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="665" y="903" text-anchor="middle" style="fill:#000">●</text>
+<rect x="704" y="880" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="880" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="880" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="880" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="880" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="942">9. 수산화기</text>
+<rect x="272" y="924" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="924" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="924" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="924" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="924" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="924" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="924" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="924" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="924" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="881" y="947" text-anchor="middle" style="fill:#000">●</text>
+<rect x="920" y="924" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="924" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="986">10. sodium diphospha</text>
+<rect x="272" y="968" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="968" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="968" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="968" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="968" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="968" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="968" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="968" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="968" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="968" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="968" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="1025" y="991" text-anchor="middle" style="fill:#000">●</text>
+<text class="n" x="44" y="1030">11. lghq</text>
+<rect x="272" y="1012" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="1012" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="377" y="1035" text-anchor="middle" style="fill:#000">●</text>
+<rect x="416" y="1012" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="1012" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="1012" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="1012" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="1012" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="1012" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="1012" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="1012" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="1012" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="1074">12. 수증기 polariton</text>
+<rect x="272" y="1056" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="1056" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="1056" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="1056" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="1056" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="1056" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="665" y="1079" text-anchor="middle" style="fill:#000">●</text>
+<rect x="704" y="1056" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="1056" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="1056" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="1056" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="1056" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="1118">13. 포논</text>
+<rect x="272" y="1100" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="1100" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="1100" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="1100" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="1100" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="1100" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="1100" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="737" y="1123" text-anchor="middle" style="fill:#000">●</text>
+<rect x="776" y="1100" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="1100" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="1100" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="1100" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="1162">14. 양성 파이온</text>
+<rect x="272" y="1144" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="344" y="1144" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="1144" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="1144" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="560" y="1144" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="1144" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="1144" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="1144" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="848" y="1144" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="1144" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="1144" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="n" x="44" y="1206">15. 오메가바리온</text>
+<rect x="272" y="1188" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="305" y="1211" text-anchor="middle" style="fill:#000">●</text>
+<rect x="344" y="1188" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="416" y="1188" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="488" y="1188" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="521" y="1211" text-anchor="middle" style="fill:#000">●</text>
+<rect x="560" y="1188" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="632" y="1188" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="704" y="1188" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="776" y="1188" width="66" height="36" rx="3" fill="#4fd1c5" stroke="#2d3748"/>
+<text class="h" x="809" y="1211" text-anchor="middle" style="fill:#000">●</text>
+<rect x="848" y="1188" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="920" y="1188" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<rect x="992" y="1188" width="66" height="36" rx="3" fill="#161b22" stroke="#2d3748"/>
+<text class="s" x="40" y="1250">검산(원문 배정 그대로): 채널배정 최소색차 2.3 (lghq·오메가바리온) / 종합거리 8.0 (음성 파이온·lghq) · 색상만15분할 최소색차 5.3 (slot9·slot10) / 종합거리 5.3 (slot9·slot10)</text>
+<text class="s" x="40" y="1272">색감(타우·뮤온)·크로마(타우·광자·polariton)는 이 블록에서 중복 배정이다. 나머지 11채널은 1개체=1채널.</text>
+<text class="s" x="40" y="1292">제안 배정(Y계열 L 사다리 + 비색 분리): 최소색차 5.5 (광자·sodium diphosphate) · 최소종합거리 10.0 (뮤온·수산화기) → 원문 배정보다 색 3.2점, 종합 2.0점 벌어진다</text>
+<text class="t" x="40" y="1320">C. 채널 접기 — 이름 20개는 독립축 6개다</text>
+<rect x="40" y="1324" width="1420" height="34" rx="4" fill="#161b22" stroke="#2d3748"/>
+<text class="l" x="54" y="1344">Y 휘도축</text>
+<text class="n" x="200" y="1344">9개: 휘도·광도·광량·명도·brightness·whiteness·검정도·암도·그레이스케일</text>
+<text class="h" x="1000" y="1344">Y(luminance) 하나. V=1-K 정의상 같은 축</text>
+<rect x="40" y="1366" width="1420" height="34" rx="4" fill="#161b22" stroke="#2d3748"/>
+<text class="l" x="54" y="1386">C 크로마축</text>
+<text class="n" x="200" y="1386">5개: 크로마·채도·색감·색조·색도</text>
+<text class="h" x="1000" y="1386">CIELAB C*. s=C/L이라 r=0.972</text>
+<rect x="40" y="1408" width="1420" height="34" rx="4" fill="#161b22" stroke="#2d3748"/>
+<text class="l" x="54" y="1428">h 색상축</text>
+<text class="n" x="200" y="1428">1개: 색상</text>
+<text class="h" x="1000" y="1428">hue angle. C*와 직교</text>
+<rect x="40" y="1450" width="1420" height="34" rx="4" fill="#161b22" stroke="#2d3748"/>
+<text class="l" x="54" y="1470">α 투명축</text>
+<text class="n" x="200" y="1470">2개: 투명·탁도</text>
+<text class="h" x="1000" y="1470">알파. 색 아님</text>
+<rect x="40" y="1492" width="1420" height="34" rx="4" fill="#161b22" stroke="#2d3748"/>
+<text class="l" x="54" y="1512">w 두께축</text>
+<text class="n" x="200" y="1512">1개: 두께·thickness</text>
+<text class="h" x="1000" y="1512">stroke width</text>
+<rect x="40" y="1534" width="1420" height="34" rx="4" fill="#161b22" stroke="#2d3748"/>
+<text class="l" x="54" y="1554">blur 선명축</text>
+<text class="n" x="200" y="1554">1개: 선명함</text>
+<text class="h" x="1000" y="1554">edge blur</text>
+<text class="s" x="40" y="1600">상관 실측 r(명도,암도)=-1.000 (정의상 −1) · r(크로마,채도)=0.972 · r(휘도,명도)=0.780 · r(휘도,whiteness)=0.627</text>
+</svg>

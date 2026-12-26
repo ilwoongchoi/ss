@@ -1,0 +1,7 @@
+독립축,묶이는 이름 수,묶이는 이름,근거
+Y 휘도축,9,휘도·광도·광량·명도·brightness·whiteness·검정도·암도·그레이스케일,Y(luminance) 하나. V=1-K 정의상 같은 축
+C 크로마축,5,크로마·채도·색감·색조·색도,CIELAB C*. s=C/L이라 r=0.972
+h 색상축,1,색상,hue angle. C*와 직교
+α 투명축,2,투명·탁도,알파. 색 아님
+w 두께축,1,두께·thickness,stroke width
+blur 선명축,1,선명함,edge blur
