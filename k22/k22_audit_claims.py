@@ -163,6 +163,37 @@ def sl(n): return [r for r in rows if r['슬롯']==str(n)][0]
 chk('america 폐기입자', sl(41)['폐기입자'], 'anticharm quark')
 chk('australia(124) 폐기입자', sl(124)['폐기입자'], 'higgsino')
 chk('폐기입자↔L2 중복', [r['슬롯'] for r in rows if r['폐기입자'].strip() and any(r['폐기입자'].strip().lower() in o['음식생화학분자(L2)'].strip().lower() for o in rows if o is not r)], [])
+
+# §25: 원소 축 독립성 — 슬롯 순서와 Z 상관, 원소 블록과 비트 축 상호정보량
+import math as _math, collections as _coll
+_pairs=[]
+for r in rows:
+    mm=re.match(r'[A-Za-z]+\((\d+)\)', r['원소'].strip())
+    if mm: _pairs.append((int(r['슬롯']), int(mm.group(1))))
+def _rank(v):
+    s=sorted(range(len(v)), key=lambda i: v[i]); rk=[0]*len(v)
+    for pos,i in enumerate(s): rk[i]=pos+1
+    return rk
+_xs=[a for a,_ in _pairs]; _ys=[b for _,b in _pairs]; _n=len(_xs)
+_rx,_ry=_rank(_xs),_rank(_ys); _mx=sum(_rx)/_n; _my=sum(_ry)/_n
+_sp=(sum((a-_mx)*(b-_my) for a,b in zip(_rx,_ry))/( _math.sqrt(sum((a-_mx)**2 for a in _rx))*_math.sqrt(sum((b-_my)**2 for b in _ry)) ))
+chk('슬롯-Z 스피어만(2자리)', round(_sp,2), 0.09)
+def _block(z):
+    if z in (1,2) or 3<=z<=4 or 11<=z<=12 or 19<=z<=20 or 37<=z<=38 or 55<=z<=56 or 87<=z<=88: return 's'
+    if 5<=z<=10 or 13<=z<=18 or 31<=z<=36 or 49<=z<=54 or 81<=z<=86 or 113<=z<=118: return 'p'
+    if 21<=z<=30 or 39<=z<=48 or 72<=z<=80 or 104<=z<=112: return 'd'
+    return 'f'
+_s2={int(r['슬롯']):r for r in rows}
+_sub=[_s2[s] for s,_ in _pairs]; _az=[_block(z) for _,z in _pairs]
+def _mi(a,b):
+    N=len(a); pa=_coll.Counter(a); pb=_coll.Counter(b); pab=_coll.Counter(zip(a,b)); v=0.0
+    for (x,y),cnt in pab.items(): v += cnt/N*_math.log2((cnt/N)/((pa[x]/N)*(pb[y]/N)))
+    return v
+chk('MI(원소블록,벡터그룹)(3자리)', round(_mi(_az,[r['벡터그룹'].strip() for r in _sub]),3), 0.385)
+chk('MI(원소블록,과거/현재)(3자리)', round(_mi(_az,[r['과거/현재'].strip() for r in _sub]),3), 0.012)
+_gl=[r for r in rows if 'gleysol' in r['토양(L4)'].lower()]
+chk('Gleysol 행', len(_gl), 6)
+chk('Gleysol 벡터그룹 종류', len({r['벡터그룹'].strip() for r in _gl}), 5)
 chk('CoQ_연계 기입 행', sum(1 for r in rows if r['CoQ_연계'].strip()), 24)
 print('통과 %d / 전체 %d'%(len(ok), len(ok)+len(bad)))
 for b in bad: print('  불일치:',b)
