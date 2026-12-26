@@ -237,7 +237,7 @@ if os.path.exists('K22_COLOR_PALETTE.csv') and os.path.exists('K22_COLOR_PATH.cs
     chk('무색 입자 채도<0.15 (거짓 색 없음)', all(_sat(r['hex'])<0.15 for r in _gray), True)
     _spec=[r for r in _pal if 'nm' in r['정의']]
     chk('파장 입자 채도>0.5', all(_sat(r['hex'])>0.5 for r in _spec), True)
-    chk('경로 ΔE 열', [r['dE_직전'] for r in _path[1:4]], ['0.0','5.8','0.0'])
+    chk('경로 ΔE 열', [r['dE_직전'] for r in _path[1:4]], ['0.0','24.0','0.0'])
     chk('경로 마지막 단계', _path[-1]['이름'], 'T 정션 분기(반격 L/R)')
     chk('W분기 재합성 채도(수식)', round(math.hypot(0.2+0.2*math.cos(math.pi),0.2*math.sin(math.pi))/2,4), 0.0)
 

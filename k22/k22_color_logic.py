@@ -90,9 +90,8 @@ for i,(nm,kf,pt,op) in enumerate(PATH,1):
     rgb = oklab2rgb(lab)
     phex=[r[3] for r in pal_rows if r[1]==pt][0]
     prgb=oklab2rgb(rgb2oklab(tuple(int(phex[j:j+2],16)/255 for j in (1,3,5))))
-    comp=(0.7*rgb2oklab(lab)[0]+0.3*rgb2oklab(prgb)[0],
-          0.7*rgb2oklab(lab)[1]+0.3*rgb2oklab(prgb)[1],
-          0.7*rgb2oklab(lab)[2]+0.3*rgb2oklab(prgb)[2])
+    plab=rgb2oklab(prgb)
+    comp=(0.7*lab[0]+0.3*plab[0], 0.7*lab[1]+0.3*plab[1], 0.7*lab[2]+0.3*plab[2])
     crgb=oklab2rgb(comp)
     de='' if prev is None else round(dE(prev,crgb),1)
     rows.append(dict(단계=i,이름=nm,채움=kf,테두리=pt,연산=op,H=H,C=C,L=L,

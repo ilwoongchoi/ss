@@ -52,88 +52,88 @@ text{font-family:'Noto Sans KR','DejaVu Sans',sans-serif}
 <text class="n" x="1276" y="288">pines demon (무색)</text>
 <text class="h" x="1276" y="300">#4e4c53</text>
 <text class="t" x="40" y="340">B. 12단계 경로 — 셀색 = 0.7·채움 + 0.3·테두리</text>
-<rect x="40" y="360" width="500" height="86" rx="8" fill="#ce5e25" stroke="#ffe200" stroke-width="5"/>
+<rect x="40" y="360" width="500" height="86" rx="8" fill="#dfa81a" stroke="#ffe200" stroke-width="5"/>
 <text class="l" x="54" y="384" style="fill:#000">1. 똥(대장) 저장수 빠짐</text>
 <text class="n" x="54" y="404" style="fill:#111">채움 단기 · 테두리 Na 589nm</text>
 <text class="h" x="54" y="422" style="fill:#222">출발: 단기 = H75 C0.14 L0.70</text>
-<text class="h" x="54" y="436" style="fill:#222">#ce5e25 · 채움#d0901e · 테두리#ffe200</text>
-<rect x="40" y="472" width="500" height="86" rx="8" fill="#ce5e25" stroke="#ffe200" stroke-width="5"/>
+<text class="h" x="54" y="436" style="fill:#222">#dfa81a · 채움#d0901e · 테두리#ffe200</text>
+<rect x="40" y="472" width="500" height="86" rx="8" fill="#dfa81a" stroke="#ffe200" stroke-width="5"/>
 <text class="l" x="54" y="496" style="fill:#000">2. Na2H2P2O7 방출</text>
 <text class="n" x="54" y="516" style="fill:#111">채움 단기 · 테두리 Na 589nm</text>
 <text class="h" x="54" y="534" style="fill:#222">인산나트륨 이인산: 색 연산 없음(무기염) = 채움 불변</text>
-<text class="h" x="54" y="548" style="fill:#222">#ce5e25 · 채움#d0901e · 테두리#ffe200</text>
+<text class="h" x="54" y="548" style="fill:#222">#dfa81a · 채움#d0901e · 테두리#ffe200</text>
 <path d="M290 448 L290 470" stroke="#4a5568" stroke-width="2" marker-end="url(#a1)"/>
 <text class="h" x="300" y="464">ΔE=0.0</text>
-<rect x="40" y="584" width="500" height="86" rx="8" fill="#ea6600" stroke="#ffe200" stroke-width="5"/>
+<rect x="40" y="584" width="500" height="86" rx="8" fill="#d0cbff" stroke="#ffe200" stroke-width="5"/>
 <text class="l" x="54" y="608" style="fill:#000">3. 신경 긁힘/손상</text>
 <text class="n" x="54" y="628" style="fill:#111">채움 트라우마(광자) · 테두리 Na 589nm</text>
 <text class="h" x="54" y="646" style="fill:#222">단기→트라우마: H75→H285 (ΔH=210, 최단호 −150), C×1.43</text>
-<text class="h" x="54" y="660" style="fill:#222">#ea6600 · 채움#c3b7ff · 테두리#ffe200</text>
+<text class="h" x="54" y="660" style="fill:#222">#d0cbff · 채움#c3b7ff · 테두리#ffe200</text>
 <path d="M290 560 L290 582" stroke="#4a5568" stroke-width="2" marker-end="url(#a1)"/>
-<text class="h" x="300" y="576">ΔE=5.8</text>
-<rect x="40" y="696" width="500" height="86" rx="8" fill="#ea6600" stroke="#ffe200" stroke-width="5"/>
+<text class="h" x="300" y="576">ΔE=24.0</text>
+<rect x="40" y="696" width="500" height="86" rx="8" fill="#d0cbff" stroke="#ffe200" stroke-width="5"/>
 <text class="l" x="54" y="720" style="fill:#000">4. 좌: 나트륨 증기</text>
 <text class="n" x="54" y="740" style="fill:#111">채움 트라우마(광자) · 테두리 Na 589nm</text>
 <text class="h" x="54" y="758" style="fill:#222">분기 L: 파장 589nm 고정</text>
-<text class="h" x="54" y="772" style="fill:#222">#ea6600 · 채움#c3b7ff · 테두리#ffe200</text>
+<text class="h" x="54" y="772" style="fill:#222">#d0cbff · 채움#c3b7ff · 테두리#ffe200</text>
 <path d="M290 672 L290 694" stroke="#4a5568" stroke-width="2" marker-end="url(#a1)"/>
 <text class="h" x="300" y="688">ΔE=0.0</text>
-<rect x="40" y="808" width="500" height="86" rx="8" fill="#e67100" stroke="#e1ff00" stroke-width="5"/>
+<rect x="40" y="808" width="500" height="86" rx="8" fill="#c7d4ff" stroke="#e1ff00" stroke-width="5"/>
 <text class="l" x="54" y="832" style="fill:#000">5. 우: 황+수산화기</text>
 <text class="n" x="54" y="852" style="fill:#111">채움 트라우마(광자) · 테두리 S 570nm</text>
 <text class="h" x="54" y="870" style="fill:#222">분기 R: Δλ=19nm → ΔH≈6° (거의 동일 색)</text>
-<text class="h" x="54" y="884" style="fill:#222">#e67100 · 채움#c3b7ff · 테두리#e1ff00</text>
+<text class="h" x="54" y="884" style="fill:#222">#c7d4ff · 채움#c3b7ff · 테두리#e1ff00</text>
 <path d="M290 784 L290 806" stroke="#4a5568" stroke-width="2" marker-end="url(#a1)"/>
-<text class="h" x="300" y="800">ΔE=2.4</text>
-<rect x="40" y="920" width="500" height="86" rx="8" fill="#963939" stroke="#788284" stroke-width="5"/>
+<text class="h" x="300" y="800">ΔE=2.5</text>
+<rect x="40" y="920" width="500" height="86" rx="8" fill="#628d5e" stroke="#788284" stroke-width="5"/>
 <text class="l" x="54" y="944" style="fill:#000">6. 상단 하늘로 증발</text>
 <text class="n" x="54" y="964" style="fill:#111">채움 공간자아 · 테두리 OH- (무색)</text>
 <text class="h" x="54" y="982" style="fill:#222">L+0.20, C−0.03 (기상 = 채도 빠짐)</text>
-<text class="h" x="54" y="996" style="fill:#222">#963939 · 채움#57914a · 테두리#788284</text>
+<text class="h" x="54" y="996" style="fill:#222">#628d5e · 채움#57914a · 테두리#788284</text>
 <path d="M290 896 L290 918" stroke="#4a5568" stroke-width="2" marker-end="url(#a1)"/>
-<text class="h" x="300" y="912">ΔE=21.9</text>
-<rect x="40" y="1032" width="500" height="86" rx="8" fill="#963939" stroke="#788284" stroke-width="5"/>
+<text class="h" x="300" y="912">ΔE=30.5</text>
+<rect x="40" y="1032" width="500" height="86" rx="8" fill="#628d5e" stroke="#788284" stroke-width="5"/>
 <text class="l" x="54" y="1056" style="fill:#000">7. 우측 횡이동</text>
 <text class="n" x="54" y="1076" style="fill:#111">채움 공간자아 · 테두리 OH- (무색)</text>
 <text class="h" x="54" y="1094" style="fill:#222">H 고정, L 유지</text>
-<text class="h" x="54" y="1108" style="fill:#222">#963939 · 채움#57914a · 테두리#788284</text>
+<text class="h" x="54" y="1108" style="fill:#222">#628d5e · 채움#57914a · 테두리#788284</text>
 <path d="M290 1008 L290 1030" stroke="#4a5568" stroke-width="2" marker-end="url(#a1)"/>
 <text class="h" x="300" y="1024">ΔE=0.0</text>
-<rect x="40" y="1144" width="500" height="86" rx="8" fill="#8f2d2e" stroke="#6a615f" stroke-width="5"/>
+<rect x="40" y="1144" width="500" height="86" rx="8" fill="#5f8352" stroke="#6a615f" stroke-width="5"/>
 <text class="l" x="54" y="1168" style="fill:#000">8. 프랑스 공간자아 셀 낙하</text>
 <text class="n" x="54" y="1188" style="fill:#111">채움 공간자아 · 테두리 microwave 12cm</text>
 <text class="h" x="54" y="1206" style="fill:#222">하강: L−0.10 (중력 = 어두워짐)</text>
-<text class="h" x="54" y="1220" style="fill:#222">#8f2d2e · 채움#57914a · 테두리#6a615f</text>
+<text class="h" x="54" y="1220" style="fill:#222">#5f8352 · 채움#57914a · 테두리#6a615f</text>
 <path d="M290 1120 L290 1142" stroke="#4a5568" stroke-width="2" marker-end="url(#a1)"/>
 <text class="h" x="300" y="1136">ΔE=3.0</text>
-<rect x="40" y="1256" width="500" height="86" rx="8" fill="#a03838" stroke="#6a615f" stroke-width="5"/>
+<rect x="40" y="1256" width="500" height="86" rx="8" fill="#b18241" stroke="#6a615f" stroke-width="5"/>
 <text class="l" x="54" y="1280" style="fill:#000">9. 프랑스 셀 하단 마이크로파</text>
 <text class="n" x="54" y="1300" style="fill:#111">채움 단기 · 테두리 microwave 12cm</text>
 <text class="h" x="54" y="1318" style="fill:#222">H→30 (열), C→0.05</text>
-<text class="h" x="54" y="1332" style="fill:#222">#a03838 · 채움#d0901e · 테두리#6a615f</text>
+<text class="h" x="54" y="1332" style="fill:#222">#b18241 · 채움#d0901e · 테두리#6a615f</text>
 <path d="M290 1232 L290 1254" stroke="#4a5568" stroke-width="2" marker-end="url(#a1)"/>
-<text class="h" x="300" y="1248">ΔE=4.5</text>
-<rect x="40" y="1368" width="500" height="86" rx="8" fill="#a03838" stroke="#6a615f" stroke-width="5"/>
+<text class="h" x="300" y="1248">ΔE=12.1</text>
+<rect x="40" y="1368" width="500" height="86" rx="8" fill="#b18241" stroke="#6a615f" stroke-width="5"/>
 <text class="l" x="54" y="1392" style="fill:#000">10. 프랑스 레이블 셀 통과</text>
 <text class="n" x="54" y="1412" style="fill:#111">채움 단기 · 테두리 microwave 12cm</text>
 <text class="h" x="54" y="1430" style="fill:#222">벽 통과: 색 불변, 알파 0.5</text>
-<text class="h" x="54" y="1444" style="fill:#222">#a03838 · 채움#d0901e · 테두리#6a615f</text>
+<text class="h" x="54" y="1444" style="fill:#222">#b18241 · 채움#d0901e · 테두리#6a615f</text>
 <path d="M290 1344 L290 1366" stroke="#4a5568" stroke-width="2" marker-end="url(#a1)"/>
 <text class="h" x="300" y="1360">ΔE=0.0</text>
-<rect x="40" y="1480" width="500" height="86" rx="8" fill="#b54e4c" stroke="#a4a4a4" stroke-width="5"/>
+<rect x="40" y="1480" width="500" height="86" rx="8" fill="#c49757" stroke="#a4a4a4" stroke-width="5"/>
 <text class="l" x="54" y="1504" style="fill:#000">11. 우측벽 W boson 상승</text>
 <text class="n" x="54" y="1524" style="fill:#111">채움 단기 · 테두리 W boson (무색 연산자)</text>
 <text class="h" x="54" y="1542" style="fill:#222">무채색 연산자 부착: C→0 준비</text>
-<text class="h" x="54" y="1556" style="fill:#222">#b54e4c · 채움#d0901e · 테두리#a4a4a4</text>
+<text class="h" x="54" y="1556" style="fill:#222">#c49757 · 채움#d0901e · 테두리#a4a4a4</text>
 <path d="M290 1456 L290 1478" stroke="#4a5568" stroke-width="2" marker-end="url(#a1)"/>
 <text class="h" x="300" y="1472">ΔE=6.6</text>
-<rect x="40" y="1592" width="500" height="86" rx="8" fill="#cf563b" stroke="#a4a4a4" stroke-width="5"/>
+<rect x="40" y="1592" width="500" height="86" rx="8" fill="#b8b3ff" stroke="#a4a4a4" stroke-width="5"/>
 <text class="l" x="54" y="1616" style="fill:#000">12. T 정션 분기(반격 L/R)</text>
 <text class="n" x="54" y="1636" style="fill:#111">채움 트라우마(광자) · 테두리 W boson (무색 연산자)</text>
 <text class="h" x="54" y="1654" style="fill:#222">H±90 두 갈래</text>
-<text class="h" x="54" y="1668" style="fill:#222">#cf563b · 채움#c3b7ff · 테두리#a4a4a4</text>
+<text class="h" x="54" y="1668" style="fill:#222">#b8b3ff · 채움#c3b7ff · 테두리#a4a4a4</text>
 <path d="M290 1568 L290 1590" stroke="#4a5568" stroke-width="2" marker-end="url(#a1)"/>
-<text class="h" x="300" y="1584">ΔE=6.2</text>
+<text class="h" x="300" y="1584">ΔE=21.8</text>
 <defs><marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#4a5568"/></marker><marker id="a2" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#e8ecf1"/></marker></defs>
 <text class="t" x="620" y="340">C. W boson T 정션 — ±90° 분기와 재합성</text>
 <path d="M780 560 L780 470" stroke="#e8ecf1" stroke-width="3" marker-end="url(#a2)"/>
