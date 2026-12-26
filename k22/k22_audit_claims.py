@@ -148,6 +148,9 @@ chk('america L2', ame[0]['음식생화학분자(L2)'].strip().upper(), 'SODIUM D
 leb=[r for r in rows if r['벡터그룹']=='lebanon']
 chk('lebanon 그룹 과거 행', [r['슬롯'] for r in leb if '과거' in r['과거/현재']], ['41'])
 # 폐기입자 축 전수 확인
+chk('폐기입자 고유', len({r['폐기입자'].strip() for r in rows}), 128)
+chk('입자(L1) 고유', len({r['입자(L1)'].strip() for r in rows}), 119)
+chk('빈칸 총수', sum(1 for r in rows for v in r.values() if not str(v).strip()), 581)
 chk('폐기입자 공란', sum(1 for r in rows if not r['폐기입자'].strip()), 0)
 chk('폐기역할 공란', sum(1 for r in rows if not r['폐기역할'].strip()), 0)
 def sl(n): return [r for r in rows if r['슬롯']==str(n)][0]
