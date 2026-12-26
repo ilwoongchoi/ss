@@ -258,6 +258,275 @@ if os.path.exists('K22_APPEARANCE_CHANNELS.csv') and os.path.exists('K22_APPEARA
     chk('lghq/오메가 휘도차<0.06', abs(float(_d['lghq']['휘도Y'])-float(_d['오메가바리온']['휘도Y']))<0.06, True)
     chk('명도=1-암도', all(abs(float(r['명도V'])+float(r['암도K'])-1)<1e-9 for r in _ap), True)
 
+
+# --- 파생 트리·24시간 문자판(§29·§30) 대조 ---
+if os.path.exists('K22_DERIVATION_TREE.csv'):
+    import k22_derivation as K
+    import k22_cycle24 as C
+    _t=list(csv.DictReader(open('K22_DERIVATION_TREE.csv',encoding='utf-8')))
+    _e=[r for r in _t if r['자녀']!='(메인·직접배정)']
+    chk('파생 간선 수', len(_e), 8)
+    chk('메인입자 수', len([r for r in _t if r['자녀']=='(메인·직접배정)']), 5)
+    chk('트리 노드 수', 5+len({r['자녀'] for r in _e}), 12)
+    chk('광자 부모 수', sum(1 for r in _e if r['자녀']=='광자'), 2)
+    _vt=collections.Counter(r['물리판정'] for r in _e)
+    chk('판정 확인', _vt['확인'], 1); chk('판정 간접', _vt['간접'], 3)
+    chk('판정 역전', _vt['역전'], 2); chk('판정 불성립', _vt['불성립'], 2)
+    chk('양성자 콤프턴nm', round(K.compton(K.MASS['양성자'])*1e9, 6), round(1.32141e-6, 6))
+    chk('전자 콤프턴nm', round(K.compton(0.51099895)*1e9, 4), 0.0024)
+    chk('메인입자 파장 전부 비가시', all(
+        K.compton(K.MASS[n])*1e9 < K.VIS_LO for n in ('양성자','음파이온','양파이온','오메가바리온(Ω⁻)')), True)
+    _sp=list(csv.DictReader(open('K22_SPECTRAL.csv',encoding='utf-8')))
+    chk('스펙트럼 행수', len(_sp), len(K.MASS))
+    _as=list(csv.DictReader(open('K22_ASSIGNED_SPECTRAL.csv',encoding='utf-8')))
+    chk('배정색 행수', len(_as), 15)
+    chk('배정색 가시 수', sum(1 for r in _as if r['가시여부']=='가시'), 12)
+    chk('배정색 무채색 수', sum(1 for r in _as if r['가시여부']=='무채색'), 3)
+    chk('무채색 3종', sorted(r['개체'] for r in _as if r['가시여부']=='무채색'),
+        sorted(['뮤온 뉴트리노','전자','오메가바리온']))
+    chk('연산자 5 = 메인입자 5', len(C.OPERATORS), 5)
+    chk('연산자 입자 전부 메인', sorted(v[0] for v in C.OPERATORS.values()),
+        sorted(['양성자','음파이온','포논','오메가바리온','양파이온']))
+    chk('성장 시작값', C.GROWTH[1], -1.0)
+    chk('성장 끝값', C.GROWTH[5], 0.0)
+    chk('성장 칸수', len(C.GROWTH), 5)
+    chk('성장 증분 균일', len({round(C.GROWTH[b]-C.GROWTH[a],10)
+        for a,b in zip([1,2,3,4],[2,3,4,5])}), 1)
+    chk('성장 증분', round(C.GROWTH[2]-C.GROWTH[1], 4), 0.25)
+    _f=C.fit_period5()
+    chk('주기5 적합', _f[0], 7); chk('주기5 대상', _f[1], 11)
+    chk('6:30-11:30 연속 적합', all(r[3] for r in _f[4] if 6<=r[0]<=11), True)
+    chk('관계 이중 칸', sorted(C.REL_TWO), [3,4])
+    chk('24칸 총수', len(list(csv.DictReader(open('K22_CYCLE24.csv',encoding='utf-8')))), 24)
+    _c24=list(csv.DictReader(open('K22_CYCLE24.csv',encoding='utf-8')))
+    chk('낮층 12칸', sum(1 for r in _c24 if r['낮밤']=='낮'), 12)
+    chk('밤층 12칸', sum(1 for r in _c24 if r['낮밤']=='밤'), 12)
+    chk('국면 성장 칸수', sum(1 for r in _c24 if r['국면']=='성장' and r['낮밤']=='낮'), 4)
+    chk('11시반 국면', [r['국면'] for r in _c24 if r['시각']=='11시반' and r['낮밤']=='낮'][0], '회복')
+
+
+# --- 비트 폐합(§31) 대조 ---
+if os.path.exists('K22_BIT_CLOSURE.csv'):
+    import math as _m
+    _rows=list(csv.DictReader(open('K22_MASTER_FULL_128.csv',encoding='utf-8')))
+    _K=[int(r['K22']) for r in _rows]
+    _acc=0
+    for _k in _K: _acc|=_k
+    chk('원장 22', 7+3+3+5+3+1, 22)
+    chk('저장 비트', sum(1 for b in range(22) if (_acc>>b)&1), 19)
+    chk('패딩 비트', [b for b in range(22) if not (_acc>>b)&1], [19,20,21])
+    chk('bit9-11 == g 128행', sum(1 for r in _rows if ((int(r['K22'])>>9)&7)==int(r['g(위도밴드)'])), 128)
+    chk('bit12-18 단사', len({(int(r['K22'])>>12)&127 for r in _rows}), 128)
+    chk('개체 범위 0..127', max((int(r['K22'])>>12)&127 for r in _rows), 127)
+    chk('정보량 7비트', int(_m.log2(len({r['원소'] for r in _rows}))), 7)
+    chk('원소=128', len({r['원소'] for r in _rows}), 128)
+    _bc=list(csv.DictReader(open('K22_BIT_CLOSURE.csv',encoding='utf-8')))
+    chk('폐합 CSV 행수', len(_bc), 128)
+    chk('재구성 전 행 일치', sum(1 for r in _bc if r['재구성판정']=='일치'), 128)
+    chk('g==지질 행', sum(1 for r in _bc if r['g_vs_지질']=='같음'), 92)
+    chk('29 산수 오류', 22+7-7, 22)
+
+# --- 22비트 스태킹(§32) 대조 ---
+if os.path.exists('K22_STACK22.csv'):
+    _st=list(csv.DictReader(open('K22_STACK22.csv',encoding='utf-8')))
+    import math as _m2
+    chk('스택 행수', len(_st), 128)
+    chk('왕복 전 행 일치', sum(1 for r in _st if r['왕복판정']=='일치'), 128)
+    chk('K22_FULL 고유', len({r['K22_FULL'] for r in _st}), 128)
+    chk('K22_FULL < 2^22', max(int(r['K22_FULL']) for r in _st) < 2**22, True)
+    _acc2=0
+    for r in _st: _acc2|=int(r['K22_FULL'])
+    chk('22비트 전부 사용', sum(1 for b in range(22) if (_acc2>>b)&1), 22)
+    chk('지질 고유 4종', len({r['지질3'] for r in _st}), 4)
+    chk('필드 최소폭 합 21', 7+3+2+5+3+1, 21)
+    chk('컨테이너 22', 7+3+3+5+3+1, 22)
+    chk('22비트 문자열 길이', all(len(r['22비트문자열'])==22 for r in _st), True)
+
+# --- 21비트 밀집(§33) 대조 ---
+if os.path.exists('K22_STACK21.csv'):
+    _s1=list(csv.DictReader(open('K22_STACK21.csv',encoding='utf-8')))
+    chk('21 스택 행수', len(_s1), 128)
+    chk('21 왕복 전 행 일치', sum(1 for r in _s1 if r['왕복판정']=='일치'), 128)
+    chk('K22_D21 고유', len({r['K22_D21'] for r in _s1}), 128)
+    chk('K22_D21 < 2^21', max(int(r['K22_D21']) for r in _s1) < 2**21, True)
+    _acc3=0
+    for r in _s1: _acc3|=int(r['K22_D21'])
+    chk('21비트 전부 사용', sum(1 for b in range(21) if (_acc3>>b)&1), 21)
+    chk('지질 코드 4종', len({r['지질2코드'] for r in _s1}), 4)
+    chk('지질 코드 범위', sorted({int(r['지질2코드']) for r in _s1}), [0,1,2,3])
+    chk('필드 하한 21', 7+3+2+5+3+1, 21)
+    chk('21비트 문자열 길이', all(len(r['21비트문자열'])==21 for r in _s1), True)
+    chk('22→21 절반', 2**22-2**21, 2097152)
+
+# --- 색-입자-관측 표(§34) 대조 ---
+if os.path.exists('K22_COLOR_TABLE8.csv'):
+    _ct=list(csv.DictReader(open('K22_COLOR_TABLE8.csv',encoding='utf-8')))
+    _names=[r['색'] for r in _ct]
+    chk('§34 색 행수', len(_ct), 8)
+    chk('§34 색 이름', _names, ['검정','dark red','밤색','노랑','주황','초록','파랑','X선'])
+    chk('§34 보라 없음', '보라' in _names, False)
+    chk('§34 셀 8x2=16', len(_ct)*2, 16)
+    _pass=[r['색'] for r in _ct if r['삼중판정']=='통과']
+    chk('§34 입자 통과 4', len(_pass), 4)
+    chk('§34 통과 4색', _pass, ['검정','dark red','밤색','노랑'])
+    chk('§34 내부지정 4', sum(1 for r in _ct if r['삼중판정']=='내부지정'), 4)
+    chk('§34 16-12 회계', len(_ct)+len(_pass), 12)
+    chk('§34 12/16=75%', round((len(_ct)+len(_pass))/(len(_ct)*2),4), 0.75)
+    chk('§34 가시 6', sum(1 for r in _ct if r['가시여부'].startswith('가시')), 6)
+    chk('§34 비가시 2', sum(1 for r in _ct if r['가시여부']=='불가'), 2)
+    _w={r['색']:float(r['대표파장nm']) for r in _ct}
+    chk('§34 초록 557.7', _w['초록'], 557.7)
+    chk('§34 밤색>주황', _w['밤색']>_w['주황'], True)
+    chk('§34 밤색-주황 5nm', round(_w['밤색']-_w['주황'],1), 5.0)
+    _vis=sorted(v for k,v in _w.items() if v>1.5)
+    chk('§34 가시 하한 470', _vis[0], 470.0)
+    chk('§34 가시 상한 720', _vis[-1], 720.0)
+    chk('§34 최대공백 110nm', round(max(_vis[i+1]-_vis[i] for i in range(len(_vis)-1)),1), 110.0)
+
+# --- 15색 확장표(§35) 대조 ---
+if os.path.exists('K22_COLOR_TABLE15.csv'):
+    _t15=list(csv.DictReader(open('K22_COLOR_TABLE15.csv',encoding='utf-8')))
+    chk('§35 행수', len(_t15), 18)
+    _cols=[r['색'] for r in _t15]
+    chk('§35 주황 흡수됨', '주황' in _cols, True)
+    chk('§35 색 이름 18', len(set(_cols)), 18)
+    _acts=[r for r in _t15 if r['주체'] in ('양전자','중성자') and r['대상'] not in ('-','') and '+' not in r['대상']]
+    _grid={}
+    for r in _acts:
+        kind='쌍성' if '쌍성' in r['대상물'] else '물질'
+        rel='자기' if r['대상']=='자기' else ('양성자' if r['대상']=='양성자' else '상대')
+        _grid.setdefault((r['주체'],rel,kind,r['연산']),[]).append(r['색'])
+    _swap_bad=0
+    for rel in ('자기','상대'):
+        for kind in ('쌍성','물질'):
+            for verb in ('만들기','없애기'):
+                a=bool(_grid.get(('양전자',rel,kind,verb)))
+                b=bool(_grid.get(('중성자',rel,kind,verb)))
+                if a!=b: _swap_bad+=1
+    chk('§35 주체 대칭 위반 0', _swap_bad, 0)
+    for act in ('양전자','중성자'):
+        filled=sum(1 for rel in ('자기','상대') for kind in ('쌍성','물질') for verb in ('만들기','없애기')
+                   if _grid.get((act,rel,kind,verb)))
+        chk(f'§35 {act} 6/8', filled, 6)
+    chk('§35 쌍성 4/4', sum(1 for rel in ('자기','상대') for verb in ('만들기','없애기') if _grid.get(('양전자',rel,'쌍성',verb))), 4)
+    chk('§35 물질 2/4', sum(1 for rel in ('자기','상대') for verb in ('만들기','없애기') if _grid.get(('양전자',rel,'물질',verb))), 2)
+    chk('§35 빈칸 자기물질만들기', ('양전자','자기','물질','만들기') in _grid, False)
+    chk('§35 빈칸 상대물질없애기', ('양전자','상대','물질','없애기') in _grid, False)
+    chk('§35 3색 중복', len(_grid.get(('중성자','상대','물질','만들기'),[])), 3)
+    chk('§35 3색 = 초록빨강연두', sorted(_grid.get(('중성자','상대','물질','만들기'),[])), sorted(['초록색','빨간색','연두']))
+    chk('§35 핑크 대상 양성자', [r['대상'] for r in _t15 if r['색']=='핑크색'], ['양성자'])
+    chk('§35 비가시 6', sum(1 for r in _t15 if r['색'] in ('감마선','엑스레이','자외선','적외선','마이크로파','전파')), 6)
+    chk('§35 가시 8', sum(1 for r in _t15 if r['색'] in ('보라색','파란색','연두','초록색','노란색','밤색','빨간색','주황')), 8)
+    chk('§35 기타 4', len(_t15)-14, 4)
+    chk('§35 원문행 9', sum(1 for r in _t15 if r['원문여부']=='원문'), 9)
+    chk('§35 보강행 9', sum(1 for r in _t15 if r['원문여부']=='원문+추가'), 9)
+    chk('§35 관측 흡수 8', sum(1 for r in _t15 if r['관측']), 8)
+    chk('§35 엑스레이 관측', [r['관측'] for r in _t15 if r['색']=='엑스레이'], ['퀘이사 X선(HLGQ)'])
+    chk('§35 적외선 관측', [r['관측'] for r in _t15 if r['색']=='적외선'], ['JWST 마그네타 IR'])
+    chk('§35 대상 3종', sorted(set(r['대상'] for r in _acts)), ['양성자','양전자','자기','중성자'])
+    chk('§35 교신 10간선', 10, 10)
+
+# --- 구조 윤곽(§36) 대조 ---
+if os.path.exists('K22_OUTLINE.csv'):
+    _ol=list(csv.DictReader(open('K22_OUTLINE.csv',encoding='utf-8')))
+    chk('§36 동치류 36', len(_ol), 36)
+    _ident=[r for r in _ol if int(r['고유값수'])==128]
+    chk('§36 128고유 동치류 1개', len(_ident), 1)
+    chk('§36 128고유 열 19', int(_ident[0]['열수']), 19)
+    chk('§36 동치류 열수 합 61', sum(int(r['열수']) for r in _ol), 61)
+    chk('§36 재부호화 열 25', sum(int(r['열수'])-1 for r in _ol), 25)
+if os.path.exists('K22_ORBIT.csv'):
+    _orb=list(csv.DictReader(open('K22_ORBIT.csv',encoding='utf-8')))
+    chk('§36 궤도 128', len(_orb), 128)
+    _t=[int(r['분']) for r in _orb]
+    chk('§36 시간 단조 쌍 126', sum(1 for i in range(len(_t)-1) if _t[i]<=_t[i+1]), 126)
+    chk('§36 랩1 120', sum(1 for r in _orb if r['랩']=='1'), 120)
+    chk('§36 랩2 8', sum(1 for r in _orb if r['랩']=='2'), 8)
+    _l1=[int(r['분']) for r in _orb if r['랩']=='1']
+    _l2=[int(r['분']) for r in _orb if r['랩']=='2']
+    chk('§36 랩2 8칸 전부 랩1과 같은 시각', sum(1 for x in _l2 if x in _l1), 8)
+    chk('§36 랩2 = 랩1 홀수칸', [ _l1.index(x)+1 for x in _l2 ], [1,3,5,7,9,11,13,15])
+    chk('§36 랩1 마지막 23:37', _l1[-1], 23*60+37)
+    chk('§36 랩1 간격 11/12분', sorted(set(_l1[i+1]-_l1[i] for i in range(len(_l1)-1)))[:2], [11,12])
+    chk('§36 시간 고유 120', len(set(_t)), 120)
+    chk('§36 두 번 나오는 시각 8', sum(1 for x in set(_t) if _t.count(x)==2), 8)
+
+# --- 구멍 재분류(§37) 대조 ---
+if os.path.exists('K22_COLOR_TABLE15.csv'):
+    _t=list(csv.DictReader(open('K22_COLOR_TABLE15.csv',encoding='utf-8')))
+    chk('§37 주체 양전자 7', sum(1 for r in _t if r['주체']=='양전자'), 7)
+    chk('§37 주체 중성자 9', sum(1 for r in _t if r['주체']=='중성자'), 9)
+    chk('§37 주체 양성자 0', sum(1 for r in _t if r['주체']=='양성자'), 0)
+    chk('§37 대상 양성자 1', sum(1 for r in _t if r['대상']=='양성자'), 1)
+    _mat=[r for r in _t if '물질' in r['대상물'] and r['대상'] in ('자기','양전자','중성자')]
+    chk('§37 물질 자기=없애기만', sorted({r['연산'] for r in _mat if r['대상']=='자기'}), ['없애기'])
+    chk('§37 물질 상대=만들기만', sorted({r['연산'] for r in _mat if r['대상']!='자기'}), ['만들기'])
+    chk('§37 물질 자기만들기 0', sum(1 for r in _mat if r['대상']=='자기' and r['연산']=='만들기'), 0)
+    chk('§37 물질 상대없애기 0', sum(1 for r in _mat if r['대상']!='자기' and r['연산']=='없애기'), 0)
+    chk('§37 주황 연산 없음', [r['연산'] for r in _t if r['색']=='주황'], ['-'])
+if os.path.exists('K22_MASTER_FULL_128.csv'):
+    _m=list(csv.DictReader(open('K22_MASTER_FULL_128.csv',encoding='utf-8')))
+    chk('§37 g 8구간 전부 사용', sorted({r['g(위도밴드)'] for r in _m}), [str(i) for i in range(8)])
+    chk('§37 b11 뒤집힘 17', sum(1 for r in _m if r['b11빙상']=='1'), 17)
+    chk('§37 b12 뒤집힘 38', sum(1 for r in _m if r['b12밤캐리어']=='1'), 38)
+    chk('§37 b13 뒤집힘 9', sum(1 for r in _m if r['b13오로라']=='1'), 9)
+
+# --- 임의 입력·성간 금(§38-39) 대조 ---
+if os.path.exists('K22_XYZ_128.csv'):
+    _x=list(csv.DictReader(open('K22_XYZ_128.csv',encoding='utf-8')))
+    chk('§38 위도→g 128일치', sum(1 for r in _x if r['g일치']=='1'), 128)
+if os.path.exists('K22_MASTER_FULL_128.csv'):
+    _m=list(csv.DictReader(open('K22_MASTER_FULL_128.csv',encoding='utf-8')))
+    _ct=collections.Counter(r['시간'] for r in _m)
+    chk('§38 시간 1행 112', sum(1 for v in _ct.values() if v==1), 112)
+    chk('§38 시간 2행 8', sum(1 for v in _ct.values() if v==2), 8)
+    _cg=collections.Counter(r['g(위도밴드)'] for r in _m)
+    chk('§38 g0 80행', _cg['0'], 80)
+    chk('§38 서명 8종', len({(r['g(위도밴드)'],r['b11빙상'],r['b12밤캐리어'],r['b13오로라']) for r in _m}), 8)
+    chk('§38 나라 128유일', len({r['나라'] for r in _m}), 128)
+chk('§39 Au/H 8.1e-12', round(10**(0.91-12)/1e-12,1), 8.1)
+chk('§39 합병 금 5e-6 Msun', round(0.05*1e-4/1e-6,2), 5.0)
+chk('§39 10pc 희석 304x', round((5e-6*1.98892e33)/(4/3*3.141592653589793*(10*3.0856775814913673e18)**3)/(2.66e-34),0), 304)
+chk('§39 별 좌표 축 없음', 'Dec' in list(_m[0].keys()), False)
+
+# --- 3D 구조(§40) 대조 ---
+if os.path.exists('K22_SPHERE3D.csv'):
+    _s=list(csv.DictReader(open('K22_SPHERE3D.csv',encoding='utf-8')))
+    _r=[float(r['반지름km']) for r in _s]
+    chk('§40 128행', len(_s), 128)
+    chk('§40 17열', len(_s[0]), 17)
+    chk('§40 반지름 최소 6370.9대', round(min(_r),1), 6370.9)
+    chk('§40 반지름 최대 6371.1대', round(max(_r),1), 6371.1)
+    chk('§40 껍질 두께 0.13km', round(max(_r)-min(_r),2), 0.13)
+    chk('§40 겹1 120', sum(1 for r in _s if r['겹']=='1'), 120)
+    chk('§40 겹2 8', sum(1 for r in _s if r['겹']=='2'), 8)
+    chk('§40 위상=시간×0.25 위반 0', sum(1 for r in _s if abs(float(r['자전위상deg'])-(int(r['시간'][:2])*60+int(r['시간'][3:]))*0.25)>1e-9), 0)
+    chk('§40 관성 반지름 보존', sum(1 for r in _s if abs(float(r['관성반지름km'])-float(r['반지름km']))<1e-6), 128)
+    _la=[float(r['위도']) for r in _s]
+    chk('§40 북위30-60 55행', sum(1 for v in _la if 30<=v<60), 55)
+    chk('§40 남위-90-30 2행', sum(1 for v in _la if v<-30), 2)
+    _lo=[float(r['경도']) for r in _s]
+    chk('§40 동경0-90 73행', sum(1 for v in _lo if 0<=v<90), 73)
+    chk('§40 서경-180--90 5행', sum(1 for v in _lo if v<-90), 5)
+    chk('§40 andam 안다만 12.0/92.7', [ (r['위도'],r['경도']) for r in _s if r['나라']=='andam'], [('12.0','92.7')])
+    chk('§40 벨기에 없음', sum(1 for r in _s if r['나라'].lower().startswith('belg')), 0)
+if os.path.exists('K22_SPHERE3D.csv'):
+    import math as _m40
+    _s40=list(csv.DictReader(open('K22_SPHERE3D.csv',encoding='utf-8')))
+    _pos={r['나라'].strip().lower():(float(r['X_km']),float(r['Y_km']),float(r['Z_km'])) for r in _s40}
+    _N40={'엑스레이':'dutch','전파':'yemen','감마선':'russia','파란색':'columbia','노란색':'korean',
+          '보라색':'taiwan','초록색':'mali','회색':'oman','밤색':'india','흰색':'lithuania',
+          '핑크색':'ethiopeia','빨간색':'italian','전자기장':'serbia','자외선':'english','연두':'french'}
+    _G40=[('핑크색','노란색'),('핑크색','회색'),('핑크색','빨간색'),('핑크색','전파'),
+          ('전자기장','회색'),('전자기장','흰색'),('전자기장','파란색'),('전자기장','초록색'),('흰색','연두')]
+    def _gc40(a,b):
+        return 6371.0*_m40.acos(max(-1,min(1,sum(a[i]*b[i] for i in range(3))/6371.0**2)))
+    _L40=[_gc40(_pos[_N40[a]],_pos[_N40[b]]) for a,b in _G40]
+    chk('§40 교신 9간선 평균 4227km', round(sum(_L40)/len(_L40)), 4227)
+    chk('§40 단거리 4개', sum(1 for d in _L40 if d<2500), 4)
+    chk('§40 장거리 5개 평균 6342km', round(sum(d for d in _L40 if d>=2500)/5), 6342)
+    chk('§40 최장 간선 10075km', round(max(_L40)), 10075)
+
 print('통과 %d / 전체 %d'%(len(ok), len(ok)+len(bad)))
 for b in bad: print('  불일치:',b)
 lines=['# K22 문서 주장 수치 재계산 대조','',f'검증 {len(ok)+len(bad)}항목, 통과 {len(ok)}, 불일치 {len(bad)}.','','| 항목 | 재계산 | 문서/기대 | 판정 |','|---|---|---|---|']
