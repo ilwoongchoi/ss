@@ -11,7 +11,7 @@ def chk(name, got, want):
     (ok if got==want else bad).append((name, got, want))
 
 chk('행 수', len(rows), 128)
-chk('열 수', len(H), 62)
+chk('열 수', len(H), 61)
 chk('슬롯 1..128 유일', sorted(int(r['슬롯']) for r in rows)==list(range(1,129)), True)
 chk('K22 유일', len({r['K22'] for r in rows}), 128)
 chk('원소 유일', len({r['원소'] for r in rows}), 128)
@@ -48,8 +48,8 @@ chk('g분포', [g[i] for i in range(8)], [80,5,5,21,3,2,3,9])
 arith=sum(1 for r in rows if 4096*int(r['K10'])+512*int(r['g(위도밴드)'])+16*int(r['h'])+2*int(r['m'])+int(r['c'])==int(r['K22']))
 chk('K22 산술 128/128', arith, 128)
 
-# 입자 축: 입자(L1) + 특수입자 합쳐 유일
-part=[(r['특수입자(22비트 xlsx)'].strip() or r['입자(L1)'].strip()) for r in rows]
+# 입자 축: 입자(L1) + 폐기입자 합쳐 유일
+part=[(r['폐기입자'].strip() or r['입자(L1)'].strip()) for r in rows]
 chk('입자축 유일', len(set(part)), 128)
 
 # 낙하선 5정류장 시간 단조 + 엔진 벡터 조인
@@ -131,6 +131,29 @@ ph=[r for r in rows if r['입자(L1)'].strip()=='원문 PDF에 별도 매핑 없
 chk('입자 플레이스홀더 행', len(ph), 10)
 chk('그 10행 원소도 자리표시자', sum(1 for r in ph if 'placeholder' in r['원소'] or r['원소'].split('_')[-1].isdigit()), 10)
 chk('슬롯51 원소', by_slot[51]['원소'], 'Ca(20)')
+# 원소 축: Z 1..118 전부 한 번씩
+Zs=[]
+for r in rows:
+    m=re.match(r'[A-Za-z_0-9 ]+\((\d+)\)', r['원소'].strip())
+    Zs.append(int(m.group(1)) if m else None)
+chk('원소 실값 행', sum(1 for z in Zs if z), 118)
+chk('원소 Z 전부 고유', len({z for z in Zs if z}), 118)
+chk('원소 Z 범위 1-118', (min(z for z in Zs if z), max(z for z in Zs if z)), (1, 118))
+# 미국 행
+ame=[r for r in rows if r['나라'].strip().lower()=='america']
+chk('america 행 수', len(ame), 1)
+chk('america 슬롯', ame[0]['슬롯'], '41')
+chk('america 원소·시간', (ame[0]['원소'], ame[0]['시간']), ('Fe(26)', '07:30'))
+chk('america L2', ame[0]['음식생화학분자(L2)'].strip().upper(), 'SODIUM DIPHOSPHATE')
+leb=[r for r in rows if r['벡터그룹']=='lebanon']
+chk('lebanon 그룹 과거 행', [r['슬롯'] for r in leb if '과거' in r['과거/현재']], ['41'])
+# 폐기입자 축 전수 확인
+chk('폐기입자 공란', sum(1 for r in rows if not r['폐기입자'].strip()), 0)
+chk('폐기역할 공란', sum(1 for r in rows if not r['폐기역할'].strip()), 0)
+def sl(n): return [r for r in rows if r['슬롯']==str(n)][0]
+chk('america 폐기입자', sl(41)['폐기입자'], 'anticharm quark')
+chk('australia(124) 폐기입자', sl(124)['폐기입자'], 'higgsino')
+chk('폐기입자↔L2 중복', [r['슬롯'] for r in rows if r['폐기입자'].strip() and any(r['폐기입자'].strip().lower() in o['음식생화학분자(L2)'].strip().lower() for o in rows if o is not r)], [])
 chk('CoQ_연계 기입 행', sum(1 for r in rows if r['CoQ_연계'].strip()), 24)
 print('통과 %d / 전체 %d'%(len(ok), len(ok)+len(bad)))
 for b in bad: print('  불일치:',b)
