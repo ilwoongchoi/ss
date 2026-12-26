@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="720" viewBox="0 0 1080 720">
+<rect width="1080" height="720" fill="#0e1116"/>
+<text x="30" y="42" fill="#e8eef7" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" font-weight="700">K22 §29 · 5개 메인입자 파생 트리 (notes3 3624-3641)</text>
+<text x="30" y="66" fill="#7c8798" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13">들여쓰기 없는 원문을 의미로 묶음 · 간선 판정은 PDG 붕괴 사슬 대조</text>
+<rect x="40" y="100" width="210" height="38" rx="6" fill="#89939e" opacity="0.16"/>
+<rect x="40" y="100" width="210" height="38" rx="6" fill="none" stroke="#89939e" stroke-width="1.4"/>
+<text x="54" y="122" fill="#89939e" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" font-weight="600">양성자</text>
+<text x="238" y="122" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10" text-anchor="end">§3626</text>
+<text x="256" y="122" fill="#8a93a5" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10">잎</text>
+<rect x="40" y="162" width="210" height="38" rx="6" fill="#adc1cf" opacity="0.16"/>
+<rect x="40" y="162" width="210" height="38" rx="6" fill="none" stroke="#adc1cf" stroke-width="1.4"/>
+<text x="54" y="184" fill="#adc1cf" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" font-weight="600">음파이온</text>
+<text x="238" y="184" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10" text-anchor="end">§3629</text>
+<text x="256" y="184" fill="#8a93a5" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10">자녀 5</text>
+<rect x="40" y="224" width="210" height="38" rx="6" fill="#d6b7ff" opacity="0.16"/>
+<rect x="40" y="224" width="210" height="38" rx="6" fill="none" stroke="#d6b7ff" stroke-width="1.4"/>
+<text x="54" y="246" fill="#d6b7ff" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" font-weight="600">포논</text>
+<text x="238" y="246" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10" text-anchor="end">§3639</text>
+<text x="256" y="246" fill="#8a93a5" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10">잎</text>
+<rect x="40" y="286" width="210" height="38" rx="6" fill="#c59986" opacity="0.16"/>
+<rect x="40" y="286" width="210" height="38" rx="6" fill="none" stroke="#c59986" stroke-width="1.4"/>
+<text x="54" y="308" fill="#c59986" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" font-weight="600">양파이온</text>
+<text x="238" y="308" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10" text-anchor="end">§3640</text>
+<text x="256" y="308" fill="#8a93a5" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10">잎</text>
+<rect x="40" y="348" width="210" height="38" rx="6" fill="#dfded7" opacity="0.16"/>
+<rect x="40" y="348" width="210" height="38" rx="6" fill="none" stroke="#dfded7" stroke-width="1.4"/>
+<text x="54" y="370" fill="#dfded7" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" font-weight="600">오메가바리온</text>
+<text x="238" y="370" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10" text-anchor="end">§3641</text>
+<text x="256" y="370" fill="#8a93a5" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10">자녀 3</text>
+<path d="M250,180 C340,180 380,96 470,96" fill="none" stroke="#ff6b5e" stroke-width="1.3" opacity="0.75"/>
+<rect x="470" y="81" width="196" height="30" rx="5" fill="#151a22" stroke="#ff6b5e" stroke-width="1"/>
+<text x="480" y="100" fill="#dfe6f0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12">타우</text>
+<text x="656" y="100" fill="#ff6b5e" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">역전</text>
+<path d="M250,180 C340,180 380,138 470,138" fill="none" stroke="#4dd08a" stroke-width="1.3" opacity="0.75"/>
+<rect x="470" y="123" width="196" height="30" rx="5" fill="#151a22" stroke="#4dd08a" stroke-width="1"/>
+<text x="480" y="142" fill="#dfe6f0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12">뮤온</text>
+<text x="656" y="142" fill="#4dd08a" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">확인</text>
+<path d="M250,180 C340,180 380,180 470,180" fill="none" stroke="#ff6b5e" stroke-width="1.3" opacity="0.75"/>
+<rect x="470" y="165" width="196" height="30" rx="5" fill="#151a22" stroke="#ff6b5e" stroke-width="1"/>
+<text x="480" y="184" fill="#dfe6f0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12">뮤온 뉴트리노</text>
+<text x="656" y="184" fill="#ff6b5e" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">역전</text>
+<path d="M250,180 C340,180 380,222 470,222" fill="none" stroke="#e0b53c" stroke-width="1.3" opacity="0.75"/>
+<rect x="470" y="207" width="196" height="30" rx="5" fill="#151a22" stroke="#e0b53c" stroke-width="1"/>
+<text x="480" y="226" fill="#dfe6f0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12">전자</text>
+<text x="656" y="226" fill="#e0b53c" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">간접</text>
+<path d="M250,180 C340,180 380,264 470,264" fill="none" stroke="#e0b53c" stroke-width="1.3" opacity="0.75"/>
+<rect x="470" y="249" width="196" height="30" rx="5" fill="#151a22" stroke="#e0b53c" stroke-width="1"/>
+<text x="480" y="268" fill="#dfe6f0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12">광자</text>
+<text x="656" y="268" fill="#e0b53c" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">간접</text>
+<path d="M250,366 C340,366 380,324 470,324" fill="none" stroke="#8b6bd6" stroke-width="1.3" opacity="0.75"/>
+<rect x="470" y="309" width="196" height="30" rx="5" fill="#151a22" stroke="#8b6bd6" stroke-width="1"/>
+<text x="480" y="328" fill="#dfe6f0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12">pines demon</text>
+<text x="656" y="328" fill="#8b6bd6" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">불성립</text>
+<path d="M250,366 C340,366 380,366 470,366" fill="none" stroke="#e0b53c" stroke-width="1.3" opacity="0.75"/>
+<rect x="470" y="351" width="196" height="30" rx="5" fill="#151a22" stroke="#e0b53c" stroke-width="1"/>
+<text x="480" y="370" fill="#dfe6f0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12">광자</text>
+<text x="656" y="370" fill="#e0b53c" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">간접</text>
+<path d="M250,366 C340,366 380,408 470,408" fill="none" stroke="#8b6bd6" stroke-width="1.3" opacity="0.75"/>
+<rect x="470" y="393" width="196" height="30" rx="5" fill="#151a22" stroke="#8b6bd6" stroke-width="1"/>
+<text x="480" y="412" fill="#dfe6f0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12">실리콘(그렐린)</text>
+<text x="656" y="412" fill="#8b6bd6" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">불성립</text>
+<text x="700" y="196" fill="#fff" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700">광자 = 두 부모</text>
+<text x="700" y="214" fill="#8a93a5" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10">음파이온→광자 (3633)</text>
+<text x="700" y="230" fill="#8a93a5" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10">오메가바리온→광자 (3624)</text>
+<text x="700" y="252" fill="#e0b53c" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10">실물리: π⁰ → γγ 이므로</text>
+<text x="700" y="268" fill="#e0b53c" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10">광자 둘은 한 부모에서 나온다</text>
+<rect x="700" y="300" width="340" height="168" rx="8" fill="#141a23" stroke="#2a3546"/>
+<text x="716" y="326" fill="#e8eef7" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" font-weight="700">간선 8개 판정</text>
+<rect x="716" y="345" width="30" height="14" rx="3" fill="#4dd08a" opacity="0.85"/>
+<text x="754" y="356" fill="#4dd08a" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="11">확인 1</text>
+<rect x="716" y="371" width="90" height="14" rx="3" fill="#e0b53c" opacity="0.85"/>
+<text x="814" y="382" fill="#e0b53c" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="11">간접 3</text>
+<rect x="716" y="397" width="60" height="14" rx="3" fill="#ff6b5e" opacity="0.85"/>
+<text x="784" y="408" fill="#ff6b5e" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="11">역전 2</text>
+<rect x="716" y="423" width="60" height="14" rx="3" fill="#8b6bd6" opacity="0.85"/>
+<text x="784" y="434" fill="#8b6bd6" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="11">불성립 2</text>
+<text x="716" y="464" fill="#7c8798" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5">노드 12 = 메인 5 + 자녀 7</text>
+<text x="40" y="700" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5">판정 기준: PDG 붕괴 사슬. 확인=원문 방향 그대로 / 간접=중간 단계 있음 / 역전=부모와 자녀가 뒤바뀜 / 불성립=층이 다름</text>
+</svg>

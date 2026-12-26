@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620">
+<rect width="1080" height="620" fill="#0e1116"/>
+<text x="30" y="40" fill="#e8eef7" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" font-weight="700">색이 보이는가 — 입자 파장 vs 배정색 (log nm)</text>
+<rect x="711.0" y="90" width="19.1" height="430" fill="#1b2740" opacity="0.55"/>
+<text x="722.2" y="82" fill="#8fb6ff" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" text-anchor="middle">가시광 380-750 nm</text>
+<rect x="711.0" y="300" width="4.8" height="18" fill="#7b3fbf" opacity="0.9"/>
+<rect x="715.8" y="300" width="2.7" height="18" fill="#2f4be0" opacity="0.9"/>
+<rect x="718.5" y="300" width="4.0" height="18" fill="#20a9d8" opacity="0.9"/>
+<rect x="722.4" y="300" width="1.0" height="18" fill="#43c95c" opacity="0.9"/>
+<rect x="723.4" y="300" width="1.4" height="18" fill="#d8d43a" opacity="0.9"/>
+<rect x="724.8" y="300" width="5.4" height="18" fill="#e08a2a" opacity="0.9"/>
+<line x1="90" y1="300" x2="1030" y2="300" stroke="#39465a" stroke-width="1"/>
+<line x1="90.0" y1="300" x2="90.0" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="90.0" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e-7</text>
+<line x1="154.8" y1="300" x2="154.8" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="154.8" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e-6</text>
+<line x1="219.7" y1="300" x2="219.7" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="219.7" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e-5</text>
+<line x1="284.5" y1="300" x2="284.5" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="284.5" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e-4</text>
+<line x1="349.3" y1="300" x2="349.3" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="349.3" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e-3</text>
+<line x1="414.1" y1="300" x2="414.1" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="414.1" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e-2</text>
+<line x1="479.0" y1="300" x2="479.0" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="479.0" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e-1</text>
+<line x1="543.8" y1="300" x2="543.8" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="543.8" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e0</text>
+<line x1="608.6" y1="300" x2="608.6" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="608.6" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e1</text>
+<line x1="673.4" y1="300" x2="673.4" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="673.4" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e2</text>
+<line x1="738.3" y1="300" x2="738.3" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="738.3" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e3</text>
+<line x1="803.1" y1="300" x2="803.1" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="803.1" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e4</text>
+<line x1="867.9" y1="300" x2="867.9" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="867.9" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e5</text>
+<line x1="932.8" y1="300" x2="932.8" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="932.8" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e6</text>
+<line x1="997.6" y1="300" x2="997.6" y2="326" stroke="#39465a" stroke-width="0.7"/>
+<text x="997.6" y="342" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">1e7</text>
+<text x="1030" y="362" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10" text-anchor="end">nm</text>
+<circle cx="162.7" cy="200" r="4.5" fill="#89939e"/>
+<text x="154.7" y="204" fill="#c6cfdc" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">양성자</text>
+<circle cx="216.3" cy="174" r="4.5" fill="#adc1cf"/>
+<text x="208.3" y="178" fill="#c6cfdc" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">음파이온</text>
+<circle cx="146.4" cy="148" r="4.5" fill="#dfded7"/>
+<text x="138.4" y="152" fill="#c6cfdc" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">오메가바리온</text>
+<circle cx="144.7" cy="122" r="4.5" fill="#d300cc"/>
+<text x="136.7" y="126" fill="#c6cfdc" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">타우</text>
+<circle cx="224.2" cy="200" r="4.5" fill="#aa3f4e"/>
+<text x="216.2" y="204" fill="#c6cfdc" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">뮤온</text>
+<circle cx="374.3" cy="174" r="4.5" fill="#484848"/>
+<text x="366.3" y="178" fill="#c6cfdc" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">전자</text>
+<circle cx="5.7" cy="122" r="4.5" fill="#ffae00"/>
+<text x="-2.3" y="126" fill="#c6cfdc" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="end">sodium diphosphate</text>
+<text x="90" y="158" fill="#ff6b5e" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700">입자 자체: 전부 1e-6 nm 이하 = 감마선 · 눈에 안 보인다</text>
+<polygon points="717.8,461 711.8,472 723.8,472" fill="#adc1cf"/>
+<text x="717.8" y="486" fill="#adc1cf" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">감각 483</text>
+<polygon points="717.6,461 711.6,472 723.6,472" fill="#89939e"/>
+<text x="717.6" y="486" fill="#89939e" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">수축 480</text>
+<polygon points="722.2,483 716.2,494 728.2,494" fill="#d6b7ff"/>
+<text x="722.2" y="508" fill="#d6b7ff" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">연결 564</text>
+<polygon points="728.2,483 722.2,494 734.2,494" fill="#c59986"/>
+<text x="728.2" y="508" fill="#c59986" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="9.5" text-anchor="middle">관계 700</text>
+<text x="722.0" y="492" fill="#dfded7" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10" text-anchor="middle">▲각도=무채색</text>
+<text x="90" y="452" fill="#4dd08a" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" font-weight="700">배정색: 우세파장이 전부 가시창 안 = 눈에 보인다 (라벨이지 발광이 아님)</text>
+<text x="30" y="592" fill="#5d6779" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="10">간격 = 약 8.8 자릿수. 양성자가 550nm 물질파를 가지려면 0.72 m/s로 움직여야 한다.</text>
+</svg>
