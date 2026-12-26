@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470">
+<rect width="100%" height="100%" fill="#060b14"/>
+<text x="24" y="32" fill="#e8f1f8" font-family="monospace" font-size="16" font-weight="bold">Two-layer alkali barrier vs gas film: which one blocks sound</text>
+<text x="24" y="52" fill="#7fa8c9" font-family="monospace" font-size="11">reflection R at each interface (tissue 1.5 MRayl, gas 412 Rayl, fat 1.38 MRayl, muscle 1.7 MRayl)</text>
+<rect x="40" y="78" width="430" height="90" fill="#ff9f1c" opacity="0.85"/>
+<text x="50" y="121" fill="#04121f" font-family="monospace" font-size="12" font-weight="bold">장 내용물 (기체 포함)</text>
+<text x="50" y="137" fill="#04121f" font-family="monospace" font-size="10">Z 412 Rayl</text>
+<rect x="40" y="174" width="430" height="70" fill="#8ecae6" opacity="0.85"/>
+<text x="50" y="207" fill="#04121f" font-family="monospace" font-size="12" font-weight="bold">바깥 점액층 (느슨)</text>
+<text x="50" y="223" fill="#04121f" font-family="monospace" font-size="10">~100 µm · 세균 서식</text>
+<rect x="40" y="250" width="430" height="70" fill="#219ebc" opacity="0.85"/>
+<text x="50" y="283" fill="#04121f" font-family="monospace" font-size="12" font-weight="bold">안 점액층 (단단)</text>
+<text x="50" y="299" fill="#04121f" font-family="monospace" font-size="10">50-100 µm · 세균 불투과 · 중탄산염 완충</text>
+<rect x="40" y="326" width="430" height="55" fill="#1d6f8b" opacity="0.85"/>
+<text x="50" y="351" fill="#04121f" font-family="monospace" font-size="12" font-weight="bold">상피 (CFTR·SLC26A3)</text>
+<text x="50" y="367" fill="#04121f" font-family="monospace" font-size="10">HCO3- 분비 · pH 7.2-7.4</text>
+<rect x="40" y="387" width="430" height="55" fill="#3d5a80" opacity="0.85"/>
+<text x="50" y="412" fill="#04121f" font-family="monospace" font-size="12" font-weight="bold">점막하</text>
+<text x="50" y="428" fill="#04121f" font-family="monospace" font-size="10">-</text>
+<rect x="40" y="448" width="430" height="70" fill="#e0b23c" opacity="0.85"/>
+<text x="50" y="481" fill="#04121f" font-family="monospace" font-size="12" font-weight="bold">피하 지방</text>
+<text x="50" y="497" fill="#04121f" font-family="monospace" font-size="10">Z 1.38 MRayl · 격벽 콜라겐</text>
+<text x="500" y="74" fill="#cfe3f2" font-family="monospace" font-size="12" font-weight="bold">R</text>
+<text x="500" y="127" fill="#ffd166" font-family="monospace" font-size="11">내용물/바깥점액  R = 0.9989</text>
+<text x="500" y="213" fill="#ffd166" font-family="monospace" font-size="11">점액/점액  R = 0.0000</text>
+<text x="500" y="289" fill="#ffd166" font-family="monospace" font-size="11">점액/상피  R = 0.0000</text>
+<text x="500" y="357" fill="#ffd166" font-family="monospace" font-size="11">상피/점막하  R = 0.0000</text>
+<text x="500" y="418" fill="#ffd166" font-family="monospace" font-size="11">점막하/지방  R = 0.0108</text>
+<text x="24" y="374" fill="#ef476f" font-family="monospace" font-size="12">mucus bilayer: acoustic contribution 0.0000 dB  (water against water, 50 µm at 1 MHz attenuates 1.1e-5 dB)</text>
+<text x="24" y="396" fill="#4cc9f0" font-family="monospace" font-size="12">gas film 429 µm (raw RS2): 100 Hz -4.8 dB / 1 kHz -23.1 dB / 1 MHz -65.2 dB</text>
+<text x="24" y="418" fill="#4cc9f0" font-family="monospace" font-size="12">gas film 52 µm (cooked-chilled-reheated RS3): 100 Hz -0.1 dB / 1 kHz -6.0 dB  = 8x weaker</text>
+<text x="24" y="442" fill="#7fa8c9" font-family="monospace" font-size="12">external sound is already reflected at skin: R = 0.9989 (-29.6 dB). an inner film adds nothing to that.</text>
+</svg>
