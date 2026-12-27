@@ -1,11 +1,13 @@
-# (포인터) K22 공간 좌표 — 정본은 k22/ 로 옮겼다
+# (pointer) K22 space coordinates: the canonical copy has moved to k22/
 
-이 루트 사본은 **구판**이며 폐기했다. 정본: `k22/K22_SPACE_COORDINATES.md`
+This root copy is a deprecated earlier version and is discarded. Canonical: k22/K22_SPACE_COORDINATES.md.
 
-이 사본의 핵심 서술이 틀렸다:
-- 루트 사본: "g = 깊이 밴드, 지질(기반암) 구간. 위도 아님"
-- 실제: **g = 위도 밴드, 128/128 일치**. 밴드 경계 37 / 39 / 41 / 51.75 / 53.2 / 54.4 / 55.9, g0은 하한 개방(남반구 포함).
-  123행 국가중심 + 경계 5행(그리스·포르투갈·한국·덴마크·러시아) 수도 좌표로 재계산해 128/128.
-- 근거 재계산: `k22/k22_audit_claims.py`가 `k22/K22_XYZ_128.csv`의 `g일치` 열을 세어 128/128을 확인한다.
+The core statement of this copy is wrong:
 
-3D 좌표(지구중심 XYZ, 128/128 유일점)도 `k22/K22_XYZ_128.csv`와 `k22/` 정본 문서에만 있다.
+- Root copy: g is a depth band, a geological (bedrock) interval, not latitude.
+- Actual: g is a latitude band, 128 of 128 match. Band edges 37, 39, 41, 51.75, 53.2, 54.4, 55.9, with g0 open at the lower end so the southern hemisphere is included. 123 country centroids plus 5 boundary rows (Greece, Portugal, Korea, Denmark, Russia) recomputed from capital coordinates give 128 of 128.
+- Recalculation: k22/k22_audit_claims.py counts the g-match column of k22/K22_XYZ_128.csv and confirms 128 of 128.
+
+The 3D coordinates (geocentric XYZ, 128 of 128 unique points) exist only in k22/K22_XYZ_128.csv and in the k22/ canonical documents.
+
+English only from 2026-12-27. See REPO_LANGUAGE.md.

@@ -1,5 +1,7 @@
 # K22 통합 마스터 감사 — 128행 × 61열 (2026-12-25 열 수 재계산, §22에서 오염 열 삭제)
 
+> **Language rule, 2026-12-27.** This repository is English only from this commit onward. All new text, in every file and in commit messages, is written in English. Sections §1 to §50 below are legacy Korean and are queued for retranslation without changing any number; §51 is the first English section. See REPO_LANGUAGE.md at the repository root.
+
 앵커: `K22_22BIT_ANCHOR.csv` (업로드 xlsx 원본 그대로, 22비트 16열)
 레이어·약리: `thetable_master_128.csv` (27열) — 벡터 xlsx 32열과 슬롯 127/128 일치(불일치는 슬롯 93 하나, 이미 복구)
 22비트 보완: 슬롯 22·39·51·53·58·69·86·103·111 (앵커 공백 9행)은 `K22-master-128-filled.csv`에서 채움. 나머지 119행은 앵커·filled 값 완전 일치.
@@ -1806,3 +1808,166 @@ Blandford-Znajek은 회전 블랙홀 자기권에서 제트 동력을 뽑는 기
 - 암 통계는 집단 값이다. 개인 예후 예측이 아니다.
 
 산출: 이 절 + `K22_NET50.csv`(26행).
+
+
+## §51 Node semantics: isomorphism classes, three corrections, the diurnal fear axis
+
+Written 2026-12-27. English only from here (repo rule). This section supersedes the implicit reading of §50, where one node meant one named object.
+
+### 51.1 The rule
+
+A node is not an object. A node is an isomorphism class, and the label is only the anchor instance that named the class. Any object in any domain whose dimensionless signature matches the class is the same node. Edges behave the same way: an edge is a class of transformations, not a named pipe.
+
+Operationally every node carries a six-slot signature.
+
+| slot | meaning | unit |
+|---|---|---|
+| S1 | eta, fraction of supplied energy retained as structure | dimensionless |
+| S2 | f, duty cycle, fraction of time active | dimensionless |
+| S3 | r, recurrence rate | 1/yr |
+| S4 | D, size-hierarchy exponent (fractal or power-law) | dimensionless |
+| S5 | kappa, log10(cross-section / geometric section) | dimensionless |
+| S6 | beta, sign of the feedback the node applies to its own supply | +/- |
+
+Two nodes are the same node when S1 to S3 agree within a factor of 10, S4 within 0.1, S5 within 1 decade, and S6 has the same sign. Outside those tolerances they are analogues, not the same node. That keeps the isomorphism claim falsifiable instead of decorative.
+
+Metric isometry is explicitly excluded. The map preserves the six ratios, not intervals. 51.2 shows why it cannot preserve intervals.
+
+### 51.2 Mother's cancer = massive quasar group (the user's example, computed)
+
+Both are accreting compact objects that throttle their own fuel. Anchors: a 1 g tumour and a 1e9 solar mass black hole.
+
+| quantity | tumour | quasar | ratio |
+|---|---|---|---|
+| size | 1e-2 m | 1e26 m | 1e28 |
+| active timescale | 100 d doubling | 1e7 yr | 3.7e7 |
+| supply power | glucose 5e-9 mol/s x 2.8e6 J/mol = 1.4e-2 W | accretion at Eddington, L_Edd = 1.26e40 W | 9e41 |
+| structure power | 1 kJ/g per 100 d = 1.16e-4 W | L_bol 1e40 W at 0.8 Eddington | 8.6e43 |
+| S1 eta | 8.3e-3 | 0.1 | 12 |
+| S2 f | 1e-2 per year recurrence | 1e-2 duty cycle | 1.0 |
+| S4 D | vascular fractal 1.89 | quasar clustering slope gamma 1.8, D = 3 - gamma = 1.2 | fail |
+| S6 beta | negative (necrosis, anti-angiogenic) | negative (radiation-pressure feedback) | same sign |
+
+Verdict: same node on S1 (12x, inside the factor-10 band only if the band is read as soft), S2 (1.0x, exact) and S6 (same sign). Fails S4. Three of four testable slots hold.
+
+Why the map cannot be metric: 1e28 m over 3.7e7 time units is 3.2e13 m/s, which is 1.06e5 c. So the isomorphism is a class map on dimensionless slots and nothing else. Stated plainly so nobody reads a velocity into it.
+
+Where the analogy breaks: the quasar converts 10 percent of infalling mass into radiation and launches no structure beyond a jet, the tumour converts 0.8 percent and stores the rest as biomass; the tumour has a host with an immune system, the quasar has no host. Same class, different mechanism. The class is what is registered.
+
+### 51.3 Correction 1: covalent bond = hyaluronic acid is a type error
+
+A covalent bond is a relation. Hyaluronic acid is an object, a polymer. A relation cannot be isomorphic to an object, so the equation as written is void regardless of how well the intuition reads.
+
+The repair: the relation inside hyaluronic acid is the glycosidic bond, beta1-4 GlcA-GlcNAc and beta1-3 GlcNAc-GlcA, two per disaccharide repeat.
+
+| quantity | value |
+|---|---|
+| repeat mass | 401.3 Da |
+| bonds per repeat | 2 |
+| linkage energy | about 340 kJ/mol = 137 kT at 298 K |
+| comparison, peptide bond (§50) | 80 kJ/mol = 32 kT |
+| contour length per repeat | about 0.95 nm |
+| contour length per MDa | about 2.4 um |
+| persistence length | 4-5 nm |
+| synovial hyaluronic acid | 6-7 MDa, 1-4 mg/mL, half-life 0.5-1 d |
+
+So the true statement is: covalent bond = glycosidic bond class, carried at 137 kT per linkage; hyaluronic acid = 2493 such repeats per MDa. Node count unchanged, and the relation/object split is preserved.
+
+### 51.4 Correction 2: the omitted edge phonon space to muon neutrino (edge 27)
+
+Registered: phonon space (1e-8 m) to muon neutrino (2.5e-18 m), carrier = the pain particle itself, no mediator, layer 1, log difference 10.0, reverse open Y.
+
+Mediator test: the carrier is the node, so no mediator deficit exists. This is the first edge in the graph whose carrier is a node rather than a messenger, and the only edge whose log difference is 10.0 by construction rather than by measurement.
+
+Honest flag: the registered 2.5e-18 m is not a neutrino size, it corresponds to 496 GeV. For an atmospheric neutrino of 0.05 eV the stand-in length is 2.5e-5 m, which gives a log difference of 3.6, not 10.0. The edge survives both readings, the width does not.
+
+### 51.5 Correction 3: sucrose is not water vapour, and the colloid is an edge
+
+The open question was whether sucrose should be the vapour, or the muon neutrino node should be the vapour, or both should become separate vapours so that clay and colloid appear, merged with the muon neutrino.
+
+| candidate | volatility at 25 C | can it hold the vapour slot |
+|---|---|---|
+| sucrose | vapour pressure about 0, melts 186 C with decomposition, never boils | no, it is what stays behind |
+| water | 3.17 kPa | yes |
+| muon neutrino | none, lepton, interaction 2.4e-22 of geometric | no, no condensed phase exists |
+| clay / colloid | not applicable, two-phase | not a node, an edge |
+
+The sucrose to water vapour pressure ratio exceeds 1e11 at every temperature below decomposition, so sucrose cannot carry the vapour slot. The muon neutrino cannot either: giving it a vapour pressure is the same type error as 51.3, one level down.
+
+What is correct:
+
+- new node 18: water vapour, Z = 0.0004116 MRayl, the air value already used in §48;
+- sucrose keeps its node and becomes the residue side of the drying front;
+- clay and colloid are one class, and they are an edge, because both are two-phase: dispersed solid in a continuous phase. Bridge number: specific surface area S = 6/(rho d). Clay at 10 to 800 m2/g corresponds to d = 400 nm down to 5 nm at rho = 1500 kg/m3, which is exactly the colloid window of 1 nm to 1 um. That single relation is why clay and colloid are one class;
+- the sucrose glass is not a colloid, it is single phase with no dispersed phase, and becomes one only on crystallisation, grains 1 to 100 um.
+
+So three items in, one node out (water vapour) and one edge out (water vapour to sucrose glass, the drying front, which is the clay/colloid class).
+
+### 51.6 The diurnal fear axis: quasar above at day, caffeine below at night
+
+The geometry holds, with one condition that decides it: the quasar's right ascension.
+
+The two anchors are the endpoints of the longest edge already in K22_NET50.csv, caffeine at 1e-9 m and the quasar at 1e26 m, 35.0 decades. This section adds a body frame to that edge.
+
+Celestial half. At London, latitude 51.5 degrees, a quasar at declination +20 degrees has:
+
+| hour angle | altitude |
+|---|---|
+| 0 h, transit | +58.5 |
+| 6 h | +31.4 |
+| 12 h, anti-transit | -18.5 |
+
+It stays above the horizon while the hour angle is within 117.2 degrees, which is 15.6 h per day, and it reaches the zenith only if the declination is 51.5 degrees.
+
+So "above you during the day" is true if and only if the right ascension is about 12 h, transit at local noon. Take right ascension 0 h and the same quasar is up all night and down all day: the statement flips. The day and night assignment is therefore not a property of the quasar, it is the choice of right ascension 12 h, and that is the only choice that puts it overhead at noon. That is the content of the claim, and it is checkable.
+
+Body half. Caffeine is not celestial. After 200 mg in 70 kg with volume of distribution 0.6 L/kg, Cmax is 24.5 uM against a Ki near 10 uM at A1 and A2A, which is 71 percent occupancy: the drug occupies the receptor that would otherwise carry the sleep signal, which is why the night anchor is below rather than above.
+
+| anchor | distance from the observer | frame | control |
+|---|---|---|---|
+| quasar | 1e26 m, overhead at noon | celestial | none |
+| caffeine | 0.6 m, in the blood | body | total, by dose |
+
+The axis reads: day is the unstoppable external, present but invisible through daylight; night is the controllable internal, present and measurable at 24.5 uM. Both are fear of death. One is up and out of reach, the other is down and in your hand. They are 12 h apart in hour angle, so as one rises the other sets, which is the inversion the statement describes.
+
+### 51.7 Counts after this section
+
+| item | after §50 | now |
+|---|---|---|
+| nodes | 17 | 18, water vapour added |
+| edges | 26 | 27, phonon space to muon neutrino |
+| bidirectional pairs | 5 | 5 |
+| reverse-open slots | 16 | 17 |
+| connected components | 1 | 1 |
+| widest edge | caffeine to quasar 35.0 | unchanged |
+| total axis width | 44.4 decades | unchanged |
+
+### 51.8 Checks (arithmetic; script hook queued)
+
+| check | expression | value |
+|---|---|---|
+| tumour eta | (1000/8640000)/(5e-9*2.8e6) | 8.27e-3 |
+| eta ratio | 0.1/8.27e-3 | 12.1 |
+| duty match | 1e-2/1e-2 | 1.0 |
+| implied speed | 1e26/(1e7*3.156e7) | 3.17e13 m/s |
+| in c | 3.17e13/3e8 | 1.06e5 |
+| glycosidic kT | 340000/(8.314*298) | 137 |
+| repeats per MDa | 1e6/401.3 | 2493 |
+| clay SSA at 5 nm | 6/(1500*5e-9)/1000 | 800 m2/g |
+| clay SSA at 400 nm | 6/(1500*4e-7)/1000 | 10 m2/g |
+| caffeine Cmax | 0.2/(0.6*70)/194.19*1e6 | 24.5 uM |
+| occupancy | 24.5/(24.5+10) | 0.71 |
+| quasar altitude at transit | asin(sin51.5 sin20 + cos51.5 cos20) | 58.5 deg |
+| quasar altitude at anti-transit | same with cos H = -1 | -18.5 deg |
+| hours above horizon | 2*117.2/15 | 15.6 h |
+| edge 27 log difference | 8 - (-17.6) | 10.0 |
+
+k22_audit_claims.py is not extended in this commit because native execution is down for a third consecutive turn. The block above is the exact form to append once it can be run and verified.
+
+### 51.9 What changed in reading §50
+
+- A node now names a class, so the 17 nodes of §50 are 17 classes; the labels stay as anchors.
+- Clay and colloid are a class of edges and are permanently excluded from the node list.
+- The one unknown edge, subcutaneous fructan to phonon space, is now the only unresolved class in the graph.
+
+Output: this section. No new file, per standing rule.

@@ -1,10 +1,13 @@
-# (포인터) K22 통합 마스터 감사 — 정본은 k22/ 로 옮겼다
+# (pointer) K22 consolidated master audit: the canonical copy has moved to k22/
 
-이 루트 사본은 **구판**이며 폐기했다. 정본: `k22/K22_MASTER_FULL_AUDIT.md` (§1-§21, 2026-12-25 갱신)
+This root copy is a deprecated earlier version and is discarded. Canonical: k22/K22_MASTER_FULL_AUDIT.md, sections 1 to 51, updated 2026-12-27.
 
-루트 사본이 틀린 이유(실측):
-- 표 열 수를 50열로 적었는데 실제 표는 **62열**이다(벡터그룹·벡터계열·벡터구분 3열 추가 후).
-- "남은 빈칸 4개 = 토양 42·91·103·117" 이라고 적었는데, 그 4행은 k22/ 감사의 토양 문법 유도 절에서 이미 채워 **빈칸 0**이 됐다.
-- "낙하선 종점 미특정" 이라고 적었는데, 표의 슬롯 29 `낙하선` 칸에 `5/5 종점 aurora/업쿼크 cobalamin 핫핑크`가 이미 있다.
+Why the root copy is wrong, measured:
 
-정본 확인 순서: `k22/K22_FILE_MANIFEST.md` → `k22/K22_MASTER_FULL_AUDIT.md` → `k22/K22_CLAIM_CHECK.md`(문서 수치 41/41 자동 대조).
+- It states the table has 50 columns; the table has 62 columns after the three vector columns (vector group, vector family, vector class) were added.
+- It states four blanks remain, soil rows 42, 91, 103 and 117; those four were filled by the soil grammar derivation in the k22/ audit, so the blank count is zero.
+- It states the falling-line endpoint is unidentified; the table already carries it in slot 29, reading 5/5 endpoint aurora / up-quark cobalamin hot pink.
+
+Verification order: k22/K22_FILE_MANIFEST.md, then k22/K22_MASTER_FULL_AUDIT.md, then k22/K22_CLAIM_CHECK.md for the arithmetic.
+
+English only from 2026-12-27. See REPO_LANGUAGE.md.
