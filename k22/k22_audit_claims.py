@@ -732,6 +732,35 @@ chk('§49 176 ly', round(1/(1e-48*6.02e29)/9.4607e15,0), 176.0)
 chk('§49 음향 0.4mm 2.8e-7s', float('%.2g'%(0.4e-3/1450)), 2.8e-7)
 chk('§49 수크로스 8.97년', round(0.342e-3/(_J48*1e-4)/3.15576e7,2), 8.97)
 
+# --- 노드·간선 등록(§50) 대조 ---
+_N50={'magnon':1e-8,'alpha산화':1e-8,'광자분기':1e-6,'sodium':5e-10,'phonon공간':1e-8,'엄마암':1e-2,'막':4e-4,'quasar':1e26,'caffeine':1e-9,'수산화기':1e-10,'methano':1e-6,'proton':8.41e-16,'프럭탄':1e-8,'bulkTA':1e-8,'ferritin':1.2e-8,'silicon':5.4e-10,'mu_nu':2.5e-18}
+_E50=[('magnon','alpha산화'),('alpha산화','magnon'),('광자분기','alpha산화'),('광자분기','methano'),('proton','광자분기'),('프럭탄','phonon공간'),('methano','proton'),('methano','수산화기'),('magnon','phonon공간'),('magnon','sodium'),('sodium','magnon'),('phonon공간','엄마암'),('엄마암','phonon공간'),('caffeine','quasar'),('quasar','caffeine'),('막','광자분기'),('광자분기','mu_nu'),('proton','수산화기'),('phonon공간','수산화기'),('막','quasar'),('bulkTA','ferritin'),('caffeine','ferritin'),('ferritin','caffeine'),('magnon','bulkTA'),('caffeine','silicon'),('silicon','alpha산화')]
+chk('§50 노드 17', len(_N50), 17)
+chk('§50 간선 26', len(_E50), 26)
+_key50=lambda a,b:tuple(sorted((a,b)))
+_pc50={}
+for _a,_b in _E50: _pc50[_key50(_a,_b)]=_pc50.get(_key50(_a,_b),0)+1
+chk('§50 무방향 쌍 21', len(_pc50), 21)
+chk('§50 양방향 5쌍', sum(1 for v in _pc50.values() if v==2), 5)
+chk('§50 역방향 자리 16', 2*len(_pc50)-len(_E50), 16)
+_d50=sorted((abs(_m47.log10(_N50[_a]/_N50[_b])),_a,_b) for _a,_b in _E50)
+chk('§50 스케일 폭 44.4', round(_m47.log10(1e26/4.2e-19),1), 44.4)
+chk('§50 K22 폭 17.1', round(_m47.log10(1.3e7/1e-10),1), 17.1)
+chk('§50 배수 2.59', round(_m47.log10(1e26/4.2e-19)/_m47.log10(1.3e7/1e-10),2), 2.59)
+chk('§50 20자릿수 이상 3', sum(1 for x in _d50 if x[0]>=20), 3)
+chk('§50 10자릿수 이상 4', sum(1 for x in _d50 if x[0]>=10), 4)
+chk('§50 최대 35.0', round(max(x[0] for x in _d50),1), 35.0)
+chk('§50 막-quasar 29.4', round(abs(_m47.log10(4e-4/1e26)),1), 29.4)
+_wc50=1.973269804e-16/80.377
+chk('§50 W 컴프턴 2.46e-18', float('%.3g'%_wc50), 2.46e-18)
+chk('§50 W 부족 1.63e14', float('%.3g'%(4e-4/_wc50)), 1.63e14)
+chk('§50 W cτ 9.46e-17', float('%.3g'%(3.157e-25*2.99792458e8)), 9.46e-17)
+chk('§50 Ω cτ 2.46e-2', float('%.3g'%(8.21e-11*2.99792458e8)), 0.0246)
+chk('§50 π cτ 7.80', round(2.6033e-8*2.99792458e8,2), 7.8)
+chk('§50 b cτ 4.50e-4', float('%.3g'%(1.5e-12*2.99792458e8)), 4.5e-4)
+chk('§50 중수소 부족 4.69e4', float('%.3g'%(1e-10/2.13e-15)), 4.69e4)
+chk('§50 Grotthuss 1.18e-6', float('%.3g'%(0.4e-3/0.34e-9*1e-12)), 1.18e-6)
+
 print('통과 %d / 전체 %d'%(len(ok), len(ok)+len(bad)))
 for b in bad: print('  불일치:',b)
 lines=['# K22 문서 주장 수치 재계산 대조','',f'검증 {len(ok)+len(bad)}항목, 통과 {len(ok)}, 불일치 {len(bad)}.','','| 항목 | 재계산 | 문서/기대 | 판정 |','|---|---|---|---|']
