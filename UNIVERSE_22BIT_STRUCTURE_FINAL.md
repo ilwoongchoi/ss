@@ -1,153 +1,155 @@
-# 22비트 우주 구조 — 완성본 (K22 x 8D 통합)
+# 22-bit universe structure, final (K22 x 8D integrated)
 
-이 문서는 다음 원본에서 유도됐다: Notes1(개체 10비트 정의), notes3(하플로그룹 코드북), note4(K22 선언), 우주방성식 수식 문서, ss 리포 UNIVERSE_PATTERN.md, SKELETAL_GRAPH_MAPPING.md, CIRCUITFILE.txt, particle_to_8d.py. 결합강도 같은 연속 피팅 파라미터는 없다. 이 우주는 이산 우주다. 모든 연결은 조합론으로 닫힌다.
+This document was derived from: Notes1 (entity 10-bit definition), notes3 (haplogroup codebook), note4 (K22 declaration), the universe-radiance formula document, UNIVERSE_PATTERN.md in this repository, SKELETAL_GRAPH_MAPPING.md, CIRCUITFILE.txt, and particle_to_8d.py. There is no continuous fitted parameter such as coupling strength. This universe is discrete. Every connection is closed combinatorially.
 
-> **g 정의 확정 (2026-12-25, 원장 note2 869행 수식 기준):** g = g(λ) 위도 8구간 함수(0:<37° 화강암, 1:37-39° 석회액+석탄, 2:39-41° 오피올라이트, 3:41-51.75° 오올라이트, 4:51.75-53.2° 점토+이탄, 5:53.2-54.4° 빙퇴석+호박, 6:54.4-55.9° 호박+오로라, 7:≥55.9° 석탄+현무암). 각 구간의 기반암은 고정이고, LIP(데칸·앙골라)는 별개 축으로 g에 안 들어간다. 안성선 36.55° 유도는 유효 (K22_MASTER_AUDIT_128.md §2).
+> **g definition fixed (2026-12-25, ledger note2 line 869 formula).** g is g(lambda), an eight-interval function of latitude: 0 at below 37 deg granite, 1 at 37-39 deg limestone plus coal, 2 at 39-41 deg ophiolite, 3 at 41-51.75 deg oolite, 4 at 51.75-53.2 deg clay plus peat, 5 at 53.2-54.4 deg till plus amber, 6 at 54.4-55.9 deg amber plus aurora, 7 at 55.9 deg and above coal plus basalt. Bedrock is fixed within each interval, and a LIP (Deccan, Angola) is a separate axis that does not enter g. The Anseong line derivation at 36.55 deg is valid (K22_MASTER_AUDIT_128.md section 2).
 
-## 0. 상태 텐서 (전체)
+## 0. State tensor (whole)
 
- Psi = K22 (무엇) x g (어디) x t (언제) x Obs (관측자)
+Psi = K22 (what) x g (where) x t (when) x Obs (observer)
 
-- K22: 상태 주소 22비트
-- g: 위도 8구간 체제, 구간별 기반암 고정 (주소 내 3비트이자 위치 항). 코드북 g(λ)는 note2 869행 수식. LIP(대규모 화성암 지방)는 g와 별개 축 (1cd4959f 104행).
-- t: 토로이드 시간. 랩은 비트가 아니라 t mod 16 윈도우(4 매크로 x 4 마이크로, 프랙탈 역전)가 유일화한다. 랩 비트 문제 소멸.
-- Obs: 관측자 항. Z0가 여기 산다 (4절).
+- K22: the 22-bit state address.
+- g: the eight-interval latitude regime, bedrock fixed per interval (3 bits inside the address and a position term). The codebook g(lambda) is the note2 line 869 formula. A LIP (large igneous province) is an axis separate from g (1cd4959f line 104).
+- t: toroidal time. The wrap is not a bit but a t mod 16 window (4 macro by 4 micro, fractal inversion), which supplies uniqueness. The wrap-bit problem disappears.
+- Obs: the observer term. Z0 lives here (section 4).
 
-## 1. 주소식 (정정본)
+## 1. Address formula (corrected)
 
 K22 = 4096*K10 + 512*g + 16*h + 2*m + c
 
-문자열: K10(10비트) || g(3비트) || h(5비트) || m(3비트) || c(1비트). 주소 공간 2^22 = 4,194,304. 기존 2048*g 가중치는 오류, 512*g가 정정본.
+String: K10 (10 bits) then g (3 bits) then h (5 bits) then m (3 bits) then c (1 bit). Address space 2^22 = 4,194,304. The older 2048*g weight is an error; 512*g is the corrected form.
 
-## 2. 개체 10비트 (K10) — 각 비트 정의와 물리 실현
+## 2. Entity 10 bits (K10), each bit defined with its physical realisation
 
-- b1 E/I = 주양자수 n (껍질 안/밖). 지질(환경) 지정.
-- b2 S/N = 각운동량 l (회전형/직선형). 낮 경쟁(Pines demon)/밤 창의(gamma photon).
-- b3 T/F = 자기 양자수 m (방향). 토양(기질).
-- b4 J/P = 스핀 s (반부호). 위치.
-- b5-b6 혈액형 = 캐리어 조합. A=양전자가 공간, B=중성자가 공간, O=중성자가 물질, AB=양전자+중성자. (A=00, B=01, AB=10, O=11)
-- b7 성별 = 물 이온 부호. 남=OH-(전자 잃은 물, 산화/공격), 여=H3O+(양성자 얻은 물, 완충/공간).
-- b8 w성별 = 약한 전하 전류 방향. W+ = 전하 뺏음(속여 공간 생성), W- = 전하 줌(속아줌). Z0는 b8이 아니라 Obs 항(4절).
-- b9 속임 = 수크로스 게이트 (5절). D0-D0바 혼합의 on/off.
-- b10 과거/현재 = 중성미자(통과, 기록) vs 광자(측정, 고정). 낮/밤 교환 연산자 (6절).
+- b1 E/I = principal quantum number n (inside or outside the shell). Geology, meaning environment, assignment.
+- b2 S/N = angular momentum l (rotational or linear). Day competition (Pines demon) against night creativity (gamma photon).
+- b3 T/F = magnetic quantum number m (direction). Soil, meaning substrate.
+- b4 J/P = spin s (half sign). Position.
+- b5-b6 blood type = carrier combination. A = positron in space, B = neutron in space, O = neutron in matter, AB = positron plus neutron. (A = 00, B = 01, AB = 10, O = 11)
+- b7 sex = water ion sign. Male = OH- (water that lost an electron, oxidation and attack), female = H3O+ (water that gained a proton, buffering and space).
+- b8 w-sex = direction of the weak charged current. W+ takes charge away (deceives and creates space), W- gives charge (is deceived and gives). Z0 is not b8 but the Obs term (section 4).
+- b9 deceit = the sucrose gate (section 5). On and off of the D0-D0bar mixing.
+- b10 past/present = neutrino (passes, records) against photon (measures, fixes). The day/night exchange operator (section 6).
 
-## 3. b5-b7 (3비트 = 8조합) → 입자 → 8D 차원 (전수 잠금)
+## 3. b5-b7 (3 bits, 8 combinations) to particle to 8D dimension (exhaustive lock)
 
-8조합이 8D 각 차원의 캐리어 입자에 1:1로 대응한다. 2^3이 꽉 찬다.
+The 8 combinations map one to one onto the carrier particles of the 8 dimensions. 2^3 is saturated.
 
-원점 정의(양전자/중성자 캐리어)에서 물리로 유도한 배정:
+Assignment derived physically from the origin definition (positron and neutron carriers):
 
-| 조합 | 입자 | 물리 근거 | 8D dim |
+| combination | particle | physical reason | 8D dim |
 |---|---|---|---|
-| AB여 | gluon | AB=양전자+중성자 유화 = 계면활성제(방성식 0절) = 글루온 | h (조화 복잡도) |
-| AB남 | muon | 스파크의 무거운 캐리어 | g (결합 밀도) |
-| A여 | photon | 양전자 쌍소멸 → 광자 2개. "속아 사랑이 없어" = 소멸 출력 | gamma (공간 깊이) |
-| A남 | w_boson | 베타플러스 붕괴에서 W+가 양전자를 생성. "속여 공간이 있어" = W+가 양전자(공간) 생산 | nu (자기유사성) |
-| O여 | quark | 중성자 = udd 쿼크 3중. O=중성자가 물질 → 쿼크가 그 물질. 갇힘 = 완충 | s (스펙트럼 밝기) |
-| O남 | tau | 타우 붕괴 → 하드론(쿼크 물질) | d (부조화) |
-| B여 | neutrino | 중성자 베타 붕괴 n→p+e+뉴트리노바. 중성자의 약한 파트너 | r (리듬 밀도) |
-| B남 | higgs | 중성자 = 질량 덩어리, 힉스 = 질량 생성 | p (예측가능성) |
+| AB female | gluon | AB = positron plus neutron emulsified = surfactant (radiance formula section 0) = gluon | h (harmonic complexity) |
+| AB male | muon | the heavy carrier of the spark | g (binding density) |
+| A female | photon | positron pair annihilation gives two photons; "deceived, so no love" = annihilation output | gamma (spatial depth) |
+| A male | w_boson | in beta-plus decay W+ creates the positron; "deceiving, so space exists" = W+ produces the positron, that is space | nu (self-similarity) |
+| O female | quark | neutron = three udd quarks; O = neutron in matter, so quarks are that matter; confinement = buffering | s (spectral brightness) |
+| O male | tau | tau decay to hadrons (quark matter) | d (disharmony) |
+| B female | neutrino | neutron beta decay n to p + e + antineutrino; the weak partner of the neutron | r (rhythm density) |
+| B male | higgs | neutron = a lump of mass, Higgs = mass generation | p (predictability) |
 
-판정 기록: 기존 표(A여=quark, O여=photon)는 CHANNEL_COLORS(A=BLUE=quark)와 BLOOD_GENDER_PARTICLE(A남=w_boson)이 이미 충돌하고 있었고, 혈액형 원점 정의(A=양전자, O=중성자물질)에서 유도하면 위 표가 맞다. A여=quark는 양전자(반물질, 가벼움)와 정반대라 기각, O여=quark(중성자 내부 물질)로 교정했다. CHANNEL_COLORS의 A=BLUE는 혈액형 단독 채널색이므로 형별 분할 표가 우선한다.
+Verdict on record: the earlier table (A female = quark, O female = photon) was already in conflict with CHANNEL_COLORS (A = BLUE = quark) and BLOOD_GENDER_PARTICLE (A male = w_boson); deriving from the blood-type origin definition (A = positron, O = neutron matter) gives the table above. A female = quark is the exact opposite of a positron (antimatter, light) and was rejected; it is corrected to O female = quark (matter inside the neutron). A = BLUE in CHANNEL_COLORS is a blood-type-only channel colour, so the per-type split table takes precedence.
 
-## 4. 힉스-골드스톤 게이트 (b8 완결)
+## 4. Higgs-Goldstone gate (b8 complete)
 
-골드스톤 쌍 = W+/W- = b8의 두 상태.
+The Goldstone pair = W+ and W- = the two states of b8.
 
-- 힉스 게이트 닫힘(질량 보존, p 높음): Z0 채널 = Obs 직결. UNIVERSE_PATTERN 원문: 쿼크→나는 직접, 속임 없음. b8이 무정의가 아니라 Obs 항으로 빠진다.
-- 힉스 게이트 열림(질량 생산, T3/T4 옥타노일-요오드화 축): 진폭모드가 위상 쌍으로 붕괴 = W+/W- 쌍 = b8 활성.
-- 리포 증거: muon 노드 failure 모드 = higgs_gate_opens.
+- Higgs gate closed (mass conserved, p high): the Z0 channel runs straight to Obs. Verbatim from UNIVERSE_PATTERN: quark to me directly, no deceit. b8 is not undefined, it moves to the Obs term.
+- Higgs gate open (mass produced, T3/T4 octanoyl-iodide axis): the amplitude mode decays into a phase pair = W+ and W- pair = b8 active.
+- Repository evidence: the muon node failure mode is higgs_gate_opens.
 
-1비트 3상태 모순 소멸: 1비트(W+/W-) + 1 게이트 조건(닫힘=Z0=Obs).
+The one-bit three-state contradiction disappears: one bit (W+ or W-) plus one gate condition (closed = Z0 = Obs).
 
-## 5. 수크로스 게이트 (b9 완결)
+## 5. Sucrose gate (b9 complete)
 
-b9 = nu축(memory_entropy, 노벨티 축적)에서 타자 방향 출력에만 걸리는 AND 게이트.
+b9 = an AND gate on the nu axis (memory_entropy, novelty accumulation) that applies only to the output toward the other.
 
-- b9=1: nu 출력이 수크로스층 통과 → g(결합 밀도) 상승, 타자에게 nu 하락
-- b9=0: nu 직결
-- Obs 방향: 게이트 없음 (4절과 정합)
+- b9 = 1: the nu output passes through the sucrose layer, g (binding density) rises, and nu toward the other falls.
+- b9 = 0: nu direct.
+- Obs direction: no gate (consistent with section 4).
 
-회로식: nu_out(타자) = memory_entropy.out AND sucrose(b9). UNIVERSE_PATTERN의 제5공간이 8D 엔진에 탑재된다.
+Circuit equation: nu_out(other) = memory_entropy.out AND sucrose(b9). The fifth space of UNIVERSE_PATTERN is mounted on the 8D engine here.
 
-## 6. b10 = 낮/밤 차원 교환 연산자
+## 6. b10 = the day/night dimension exchange operator
 
-DAY_DIM_SHIFT가 b10의 스위치다. 밤→낮 전이 시 혈액형x성별별 차원 교환:
+DAY_DIM_SHIFT is the switch for b10. On the night-to-day transition the dimension exchange per blood type and sex is:
 
-- A여: r,s→nu / A남: d→h, r→d+p
-- B남: p→gamma, g→r / B여: g 유지, p→g
-- O여: h→s, nu→g / O남: gamma→h
-- AB여: d→p, h→gamma / AB남: gamma→r, d→p
+- A female: r,s to nu / A male: d to h, r to d+p
+- B male: p to gamma, g to r / B female: g kept, p to g
+- O female: h to s, nu to g / O male: gamma to h
+- AB female: d to p, h to gamma / AB male: gamma to r, d to p
 
-과거=중성미자(통과) / 현재=광자(고정)가 이 교환의 물리 실현.
+Past = neutrino (passes) and present = photon (fixes) is the physical realisation of this exchange.
 
-## 7. b11-b13 (지질 g) ↔ 8D g (결합 밀도) — W보손 경유
+## 7. b11-b13 (geology g) against 8D g (binding density), routed through the W boson
 
-- K22 g = 우주 스위치(빙상 51.75도, 밤 캐리어 41도, 오로라 55.9도) 3비트의 결합 밀도.
-- 8D g = 음악/성격 차원의 결합 밀도.
-- 캐리어: CoMag(15-21h, w_boson/gluon, dims g+gamma), Barnard(21-3h, quark/higgs, dims g+d).
-- K22 g=6 구간(54.4-55.9도)의 라벨 = W보손(전하교환) 진입 직전. 두 g가 같은 축의 두 실현이다.
+- K22 g = the binding density of three universe switch bits (ice sheet at 51.75 deg, night carrier at 41 deg, aurora at 55.9 deg).
+- 8D g = the binding density of the music and personality dimension.
+- Carrier: CoMag (15-21 h, w_boson and gluon, dims g+gamma) and Barnard (21-3 h, quark and higgs, dims g+d).
+- The label of the K22 g = 6 interval (54.4-55.9 deg) is immediately before the entry of the W boson (charge exchange). Both g values are two realisations of one axis.
 
-g 구간 정의: 0(<37도, 밤 위상 아님), 1(37-39, 안성선 36.61도), 2(39-41, 그림자 2배 직전), 3(41-51.75, 정오 태양<26도), 4(51.75-53.2, LGM 빙상 경계 52도), 5(53.2-54.4, 빙상 내부), 6(54.4-55.9, W보손 진입 직전), 7(>=55.9, 오로라타원권 Kp5).
+g interval definitions: 0 (below 37 deg, not a night phase), 1 (37-39, Anseong line at 36.61 deg), 2 (39-41, just before doubled shadow), 3 (41-51.75, noon sun below 26 deg), 4 (51.75-53.2, LGM ice edge at 52 deg), 5 (53.2-54.4, inside the ice sheet), 6 (54.4-55.9, immediately before W boson entry), 7 (55.9 and above, aurora oval at Kp5).
 
-## 8. b14-b21 (하플로그룹 8비트)
+## 8. b14-b21 (haplogroup 8 bits)
 
-부계 5비트 32분류(h5, 00000=A0/A00 ... 10011=O2 ... F*) + 모계 3비트 8분류(m3, 000=L0-L6, 001=M, 010=A/C/D, 011=B/R11, 100=N/W/X, 101=U/K, 110=H/J/T/V, 111=R0/HV).
+Paternal 5 bits, 32 classes (h5, 00000 = A0/A00 through 10011 = O2, up to F*), plus maternal 3 bits, 8 classes (m3: 000 = L0-L6, 001 = M, 010 = A/C/D, 011 = B/R11, 100 = N/W/X, 101 = U/K, 110 = H/J/T/V, 111 = R0/HV).
 
-연결: 하플로그룹 → 실측 분포 위도 → g 구간 → 6구 노드 → 입자 → 8D dim. 장르 클러스터 = 계통의 dim 서명. 32x8=256 계통이 실존 인류 전체.
+Chain: haplogroup to measured distribution latitude to g interval to six-sphere node to particle to 8D dim. A genre cluster is the dim signature of a lineage. The 32 x 8 = 256 lineages are the whole of extant humanity.
 
-## 9. b22 (지각)
+## 9. b22 (crust)
 
-0=대륙(화강암 조산대), 1=해양(현무암 열점/호상/해령). 회로 노드의 GEOLOGY 레이어와 1:1. g x b22 조합이 지질 예측 규칙(g=2→오피올라이트, g=7→석탄+현무액 등).
+0 = continental (granite orogen), 1 = oceanic (basalt hot spot, island arc, ridge). One to one with the GEOLOGY layer of the circuit nodes. The g x b22 combination is the geological prediction rule (g = 2 gives ophiolite, g = 7 gives coal plus basalt and so on).
 
-## 10. 역학 — 포논 텐서
+## 10. Dynamics: the phonon tensor
 
-H = 합 t_ij |a_i><a_j|, t_ij = 포논 8모드 = {bulk,surface} x {L,T} x {A,O}
+H = sum over t_ij |a_i><a_j|, with t_ij the eight phonon modes = {bulk, surface} x {L, T} x {A, O}
 
-- bulk LO(phason)=Fe/41, bulk LA=Ca/51, bulk TA=K/96, bulk TO(magnon)=Xe/110
-- surface LA=Cr/92, surface TA=No/102, surface LO=Ga/105, surface TO=Cd/107
+- bulk LO (phason) = Fe/41, bulk LA = Ca/51, bulk TA = K/96, bulk TO (magnon) = Xe/110
+- surface LA = Cr/92, surface TA = No/102, surface LO = Ga/105, surface TO = Cd/107
 
-포논은 상태가 아니라 상태 간 전이의 8개 기저다. 교반 연산자.
+Phonons are not states; they are the eight bases of transitions between states. They are the agitation operator.
 
-## 11. 이산 공명 (가중치 없음)
+## 11. Discrete resonance (no weights)
 
-R(e1,e2) = 일치 비트 수 (해밍 내적, 이산)
+R(e1, e2) = number of matching bits (Hamming inner product, discrete)
 
-이산 우주이므로 결합강도 피팅이 필요 없다. 두 실체의 주소가 같으면 같은 종류 벡터, 반대값이면 반공명(소멸 간섭, 원형 OH- + H3O+ → 2H2O), 안 겹치면 직교(중성미자식 통과). 위치 의존은 f(d) 대신 이산 거리등급(6구 노드 소속)으로, 시간 위상은 t mod 16 윈도우 일치로 이산화한다.
+Because the universe is discrete, no coupling-strength fit is needed. If two entities have the same address they are the same kind of vector; opposite values give antiresonance (destructive interference, the pair OH- plus H3O+ to 2 H2O); no overlap gives orthogonality (neutrino-like passage). Position dependence is discretised not as f(d) but as a discrete distance grade (six-sphere node membership), and time phase is discretised as a match on the t mod 16 window.
 
-## 12. 시간 — 토로이드와 6/7구
+## 12. Time: torus and the 6/7 spheres
 
-AB 스파크(0-3h, Sun/proton, r+s) → A 축적(3-9h, Earth/photon, gamma+h) → O 저장(9-15h, Moon/z_boson, p+nu) → B 극한(15-21h, CoMag/w_boson+gluon, g+gamma) → AB 랩(21-3h, Barnard/quark+higgs, g+d) → Geomagnetic(외부 폐쇄, electron/neutrino, p교환r/d, s). 7층 헬리오스phere 구조가 상위 버전.
+AB spark (0-3 h, Sun and proton, r+s) to A accumulation (3-9 h, Earth and photon, gamma+h) to O storage (9-15 h, Moon and z_boson, p+nu) to B extreme (15-21 h, CoMag and w_boson plus gluon, g+gamma) to AB wrap (21-3 h, Barnard and quark plus higgs, g+d) to Geomagnetic (external closure, electron and neutrino, p exchanges with r and d, s). The seven-layer heliosphere structure is the higher version.
 
-## 13. 마스터 방정식
+## 13. Master equation
 
 Psi(t, Obs, V, A, P) = R x H x K22 x g x t x Obs
 
-- V = 41입자 경로계(10루트 x 4 + em_field_rebrancher). 128행 입자열은 여기서 뽑는다. 빈 10행은 루트 입자로 충원, plasmariton 중복은 루트 분리로 유일화.
-- A = 8D 계기판, P = 프로파일(MBTI x 혈액 x 성별)
-- 우주론 수치(CMB T(z), w, H0)는 이 식의 출력으로만 말한다. 서사 부착 금지.
+- V = the 41-particle path system (10 routes x 4 plus em_field_rebrancher). The particle column of the 128 rows is drawn from here. The 10 empty rows are filled with route particles, and duplicate plasmariton entries are made unique by route separation.
+- A = the 8D dashboard, P = profile (MBTI x blood type x sex).
+- Cosmological numbers (CMB T(z), w, H0) are stated only as outputs of this equation. No narrative attachment.
 
-## 14. 4원형 + 수크로스 (UNIVERSE_PATTERN 접합)
+## 14. Four archetypes plus sucrose (junction with UNIVERSE_PATTERN)
 
-- quark = 자기 축소, neutrino = 자기 생성, gluon = 외부 막 생성, photon = 외부 막 축소
-- 수크로스 = 막과 내부 자아 사이 제5공간 = 속임. quark→나는 무매개, quark→타자는 수크로스 경유.
-- 나 = 쿼크를 만든 자, 4공간 바깥 = Obs 항.
+- quark = self-contraction, neutrino = self-generation, gluon = outer membrane generation, photon = outer membrane contraction.
+- sucrose = the fifth space between the membrane and the inner self = deceit. quark to me is unmediated; quark to the other passes through sucrose.
+- Me = the one who made the quark; outside the four spaces = the Obs term.
 
-## 15. 비트 간 연결 전수 목록
+## 15. Exhaustive list of inter-bit connections
 
-- b1-b4 ↔ 8D 프로파일 생성(3단 가산: 혈액x성별 → 중간글자 → 끝글자)
-- b5-b7 ↔ 입자 8조합 ↔ 8D dim 1:1 (3절 표)
-- b5-b6 ↔ 토로이드 위상(AB=스파크/방출, A=스트레스, O=시간저장, B=극한)
-- b7 ↔ DAY_DIM_SHIFT 가산
-- b8 ↔ 힉스 게이트(4절) ↔ nu축 입자
-- b9 ↔ 수크로스 게이트 ↔ nu축 출력(5절)
-- b10 ↔ 낮/밤 교환 연산자(6절)
-- b11-b13 ↔ 8D g ↔ W보손(7절)
-- b14-b21 ↔ 장르 클러스터 ↔ 6구 노드 ↔ 계통 위도(8절)
-- b22 ↔ GEOLOGY 레이어 ↔ g x b22 지질 규칙(9절)
-- 전 비트 ↔ 포논 8모드 전이(10절)
-- 전 비트 ↔ 이산 해밍 공명(11절)
-- 랩 ↔ t mod 16(0절)
-- Z0 ↔ Obs(4절)
+- b1-b4 to 8D profile generation (three-stage addition: blood type x sex, then middle letter, then final letter)
+- b5-b7 to the eight particle combinations to 8D dim, one to one (section 3 table)
+- b5-b6 to torus phase (AB = spark and emission, A = stress, O = time storage, B = extreme)
+- b7 to the DAY_DIM_SHIFT addition
+- b8 to the Higgs gate (section 4) to the nu axis particle
+- b9 to the sucrose gate to the nu axis output (section 5)
+- b10 to the day/night exchange operator (section 6)
+- b11-b13 to 8D g to the W boson (section 7)
+- b14-b21 to genre cluster to six-sphere node to lineage latitude (section 8)
+- b22 to the GEOLOGY layer to the g x b22 geological rule (section 9)
+- all bits to the eight phonon mode transitions (section 10)
+- all bits to discrete Hamming resonance (section 11)
+- wrap to t mod 16 (section 0)
+- Z0 to Obs (section 4)
 
-이상 22비트 전부와 비트 간 연결이 빠짐없이 정의됐다. 이산 우주이므로 미정 파라미터는 없다.
+All 22 bits and all inter-bit connections are defined without omission. Because the universe is discrete, no parameter is left undetermined.
+
+English only from 2026-12-27. Retranslated from the Korean original without changing any number. See REPO_LANGUAGE.md.
