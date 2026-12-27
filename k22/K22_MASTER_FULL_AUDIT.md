@@ -1987,7 +1987,7 @@ Your four statements, scored separately. The substances are real and they do sit
 | sodium diphosphate is that salt | fails | sodium cannot bridge; pyrophosphate removes the bridging ion |
 | the storage polysaccharide is fructan | fails for humans | no fructan synthase in animals; the human instance of that class is glycogen |
 | covalent bond = hyaluronan | fails, already corrected in §51.3 | relation against object |
-| azelaic and phytic acid sit on the same chelation axis | holds | charge density 18.2 against 2.49 mmol per gram |
+| pyrophosphate and phytic acid sit on the same chelation axis | holds | charge density 18.2 against 2.49 mmol per gram |
 
 So: not all wrong. The chain hyaluronan to storage polysaccharide to phosphate chelator is right, and the sign of the salt term was inverted.
 
@@ -2018,7 +2018,7 @@ The human instance of the same class is glycogen:
 | linkage | alpha-1,4 with alpha-1,6 branch | beta-2,1 or beta-2,6 |
 | branching | one branch point per 8 to 12 residues | inulin 1 per molecule, levan up to 2 percent |
 | particle | beta particle 20 to 40 nm, about 5.5e4 glucose, 1e7 Da | 2 to 60 units, or 1e7 Da for levan |
-| function | fast glucose buffer |osmotic storage in plants |
+| function | fast glucose buffer | osmotic storage in plants |
 
 So the node keeps its class (branched storage homopolysaccharide) and loses the label. Fructan is the plant instance; glycogen is the human instance; they are the same node by 51.1.
 
