@@ -1971,3 +1971,133 @@ k22_audit_claims.py is not extended in this commit because native execution is d
 - The one unknown edge, subcutaneous fructan to phonon space, is now the only unresolved class in the graph.
 
 Output: this section. No new file, per standing rule.
+
+## §52 The subcutaneous triad: hyaluronan, storage polysaccharide, pyrophosphate, and the salt in the middle
+
+Written 2026-12-27. English only.
+
+### 52.1 What survives of the intuition
+
+Your four statements, scored separately. The substances are real and they do sit in one compartment; what failed is which one holds which role.
+
+| claim | verdict | binding number |
+|---|---|---|
+| hyaluronan, a storage polysaccharide and a polyphosphate are colocated under the skin | holds | all three are polymer or oligomer anions in one aqueous phase |
+| a salt sits at the centre of the clumping | holds | bridging requires a divalent cation, see 52.5 |
+| sodium diphosphate is that salt | fails | sodium cannot bridge; pyrophosphate removes the bridging ion |
+| the storage polysaccharide is fructan | fails for humans | no fructan synthase in animals; the human instance of that class is glycogen |
+| covalent bond = hyaluronan | fails, already corrected in §51.3 | relation against object |
+| azelaic and phytic acid sit on the same chelation axis | holds | charge density 18.2 against 2.49 mmol per gram |
+
+So: not all wrong. The chain hyaluronan to storage polysaccharide to phosphate chelator is right, and the sign of the salt term was inverted.
+
+### 52.2 Hyaluronan in the dermis
+
+| quantity | value |
+|---|---|
+| repeat unit | glucuronic acid plus N-acetylglucosamine, 401.3 Da |
+| charge | one carboxylate per repeat, pKa about 3.0, fully ionised at pH 7.4 |
+| charge density | **2.49 mmol per gram** |
+| chain length in skin | 1e5 to 1e7 Da, native and unbranched |
+| whole-body pool | about 15 g, about half of it in skin |
+| skin half-life | about 24 h, 0.5 to 2 d depending on site |
+| whole-body turnover | about 5 g per day |
+| share of dermis | about 0.2 percent of dry dermis |
+| bound water | 15 waters per repeat = **0.67 g water per g**; the "1000 times" figure is swelling volume, not mass |
+
+Consequence for the graph: hyaluronan is a fixed-charge polyelectrolyte, so its aggregation is a counterion problem. That is why the salt question is the right question.
+
+### 52.3 The fructan correction
+
+Fructan is a plant and bacterial polymer: inulin with beta-2,1 links, degree of polymerisation 2 to 60; levan with beta-2,6 links, up to 1e7 Da. No animal has a fructan synthase, and dietary inulin is fermented in the colon, so it does not reach the subcutis. There is no fructan under your skin.
+
+The human instance of the same class is glycogen:
+
+| quantity | glycogen | fructan |
+|---|---|---|
+| linkage | alpha-1,4 with alpha-1,6 branch | beta-2,1 or beta-2,6 |
+| branching | one branch point per 8 to 12 residues | inulin 1 per molecule, levan up to 2 percent |
+| particle | beta particle 20 to 40 nm, about 5.5e4 glucose, 1e7 Da | 2 to 60 units, or 1e7 Da for levan |
+| function | fast glucose buffer |osmotic storage in plants |
+
+So the node keeps its class (branched storage homopolysaccharide) and loses the label. Fructan is the plant instance; glycogen is the human instance; they are the same node by 51.1.
+
+Bonus, and it closes an open item: the branch point is a topological defect in a linear chain, one every 8 to 12 residues. That is a phonon scatterer with a defined density, which is the most economical candidate for the one unknown edge, subcutaneous storage polysaccharide to phonon space. Not proven, but no longer "unknown mechanism".
+
+### 52.4 Sodium diphosphate: what the pyrophosphate actually does
+
+| quantity | value |
+|---|---|
+| salt | Na4P2O7, 265.9 Da, food additive E450 |
+| the anion | P2O7 4-, 174.0 |
+| the tissue form | inorganic pyrophosphate, PPi, plasma in the low micromolar range, reported about 0.5 to 5 uM |
+| makes it | ENPP1 and ANK on the cell surface, from ATP |
+| destroys it | alkaline phosphatase, ALPL |
+| its job | inhibits hydroxyapatite formation, so it is the body's anti-calcification ion |
+| with calcium | precipitates calcium pyrophosphate dihydrate, Ca2P2O7.2H2O, 290.1 Da, 27.6 percent calcium by mass |
+| yield | 1 g of PPi gives **1.67 g** of crystal |
+| pathology | pseudogout, chondrocalcinosis, calcinosis cutis, all NLRP3 driven |
+
+The inversion: pyrophosphate is a chelator. Its whole physiological purpose is to hold calcium in solution and stop it crystallising. It cannot glue two polysaccharide chains together, because it takes away exactly the ion that would do the gluing.
+
+### 52.5 The salt in the middle: divalent calcium, quantified
+
+| item | value |
+|---|---|
+| cation that can bridge two carboxylates | Ca2+, then Mg2+, then Fe3+ and Al3+ as the strongest |
+| cation that cannot | Na+, one charge, Debye length 0.8 nm at 140 mM, screening only |
+| capacity of hyaluronan | 1.25 mmol Ca2+ per gram = **49.9 mg Ca2+ per g** |
+| pyrophosphate needed to strip it | 1.25 mmol = **331 mg Na4P2O7 per g** |
+| ratio, stripper to bridge | 6.6 g pyrophosphate per g calcium |
+
+So the answer to the question as asked: the central salt is calcium, not sodium; sodium is the counterion of the compartment, not of the clump. Sodium pyrophosphate is the agent that uncouples the clump.
+
+Honest limit: in living dermis hyaluronan is not primarily cross-linked by salt at all. The physiological cross-link is enzymatic, TSG-6 transferring an inter-alpha-inhibitor heavy chain onto hyaluronan to form a covalent ester, and clinical fillers are cross-linked with BDDE to form ethers. Salt bridging is real but weak and reversible; it explains gel compaction and swelling, not the permanent network. So the salt is the second-order term, and the protein is the first-order term.
+
+### 52.6 Phytic acid: the ceiling of the chelation axis
+
+| quantity | phytic acid, IP6 | hyaluronan |
+|---|---|---|
+| mass | 660.04 Da, inositol with six phosphates | 401.3 per repeat |
+| charges at pH 7.4 | about 8 to 10 of a possible 12 | 1 per repeat |
+| charge density | **18.2 mmol per gram** | 2.49 mmol per gram |
+| calcium capacity | 6 per molecule = **364 mg Ca per g** | 49.9 mg per g |
+| ratio | **7.3 times hyaluronan** | 1 |
+
+What it does:
+
+- in plants it is the phosphorus store, 0.5 to 2 percent of seed dry mass, and an antinutrient because it locks Fe3+, Zn2+ and Ca2+;
+- on skin it is exogenous: it chelates the copper in tyrosinase and the zinc in matrix metalloproteinases, which is why it depigments and why it is in cosmetic formulations;
+- in human signalling the inositol phosphate that matters is not IP6 but IP3, the calcium-releasing second messenger from PIP2. IP6 is the storage and chelation pole of the same family.
+
+In the graph: phytic acid is the top of the chelation axis, above pyrophosphate, and its sign is negative against clumping. It separates hyaluronan and the storage polysaccharide; it does not bind them.
+
+### 52.7 Graph edits
+
+| change | before | now |
+|---|---|---|
+| node relabel | subcutaneous fructan | subcutaneous branched storage polysaccharide, glycogen class, fructan as the plant instance |
+| node relabel | sodium diphosphate | pyrophosphate anion PPi, counterion mixed Na, Mg, Ca; the food-additive salt kept as one instance |
+| carrier on the clumping edges | sodium | calcium, divalent |
+| new relation, not a node | none | hyaluronan to PPi, and storage polysaccharide to PPi, both inhibitory; PPi to Ca2+ inhibitory |
+| the one unknown edge | storage polysaccharide to phonon space, mechanism unknown | carrier candidate: the alpha-1,6 branch point, one per 8 to 12 residues |
+
+The cation axis is still not a node axis. Calcium enters as a carrier on edges, exactly as the composition axis proposed in 39, 41, 48, 49 and 50 requires. Until that axis exists, every cation is a carrier string, not a node.
+
+### 52.8 Checks
+
+| check | expression | value |
+|---|---|---|
+| hyaluronan charge density | 1000/401.3 | 2.49 mmol per g |
+| calcium capacity | 2.49/2 x 40.078/1000 | 49.9 mg per g |
+| pyrophosphate to strip | 2.49/2 x 265.9/1000 | 331 mg per g |
+| stripper to bridge ratio | 265.9/40.078 | 6.6 |
+| CPPD molar mass | 2x40.078 + 2x30.974 + 9x15.999 + 4x1.008 | 290.1 |
+| calcium share of CPPD | 80.156/290.1 | 27.6 percent |
+| crystal per gram PPi | 290.1/174.0 | 1.67 |
+| phytate charge density | 12/660.04x1000 | 18.2 mmol per g |
+| phytate over hyaluronan | 18.2/2.49 | 7.3 |
+| phytate calcium capacity | 6/660.04x40.078x1000 | 364 mg per g |
+| water per gram hyaluronan | 15x18.015/401.3 | 0.67 g |
+
+Output: this section. No new file.
