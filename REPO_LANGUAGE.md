@@ -29,3 +29,10 @@ Effective 2026-12-27. Applies to every file in this repository, at the root and 
 ## Enforcement
 
 k22_audit_claims.py is the only automated gate. A Hangul scan over every text file is added to it as a check: any file with more than zero Hangul characters, and without a legacy banner, fails.
+
+## Scope outside the repository
+
+This rule is not limited to files. Every reply in the conversation that maintains this repository is also written in English: status reports, tables, corrections, refusals and error notices. No Korean, no mixed language, no translation layer.
+
+If English is not used, the reply is wrong regardless of its content.
+
