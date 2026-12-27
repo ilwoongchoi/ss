@@ -1,71 +1,77 @@
-# K22 마스터 표 128행 전수 감사 + 미채움 10행 완결
+# K22 master table, 128-row exhaustive audit, and the 10 unfilled rows closed
 
-작성: 2026-12-25 (실계산 감사, 선언 아님)
+Written 2026-12-25. A computed audit, not a declaration.
 
-> **g 정의 확정 (2026-12-25, 원장 note2 869행 수식 기준):** g = g(λ) 위도 8구간 함수이고 각 구간에 기반암이 고정돼 있다 (g↔위도구간↔기반암 고정, notes3). LIP(대규모 화성암 지방: 데칸·앙골라)는 별개 축으로 g에 안 들어간다. 전수 대조 결과 암석 컬럼은 g를 부호화하지 않는다 → 위도 채움 유효, 유지 (K22_GEOLOGY_ROW_AUDIT.md 참조).
+> **g definition fixed (2026-12-25, ledger note2 line 869 formula).** g is g(lambda), an eight-interval function of latitude, and bedrock is fixed within each interval (g to latitude interval to bedrock is fixed, notes3). A LIP (large igneous province: Deccan, Angola) is a separate axis and does not enter g. Exhaustive comparison shows the rock column does not encode g, therefore the latitude fill is valid and is kept (see K22_GEOLOGY_ROW_AUDIT.md).
 
-## 1. 감사 결과 (128/128 완결 후)
+## 1. Audit result (after 128 of 128 completion)
 
-| 검증 항목 | 결과 |
+| checked item | result |
 |---|---|
-| K22 산술 K22 = 4096·K10 + 512g + 16h + 2m + c (K10 = 슬롯-1) | 128/128 일치 |
-| 구식 2048g 식 | 0/128 (데이터로 완전 기각, 512g 확정) |
-| 시간+랩 유일성 | 128/128 (시간 단독 8쌍 재래는 랩으로 유일화) |
-| 원소 축 유일성 | 128/128 |
-| 입자 축 유일성 | 128/128 |
-| MBTI키 유일성 | 128/128 |
-| 나라 축 유일성 | 128/128 |
-| 암석 축 유일성 | 128/128 |
-| K22 값 유일성 | 128/128 |
-| 스위치 규칙 b11=(g≥4), b12=(g≥3), b13=(g≥7) | 128/128 |
+| K22 arithmetic, K22 = 4096*K10 + 512g + 16h + 2m + c, K10 = slot minus 1 | 128 of 128 match |
+| the old 2048g formula | 0 of 128, fully rejected by the data, 512g confirmed |
+| time plus wrap uniqueness | 128 of 128, the eight duplicate time pairs are made unique by the wrap bit |
+| element axis uniqueness | 128 of 128 |
+| particle axis uniqueness | 128 of 128 |
+| MBTI key uniqueness | 128 of 128 |
+| country axis uniqueness | 128 of 128 |
+| rock axis uniqueness | 128 of 128 |
+| K22 value uniqueness | 128 of 128 |
+| switch rules b11 = (g >= 4), b12 = (g >= 3), b13 = (g >= 7) | 128 of 128 |
 
-왕복 라우팅 6축 × 128행 = 768/768 성립.
+Round-trip routing over 6 axes times 128 rows holds at 768 of 768.
 
-## 2. 안성선 외부 물리 유도 — 코드북 정합 확인
+## 2. External physical derivation of the Anseong line, codebook check
 
-원장 코드북(note2 869행)이 g(λ) 위도 8구간 함수이므로 위도 기반 유도는 유효 절차다. 겨울낮 9.5h 경계 위도를 태양 적위 -23.44°로 계산: 36.55°. 시스템 주장 36.61°, 오차 0.06°(약 7km) — g0 구간 상한(37°) 부근의 천문학적 확인. 암석 컬럼은 g를 부호화하지 않음이 전수 대조로 확인됐다(K22_GEOLOGY_ROW_AUDIT.md §2).
+Because the ledger codebook (note2 line 869) makes g a function of latitude in eight intervals, a latitude-based derivation is a valid procedure. The winter-day boundary latitude at 9.5 h is computed with solar declination -23.44 deg, giving 36.55 deg. The system claims 36.61 deg, an error of 0.06 deg, about 7 km: an astronomical confirmation near the upper edge of the g0 band at 37 deg. The rock column does not encode g, as the exhaustive comparison confirms (K22_GEOLOGY_ROW_AUDIT.md section 2).
 
-## 3. 이중 부호화 규칙 (공식 문서화)
+## 3. Double-encoding rule (formally documented)
 
-- 비트 열 b11/b12/b13 = 독립 임계값 스위치 (빙상 ≥51.75°, 밤캐리어 ≥41°, 오로라 ≥55.9°). 표준 이진법 g과 일치율 96/128은 오류가 아니라 이 설계의 결과.
-- 10진수 K22의 g 항 = 서수 g (0-7)를 직접 사용.
-- 따라서 비트 문자열과 10진수는 표준 이진법으로는 호환되지 않으며, 위 두 규칙이 공식 부호화이다.
+- The bit columns b11, b12, b13 are independent threshold switches (ice sheet at or above 51.75 deg, night carrier at or above 41 deg, aurora at or above 55.9 deg). Their 96 of 128 agreement with binary g is a design outcome, not an error.
+- The g term of the decimal K22 uses the ordinal g from 0 to 7 directly.
+- Therefore the bit string and the decimal are not compatible under standard binary notation, and the two rules above are the official encoding.
 
-## 4. 미채움 10행 완결 (규칙 유도)
+## 4. The 10 unfilled rows closed (by rule derivation)
 
-채움 규칙: 나라 → 위도 → g 구간 (코드북 g(λ) 매핑 따름, 유효 — 전수 대조에서 암석 컬럼은 g를 부호화하지 않음이 확인됨); 나라 → notes3 Y-하플로그룹 코드북 → h5; 모계 mtDNA 코드북 → m3.
-부계/모계 조합 중복 82개는 정상 (하플로그룹은 독립 차원).
+Fill rule: country to latitude to g interval (following the codebook g(lambda) mapping, valid because the exhaustive comparison shows the rock column does not encode g); country to notes3 Y-haplogroup codebook gives h5; maternal mtDNA codebook gives m3.
+The 82 duplicated paternal-maternal combinations are normal, because haplogroups are an independent dimension.
 
-| 슬롯 | 시간 | 나라 | g | b11b12b13 | 부계 | h5 | 모계 | m3 | b22 | K22 |
+| slot | time | country | g | b11b12b13 | paternal | h5 | maternal | m3 | b22 | K22 |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 22 | 03:56 | Deccan | 0 | 000 | H | 01010 | L0-L6 아프리카 | 000 | 0 | 86176 |
-| 39 | 07:07 | Turkey | 2 | 000 | J2 | 01110 | R0/HV 캅카스·지중해 | 111 | 0 | 156910 |
-| 51 | 09:22 | Rwanda | 0 | 000 | E1b1a | 00010 | L0-L6 아프리카 | 000 | 0 | 204832 |
-| 53 | 09:45 | Azerbaijan | 2 | 000 | G2a | 01001 | R0/HV 캅카스·지중해 | 111 | 0 | 214174 |
-| 58 | 10:41 | slovakia | 3 | 010 | R1a | 10110 | H/J/T/V 유럽신석기 | 110 | 0 | 235372 |
-| 69 | 12:45 | rhode island | 3 | 010 | Q1a | 10100 | H/J/T/V 유럽신석기 | 110 | 0 | 280396 |
-| 86 | 15:56 | Pakistan | 0 | 000 | L1a | 01011 | N/W/X 서아시아 | 100 | 0 | 348344 |
-| 93 | 17:15 | uganda | 0 | 000 | E1b1a | 00010 | L0-L6 아프리카 | 000 | 0 | 376864 |
-| 103 | 19:07 | Russia | 6 | 110 | R1a | 10110 | H/J/T/V 유럽신석기 | 110 | 0 | 421228 |
-| 111 | 20:37 | Uruguay | 0 | 000 | Q1a | 10100 | H/J/T/V 유럽신석기 | 110 | 0 | 450892 |
+| 22 | 03:56 | Deccan | 0 | 000 | H | 01010 | L0-L6 Africa | 000 | 0 | 86176 |
+| 39 | 07:07 | Turkey | 2 | 000 | J2 | 01110 | R0/HV Caucasus and Mediterranean | 111 | 0 | 156910 |
+| 51 | 09:22 | Rwanda | 0 | 000 | E1b1a | 00010 | L0-L6 Africa | 000 | 0 | 204832 |
+| 53 | 09:45 | Azerbaijan | 2 | 000 | G2a | 01001 | R0/HV Caucasus and Mediterranean | 111 | 0 | 214174 |
+| 58 | 10:41 | slovakia | 3 | 010 | R1a | 10110 | H/J/T/V European Neolithic | 110 | 0 | 235372 |
+| 69 | 12:45 | rhode island | 3 | 010 | Q1a | 10100 | H/J/T/V European Neolithic | 110 | 0 | 280396 |
+| 86 | 15:56 | Pakistan | 0 | 000 | L1a | 01011 | N/W/X west Asia | 100 | 0 | 348344 |
+| 93 | 17:15 | uganda | 0 | 000 | E1b1a | 00010 | L0-L6 Africa | 000 | 0 | 376864 |
+| 103 | 19:07 | Russia | 6 | 110 | R1a | 10110 | H/J/T/V European Neolithic | 110 | 0 | 421228 |
+| 111 | 20:37 | Uruguay | 0 | 000 | Q1a | 10100 | H/J/T/V European Neolithic | 110 | 0 | 450892 |
 
-근거 (notes3 코드북):
-- Deccan = H(01010): "india, Deccan, sri" 명시.
-- Turkey = J2(01110): 발칸·아나톨리아 41° 오피올라이트 축, "turkey, lebanon, bosnia, macedonia". 위도 39.9° → g=2 (코드북 매핑).
-- Pakistan = L1a(01011): "pakistan, afghan" 명시, 인더스 무역 축.
-- Russia = R1a(10110): "ukraine, poland, belorussia, russia" 명시. 모스크바 55.7° → g=6.
-- Rwanda/uganda = E1b1a(00010) 반투 + L0-L6(000).
-- Azerbaijan = G2a(01001) 캅카스 축, 40.4° → g=2.
-- slovakia = R1a, 48.1° → g=3.
-- rhode island = Q1a(10100) 아메리카 축(america 행과 동일 배정), 41.8° → g=3.
-- Uruguay = Q1a + H/J/T/V(110), 남위 34.9° → g=0.
+Evidence (notes3 codebook):
 
-## 5. 표 병합 오류 정정 2건
+- Deccan = H (01010): "india, Deccan, sri" is named explicitly.
+- Turkey = J2 (01110): Balkan and Anatolian 41 deg ophiolite axis, "turkey, lebanon, bosnia, macedonia". Latitude 39.9 deg gives g = 2 under the codebook mapping.
+- Pakistan = L1a (01011): "pakistan, afghan" is named explicitly, Indus trade axis.
+- Russia = R1a (10110): "ukraine, poland, belorussia, russia" is named explicitly. Moscow at 55.7 deg gives g = 6.
+- Rwanda and uganda = E1b1a (00010) Bantu plus L0-L6 (000).
+- Azerbaijan = G2a (01001), Caucasus axis, 40.4 deg gives g = 2.
+- slovakia = R1a, 48.1 deg gives g = 3.
+- rhode island = Q1a (10100), Americas axis, same assignment as the america row, 41.8 deg gives g = 3.
+- Uruguay = Q1a plus H/J/T/V (110), 34.9 deg S gives g = 0.
 
-슬롯 69 나라열 "caffeine" → **rhode island**, 슬롯 93 나라열 "섬유/에너지" → **uganda**.
-원인: 벡터 표 병합 시 음식/에너지 축 값이 나라 축에 잘못 들어감. 원본 벡터 표(128-마스터-벡터)에서 직접 확인해 정정.
+Time discrepancy carried forward: this table puts slot 111 at 20:37 while K22_GEOLOGY_ROW_AUDIT.md section 3 puts it at 21:28. The master CSV is the authority and the checker must resolve it. No K22 value depends on it.
 
-## 6. 산출물
+## 5. Two table-merge errors corrected
 
-- `K22-master-128-filled.csv`: 128행 전수 완결 표 (본 커밋 수록).
-- 완결 xlsx는 로컬 감사용으로 보존 (K22-마스터-표-128행-완결-전수채움.xlsx).
+Slot 69 country column read "caffeine" and is corrected to **rhode island**. Slot 93 country column read "fibre/energy" and is corrected to **uganda**.
+Cause: when the vector tables were merged, food and energy axis values landed in the country axis. Corrected by reading the original vector table (128 master vector) directly.
+
+## 6. Outputs
+
+- K22-master-128-filled.csv: the fully completed 128-row table, included in this commit.
+- The completed xlsx is kept for local audit only (K22-master-table-128-rows-complete-fully-filled.xlsx).
+
+
+English only from 2026-12-27. Retranslated from the Korean original without changing any number. See REPO_LANGUAGE.md.

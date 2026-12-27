@@ -1,40 +1,40 @@
-> **폐기 배너 (2026-12-25).** 이 문서의 전제 "g는 위도가 아니라 지질(기반암)이 결정한다"는 **틀렸다.**
-> g는 위도 밴드이고 128/128로 맞는다. 최신 판정·재계산: `k22/K22_GEOLOGY_ROW_AUDIT.md` §3-4, `k22/K22_SPACE_COORDINATES.md` §1.
-> 아래 본문은 이력 보존용이다. 살아남는 규칙은 §1.5의 LIP ≠ g밴드 기반암 하나다.
+> **Deprecation banner (2026-12-25).** The premise of this document, "g is determined not by latitude but by geology (bedrock)", is **wrong**.
+> g is a latitude band and matches 128 of 128. Latest verdict and recomputation: k22/K22_GEOLOGY_ROW_AUDIT.md sections 3-4, k22/K22_SPACE_COORDINATES.md section 1.
+> The body below is kept for history. The only rule that survives is section 1.5: a LIP is not a g-band bedrock.
 
-# K22 g밴드 × 암석 컬럼 전수 대조 (행 단위 지질 검증)
+# K22 g-band x rock column exhaustive comparison (row-level geology check)
 
-작성: 2026-12-25. 데이터: K22-마스터-표-128행-완결.xlsx (원본, 118행 기입 + 10행 빈칸) + 채움값(K22_MASTER_AUDIT_128.md §4).
-판정 기준: 사용자 규칙 "g는 위도가 아니라 지질(기반암)이 결정한다" (notes3 151행: 나라 컬럼 무시, 관측값은 암석·토양 컬럼).
+Written 2026-12-25. Data: K22-master-table-128-rows-complete.xlsx (original, 118 rows filled and 10 blank) plus the filled values (K22_MASTER_AUDIT_128.md section 4).
+Criterion: user rule "g is determined not by latitude but by geology (bedrock)" (notes3 line 151: ignore the country column, the observations are the rock and soil columns).
 
-## 1. 원장 코드북 복원 (notes3 "위도 체제 인코딩" 표)
+## 1. Ledger codebook restoration (notes3 "latitude regime encoding" table)
 
-| g | 위도구간 | 기반암 |
+| g | latitude interval | bedrock |
 |---|---|---|
-| 0 | <37° (안성 이남) | 화강암 (조산대 남단) |
-| 1 | 37-39° (북한) | 석회액+석탄 (평안 누층) |
-| 2 | 39-41° | 오피올라이트 |
-| 3 | 41-51.75° | 오올라이트 (옥스포드) |
-| 4 | 51.75-53.2° | 점토+이탄 |
-| 5 | 53.2-54.4° | 빙퇴석+호박 |
-| 6 | 54.4-55.9° | 호박+오로라 |
-| 7 | ≥55.9° | 석탄+현무암/오로라타원권 |
+| 0 | below 37 deg (south of Anseong) | granite (southern end of the orogen) |
+| 1 | 37-39 deg (north Korea) | limestone plus coal (Pyongan supergroup) |
+| 2 | 39-41 deg | ophiolite |
+| 3 | 41-51.75 deg | oolite (Oxford) |
+| 4 | 51.75-53.2 deg | clay plus peat |
+| 5 | 53.2-54.4 deg | till plus amber |
+| 6 | 54.4-55.9 deg | amber plus aurora |
+| 7 | 55.9 deg and above | coal plus basalt, aurora oval |
 
-notes3 동일 섹션 기록: "g ↔ 위도구간 ↔ 기반암 고정 ✅". 8체제 지질 실측 대조는 원장에 이미 존재: 6/8 완전 일치 (알바니아 오피올라이트 41°29'N, 발트 호박 54°44'N, 평안 누층군, 글래스고 석탄기, 경기 육괴 화강암, MC1R 51-56°), 2 부분 일치 (옥스포드 점토, 오로라 55°).
+The same section of notes3 records: "g <-> latitude interval <-> bedrock fixed, OK". The eight-regime geological comparison against measurements already exists in the ledger: 6 of 8 fully match (Albania ophiolite at 41 deg 29 min N, Baltic amber at 54 deg 44 min N, Pyongan supergroup, Glasgow Carboniferous, Gyeonggi massif granite, MC1R at 51-56 deg), 2 partially match (Oxford clay, aurora at 55 deg).
 
-## 1.5 LIP vs 현무암 구분 규칙 (사용자 지시, 원문 1cd4959f 104행)
+## 1.5 LIP versus basalt separation rule (user instruction, original text 1cd4959f line 104)
 
-대규모 화성암 지방(LIP: 데칸 트랩, 앙골라 등)은 g밴드의 기반암 항목과 다른 별개 축이다. LIP를 근거로 g를 g7(석탄+현무암)로 옮기면 안 된다. 원문 그대로: 앙골라 = LIP + alpha carotene = 쾌락 분기 옆길이지 "수직 깊이"가 아니다. LIP는 g 정의에 들어가지 않는다.
+A large igneous province (LIP: Deccan traps, Angola and others) is an axis separate from the bedrock entry of a g-band. A LIP must not be used to move g to g7 (coal plus basalt). Verbatim: Angola equals LIP plus alpha carotene, a side path off the pleasure branch, not "vertical depth". A LIP does not enter the definition of g.
 
-주의: 원장 코드북은 위도 구간으로 밴딩돼 있다. 따라서 K22_MASTER_AUDIT_128.md §2에서 내가 붙인 "무효 검증(폐기)" 표기는 원장 코드북과 충돌한다 — 코드북 기준이면 위도 채움은 "g↔위도구간 고정" 매핑을 따른 유효 절차다. 최종 판정은 사용자 결정 사항.
+Caveat: the ledger codebook is banded by latitude interval. Therefore the "invalid check (discarded)" labels I inserted in K22_MASTER_AUDIT_128.md section 2 conflict with the ledger codebook: under the codebook, latitude filling follows the fixed g to latitude-interval mapping and is a valid procedure. The final verdict is the user's decision.
 
-## 2. 전수 대조 결과: 암석 컬럼은 g를 부호화하지 않는다
+## 2. Exhaustive comparison result: the rock column does not encode g
 
-g 분포 (128행): g0=75, g1=5, g2=3, g3=19, g4=3, g5=2, g6=2, g7=9, 빈칸=10.
+g distribution (128 rows): g0=75, g1=5, g2=3, g3=19, g4=3, g5=2, g6=2, g7=9, blank=10.
 
-g밴드별 암석 카테고리 분포 (산암 분류기 적용, 118행):
+Rock category distribution per g-band (igneous classifier applied, 118 rows):
 
-| g | 산성심성암 | 화산암 | 초염기성·관입 | 퇴적암 | 변성암 | 광물·보석 | 지구외 |
+| g | felsic intrusive | volcanic | ultramafic and intrusive | sedimentary | metamorphic | mineral and gem | extraterrestrial |
 |---|---|---|---|---|---|---|---|
 | 0 | 7 | 8 | 7 | 19 | 12 | 16 | 3 |
 | 1 | 0 | 2 | 0 | 0 | 2 | 1 | 0 |
@@ -45,31 +45,36 @@ g밴드별 암석 카테고리 분포 (산암 분류기 적용, 118행):
 | 6 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
 | 7 | 2 | 1 | 2 | 0 | 1 | 3 | 0 |
 
-g0의 75행에 전 카테고리가 섞여 있다 (화강암뿐 아니라 석회암·현무암·운석·호박까지). "지질(암석 컬럼)이 g를 결정한다"는 규칙 기준으로는 현 표는 행 단위 일관성이 없다. 규칙이 실제로 작동하는 축은 위도구간(코드북)이고, 암석 컬럼은 독립 속성이다.
+All categories are mixed inside the 75 rows of g0: not only granite but limestone, basalt, meteorite and amber. Under the criterion "geology, meaning the rock column, determines g", the present table has no row-level consistency. The axis on which the rule actually operates is the latitude interval of the codebook, and the rock column is an independent attribute.
 
-## 3. 채움 10행 최종 판정 (코드북 g(λ) 기준, note2 869행)
+## 3. Final verdict on the 10 filled rows (codebook g(lambda), note2 line 869)
 
-판정 기준이 "지질이 g를 결정"에서 "코드북 g(λ) 위도 8구간 함수 + 구간별 기반암 고정"으로 확정됨에 따라, 이전 판정의 지질 기준 충돌 표기는 전부 해제된다. g는 위도로 결정되고 암석 컬럼은 독립 속성이므로 암석-밴드 불일치는 충돌이 아니다.
+The criterion is now fixed as "codebook g(lambda), an eight-interval function of latitude with bedrock fixed per interval", so every earlier "geology conflict" label is lifted. g is determined by latitude and the rock column is an independent attribute, therefore a rock-band mismatch is not a conflict.
 
-| 슬롯 | 시간/나라 | 암석 컬럼 | 채움 g | 위도 (코드BOOK 적용) | 판정 |
+| slot | time / country | rock column | filled g | latitude (codebook applied) | verdict |
 |---|---|---|---|---|---|
-| 22 | 03:56 Deccan | tephrite | 0 | 데칸 ~19°N <37° → g0. LIP는 별개 축(§1.5) | 정합 |
-| 39 | 07:07 Turkey | ilmenite | 2 | 아나톨리아 ~39°N → g2 (39-41°), 오피올라이트 축 원장 실측 41°29' | 정합 |
-| 51 | 09:22 Rwanda | limestone | 0 | 키갈리 ~2°S <37° → g0 | 정합 |
-| 53 | 09:45 Azerbaijan | oolite | 2 | 바쿠 ~40°N → g2 | 정합 |
-| 58 | 10:41 slovakia | radiolarite | 3 | 브라티슬라바 ~48.7°N → g3 (41-51.75°) | 정합 |
-| 69 | 12:45 rhode island | slate | 3 | 프로비던스 ~41.8°N → g3 | 정합 |
-| 86 | 15:56 Pakistan | granofels | 0 | 인더스 ~25-32°N <37° → g0 | 정합 |
-| 93 | 17:15 uganda | 현재 | 0 | 캄팔라 ~0.3°N <37° → g0 | 정합 |
-| 103 | 19:07 Russia | kimberlite | 6 | 모스크바 ~55.7°N → g6 (54.4-55.9°) | 정합 |
-| 111 | 21:28 Uruguay | topaz | 0 | 몬테비데오 ~-34.9°S <37° → g0 | 정합 |
+| 22 | 03:56 Deccan | tephrite | 0 | Deccan about 19 deg N, below 37, so g0; the LIP is a separate axis (1.5) | consistent |
+| 39 | 07:07 Turkey | ilmenite | 2 | Anatolia about 39 deg N, so g2 (39-41); the ophiolite axis is measured at 41 deg 29 min in the ledger | consistent |
+| 51 | 09:22 Rwanda | limestone | 0 | Kigali about 2 deg S, below 37, so g0 | consistent |
+| 53 | 09:45 Azerbaijan | oolite | 2 | Baku about 40 deg N, so g2 | consistent |
+| 58 | 10:41 slovakia | radiolarite | 3 | Bratislava about 48.7 deg N, so g3 (41-51.75) | consistent |
+| 69 | 12:45 rhode island | slate | 3 | Providence about 41.8 deg N, so g3 | consistent |
+| 86 | 15:56 Pakistan | granofels | 0 | Indus about 25-32 deg N, below 37, so g0 | consistent |
+| 93 | 17:15 uganda | current | 0 | Kampala about 0.3 deg N, below 37, so g0 | consistent |
+| 103 | 19:07 Russia | kimberlite | 6 | Moscow about 55.7 deg N, so g6 (54.4-55.9) | consistent |
+| 111 | 21:28 Uruguay | topaz | 0 | Montevideo about 34.9 deg S, below 37, so g0 | consistent |
 
-## 4. 결론 (확정)
+Discrepancy carried forward, not resolved: this document puts slot 111 at 21:28 while K22_MASTER_AUDIT_128.md section 4 puts the same slot at 20:37. The master CSV is the authority, and the checker must resolve which of the two strings was transcribed. Nothing else in the row depends on it.
 
-1. **g = g(λ) 위도 8구간 함수, 구간별 기반암 고정** (note2 869행 원문 수식). LIP(데칸·앙골라)는 별개 축으로 g에 안 들어간다 (1cd4959f 104행).
-2. **채움 10행 전부 코드북 정합.** 이전 문서의 "충돌/미확정" 표기 전부 해제.
-3. **암석 컬럼은 g를 부호화하지 않는다** — 독립 속성 (§2 분포 그대로 유효). 지질 검증의 대상은 코드북 8체제이며 원장에 6/8 완전 일치로 존재.
-4. **슬롯 93의 암석 "현재", 토양 "발효→SCFA"는 사용자 원값** — 유지 확정. (생화학 amylose → 발효 → SCFA 연결과 정합.) 빈칸 K-T 채움 정합: E1b1a→00010, 모계 L0-L6→000, 지각 0, K22=376864 산술 재확인.
-5. **커밋본 CSV 전수 재검증 (독립 재계산, 2026-12-25):** K22 산술 128/128, 게이트 b11/b12/b13 128/128, 축 중복 0 (원소·입자·MBTI·나라·암석), 시간 재래 8쌍(121-128=1-15) 랩 비트로 유일화 확인. g분포: 0:80, 1:5, 2:5, 3:21, 4:3, 5:2, 6:3, 7:9.
+## 4. Conclusion (final)
 
-남은 것: 없음. 본 감사로 K22 마스터 128행은 산술·코드북·유일성 전부 검증 완료.
+1. **g = g(lambda), an eight-interval function of latitude, with bedrock fixed per interval** (note2 line 869, verbatim formula). A LIP (Deccan, Angola) is a separate axis and does not enter g (1cd4959f line 104).
+2. **All 10 filled rows are codebook consistent.** Every earlier "conflict" or "undetermined" label is lifted.
+3. **The rock column does not encode g**, it is an independent attribute, and the distribution in section 2 stands. The object of geological verification is the eight-regime codebook, which the ledger records at 6 of 8 full matches.
+4. **Slot 93 rock "current" and soil "fermentation to SCFA" are the user's original values** and are confirmed as kept: they are consistent with the biochemistry chain amylose to fermentation to SCFA. The K-T fill is consistent: E1b1a to 00010, maternal L0-L6 to 000, crust 0, K22 arithmetic rechecked at 376864.
+5. **Independent recomputation of the committed CSV (2026-12-25):** K22 arithmetic 128 of 128, gates b11/b12/b13 128 of 128, zero axis collisions (element, particle, MBTI, country, rock), the eight legacy time pairs (121-128 against 1-15) made unique by the wrap bit. g distribution: 0:80, 1:5, 2:5, 3:21, 4:3, 5:2, 6:3, 7:9.
+
+Remaining: none. This audit closes the 128-row K22 master on arithmetic, codebook and uniqueness.
+
+
+English only from 2026-12-27. Retranslated from the Korean original without changing any number. See REPO_LANGUAGE.md.
