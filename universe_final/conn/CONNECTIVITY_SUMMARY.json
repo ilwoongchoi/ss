@@ -1,0 +1,20 @@
+{
+ "cells": 128,
+ "walls": 448,
+ "local": {
+  "cell_cell_undirected": 448,
+  "cell_cell_directed": 896,
+  "cell_wall_incidence": 896,
+  "cell_wall_directed_both": 1792,
+  "wall_wall_undirected": 2688,
+  "wall_wall_directed": 5376,
+  "total_local_directed": 8064
+ },
+ "complete": {
+  "cell_to_cell_directed": 16256,
+  "cell_to_wall_directed": 57344,
+  "wall_to_cell_directed": 57344,
+  "wall_to_wall_directed": 200256,
+  "total": 331200
+ }
+}
