@@ -1,0 +1,165 @@
+grp,dom,column,rows_hit,col_nonempty,status
+생명-분자,유전암호·코돈,,0,0,no column
+생명-분자,아미노산 20,대사경로,3,128,partial
+생명-분자,단백질 접힘,회로노드,2,128,partial
+생명-분자,유전체·염색체,,0,0,no column
+생명-분자,후성유전,회로노드,2,128,partial
+생명-분자,전사·번역,,0,0,no column
+생명-분자,DNA 복제·수선,,0,0,no column
+생명-분자,RNA·비암호,t윈도우,8,128,partial
+생명-분자,프리온,,0,0,no column
+생명-분자,바이러스,,0,0,no column
+생명-세포,세포주기,,0,0,no column
+생명-세포,세포사멸,,0,0,no column
+생명-세포,세포소기관,대사_진입점,2,128,partial
+생명-세포,막수송,,0,0,no column
+생명-세포,신호전달 캐스케이드,입자(L1),2,128,partial
+생명-세포,세포골격,수용체(L3약리),1,128,partial
+생명-세포,줄기세포,음식생화학분자(L2),1,128,partial
+생명-세포,발생·Hox,,0,0,no column
+생명-개체,동물계(Animalia),,0,0,no column
+생명-개체,무척추동물,,0,0,no column
+생명-개체,척추동물,,0,0,no column
+생명-개체,식물,역할,1,128,partial
+생명-개체,진균,,0,0,no column
+생명-개체,원생생물,,0,0,no column
+생명-개체,고세균,회로노드,1,128,partial
+생명-개체,미생물 군집,대사_진입점,1,128,partial
+생명-개체,면역-선천,,0,0,no column
+생명-개체,면역-적응,,0,0,no column
+생명-개체,항체·면역글로불린,8D차원,16,128,partial
+생명-개체,MHC·HLA,,0,0,no column
+생명-개체,사이토카인,,0,0,no column
+생명-개체,염증,대사_진입점,1,128,partial
+생명-개체,종양·암,,0,0,no column
+생명-개체,전이·혈관신생,대사경로,1,128,partial
+생명-개체,노화,,0,0,no column
+생명-개체,발생학-기관형성,,0,0,no column
+생명-개체,생체리듬,,0,0,no column
+생명-생리,소화·장,대사경로,2,128,partial
+생명-생리,순환·심장,,0,0,no column
+생명-생리,호흡,,0,0,no column
+생명-생리,신장·배설,,0,0,no column
+생명-생리,내분비 축,,0,0,no column
+생명-생리,생식,,0,0,no column
+생명-생리,혈액응고,,0,0,no column
+생명-생리,골격,역할,1,128,partial
+생명-생리,근육,뇌화학(L3),1,128,partial
+생명-생리,피부,,0,0,no column
+생명-생리,림프,회로노드,1,128,partial
+생명-생리,영양·대사증후군,대사경로,5,128,partial
+생명-생리,미각,,0,0,no column
+생명-생리,평형·고유감각,,0,0,no column
+생명-생리,청각,,0,0,no column
+생명-생리,시각,역할,2,128,partial
+생명-생리,후각,,0,0,no column
+뇌·행동,뇌영역 해부,,0,0,no column
+뇌·행동,기억·학습,회로노드,3,128,partial
+뇌·행동,의식,암석,1,128,partial
+뇌·행동,감정,,0,0,no column
+뇌·행동,중독,,0,0,no column
+뇌·행동,정신질환 분류,,0,0,no column
+뇌·행동,수면(확인),폐기역할,32,128,partial
+뇌·행동,통증(확인),대사경로,2,128,partial
+뇌·행동,언어,,0,0,no column
+뇌·행동,음악,암석류,40,128,partial
+지구,결정학,,0,0,no column
+지구,광물학,암석류,33,128,partial
+지구,화성암(확인),암석류,40,128,partial
+지구,화산,암석,1,128,partial
+지구,지진,,0,0,no column
+지구,판구조,,0,0,no column
+지구,변성,암석류,22,128,partial
+지구,퇴적,암석류,30,128,partial
+지구,풍화·토양(확인),,0,0,no column
+지구,대기,,0,0,no column
+지구,기후,회로노드,4,128,partial
+지구,해양,,0,0,no column
+지구,빙하·빙권,,0,0,no column
+지구,수문·하천,,0,0,no column
+지구,지구화학 순환,대사경로,1,128,partial
+지구,고기후,,0,0,no column
+지구,지질연대,,0,0,no column
+우주,우주론(확인),,0,0,no column
+우주,항성,기원,28,128,partial
+우주,은하,,0,0,no column
+우주,행성계,,0,0,no column
+우주,소행성·운석(확인),암석류,3,128,partial
+우주,중력파,입자(L1),1,128,partial
+우주,블랙홀,,0,0,no column
+우주,입자물리,그룹,20,128,partial
+우주,핵물리,기원,24,128,partial
+우주,원자·분광,,0,0,no column
+우주,양자정보,,0,0,no column
+우주,우주선,,0,0,no column
+물질·공학,열역학,,0,0,no column
+물질·공학,통계역학,,0,0,no column
+물질·공학,유체역학,,0,0,no column
+물질·공학,전자기,음식생화학분자(L2),1,128,partial
+물질·공학,광학,,0,0,no column
+물질·공학,음향,,0,0,no column
+물질·공학,재료-합금,,0,0,no column
+물질·공학,반도체,,0,0,no column
+물질·공학,촉매,,0,0,no column
+물질·공학,고분자,대사경로,2,128,partial
+물질·공학,세라믹,,0,0,no column
+물질·공학,나노,,0,0,no column
+물질·공학,배터리,,0,0,no column
+물질·공학,태양전지,대사경로,2,128,partial
+물질·공학,핵공학,,0,0,no column
+물질·공학,제어·계산,,0,0,no column
+물질·공학,암호,,0,0,no column
+물질·공학,통신,,0,0,no column
+물질·공학,전력망,,0,0,no column
+물질·공학,교통,,0,0,no column
+물질·공학,도시·건축,,0,0,no column
+물질·공학,측량·지도,,0,0,no column
+물질·공학,나노의학,,0,0,no column
+인간·사회,농업,,0,0,no column
+인간·사회,축산·수산,,0,0,no column
+인간·사회,임업,,0,0,no column
+인간·사회,식품가공,대사경로,2,128,partial
+인간·사회,요리,,0,0,no column
+인간·사회,의약품(확인),길항제,15,128,partial
+인간·사회,수술·중재,,0,0,no column
+인간·사회,진단영상,공간좌표,17,128,partial
+인간·사회,역학·공중보건,,0,0,no column
+인간·사회,법,,0,0,no column
+인간·사회,정치·행정,,0,0,no column
+인간·사회,군사,음식생화학분자(L2),1,128,partial
+인간·사회,경제,,0,0,no column
+인간·사회,금융,,0,0,no column
+인간·사회,회계·세무,,0,0,no column
+인간·사회,노동,,0,0,no column
+인간·사회,무역,,0,0,no column
+인간·사회,기업·경영,,0,0,no column
+인간·사회,마케팅,,0,0,no column
+인간·사회,교육,,0,0,no column
+인간·사회,스포츠,,0,0,no column
+인간·사회,놀이·게임,,0,0,no column
+인간·사회,문학,,0,0,no column
+인간·사회,연극·영화,,0,0,no column
+인간·사회,미술,,0,0,no column
+인간·사회,사진,,0,0,no column
+인간·사회,종교,,0,0,no column
+인간·사회,신화,,0,0,no column
+인간·사회,철학,,0,0,no column
+인간·사회,심리학,,0,0,no column
+인간·사회,사회학,,0,0,no column
+인간·사회,인류학,,0,0,no column
+인간·사회,고고학,,0,0,no column
+인간·사회,역사,,0,0,no column
+인간·사회,지리,,0,0,no column
+인간·사회,언어학,,0,0,no column
+인간·사회,수학,,0,0,no column
+인간·사회,논리,,0,0,no column
+인간·사회,통계,,0,0,no column
+인간·사회,컴퓨터과학,,0,0,no column
+인간·사회,인공지능,,0,0,no column
+인간·사회,인지과학,,0,0,no column
+인간·사회,음성학,,0,0,no column
+인간·사회,음악이론,,0,0,no column
+인간·사회,색채학,,0,0,no column
+인간·사회,기호학,,0,0,no column
+인간·사회,매체,,0,0,no column
+인간·사회,법의학,,0,0,no column
