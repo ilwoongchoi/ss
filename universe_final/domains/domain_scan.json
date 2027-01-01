@@ -1,0 +1,986 @@
+[
+{
+"grp": "생명-분자",
+"dom": "유전암호·코돈",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "생명-분자",
+"dom": "아미노산 20",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-분자",
+"dom": "단백질 접힘",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-분자",
+"dom": "유전체·염색체",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-분자",
+"dom": "후성유전",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "생명-분자",
+"dom": "전사·번역",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-분자",
+"dom": "DNA 복제·수선",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-분자",
+"dom": "RNA·비암호",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-분자",
+"dom": "프리온",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-분자",
+"dom": "바이러스",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-세포",
+"dom": "세포주기",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "생명-세포",
+"dom": "세포사멸",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-세포",
+"dom": "세포소기관",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-세포",
+"dom": "막수송",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-세포",
+"dom": "신호전달 캐스케이드",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-세포",
+"dom": "세포골격",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "생명-세포",
+"dom": "줄기세포",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "생명-세포",
+"dom": "발생·Hox",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "생명-개체",
+"dom": "동물계(Animalia)",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "생명-개체",
+"dom": "무척추동물",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "생명-개체",
+"dom": "척추동물",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "식물",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "진균",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "원생생물",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "고세균",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "미생물 군집",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "면역-선천",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "면역-적응",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "생명-개체",
+"dom": "항체·면역글로불린",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "MHC·HLA",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "생명-개체",
+"dom": "사이토카인",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "생명-개체",
+"dom": "염증",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "종양·암",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "전이·혈관신생",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "노화",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-개체",
+"dom": "발생학-기관형성",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "생명-개체",
+"dom": "생체리듬",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "소화·장",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "순환·심장",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "호흡",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "신장·배설",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "내분비 축",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "생식",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "혈액응고",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "골격",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "근육",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "피부",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "림프",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "영양·대사증후군",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "미각",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "평형·고유감각",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "생명-생리",
+"dom": "청각",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "생명-생리",
+"dom": "시각",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "생명-생리",
+"dom": "후각",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "뇌·행동",
+"dom": "뇌영역 해부",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "뇌·행동",
+"dom": "기억·학습",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "뇌·행동",
+"dom": "의식",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "뇌·행동",
+"dom": "감정",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "뇌·행동",
+"dom": "중독",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "뇌·행동",
+"dom": "정신질환 분류",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "뇌·행동",
+"dom": "수면(확인)",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "뇌·행동",
+"dom": "통증(확인)",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "뇌·행동",
+"dom": "언어",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "뇌·행동",
+"dom": "음악",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "결정학",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "지구",
+"dom": "광물학",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "화성암(확인)",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "화산",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "지진",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "판구조",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "변성",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "퇴적",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "풍화·토양(확인)",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "대기",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "기후",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "해양",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "빙하·빙권",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "수문·하천",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "지구화학 순환",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "고기후",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "지구",
+"dom": "지질연대",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "우주론(확인)",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "항성",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "은하",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "행성계",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "소행성·운석(확인)",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "중력파",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "블랙홀",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "입자물리",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "핵물리",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "원자·분광",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "양자정보",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "우주",
+"dom": "우주선",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "열역학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "통계역학",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "물질·공학",
+"dom": "유체역학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "전자기",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "광학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "음향",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "재료-합금",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "물질·공학",
+"dom": "반도체",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "촉매",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "고분자",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "세라믹",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "나노",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "배터리",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "태양전지",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "핵공학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "제어·계산",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "암호",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "통신",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "전력망",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "교통",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "물질·공학",
+"dom": "도시·건축",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "측량·지도",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "물질·공학",
+"dom": "나노의학",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "인간·사회",
+"dom": "농업",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "축산·수산",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "인간·사회",
+"dom": "임업",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "인간·사회",
+"dom": "식품가공",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "요리",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "의약품(확인)",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "수술·중재",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "인간·사회",
+"dom": "진단영상",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "역학·공중보건",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "법",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "인간·사회",
+"dom": "정치·행정",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "인간·사회",
+"dom": "군사",
+"inTable": true,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "경제",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "금융",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "회계·세무",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "노동",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "무역",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "기업·경영",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "인간·사회",
+"dom": "마케팅",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "인간·사회",
+"dom": "교육",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "스포츠",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "놀이·게임",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "문학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "연극·영화",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "미술",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "사진",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "종교",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "신화",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "철학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "심리학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "사회학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "인류학",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "인간·사회",
+"dom": "고고학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "역사",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "지리",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "언어학",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "인간·사회",
+"dom": "수학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "논리",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "통계",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "컴퓨터과학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "인공지능",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "인지과학",
+"inTable": false,
+"inRepo": false
+},
+{
+"grp": "인간·사회",
+"dom": "음성학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "음악이론",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "색채학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "기호학",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "매체",
+"inTable": false,
+"inRepo": true
+},
+{
+"grp": "인간·사회",
+"dom": "법의학",
+"inTable": false,
+"inRepo": false
+}
+]

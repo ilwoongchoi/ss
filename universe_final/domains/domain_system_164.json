@@ -1,0 +1,1314 @@
+[
+ {
+  "grp": "생명-분자",
+  "dom": "유전암호·코돈",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-분자",
+  "dom": "아미노산 20",
+  "column": "대사경로",
+  "rows_hit": 3,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-분자",
+  "dom": "단백질 접힘",
+  "column": "회로노드",
+  "rows_hit": 2,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-분자",
+  "dom": "유전체·염색체",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-분자",
+  "dom": "후성유전",
+  "column": "회로노드",
+  "rows_hit": 2,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-분자",
+  "dom": "전사·번역",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-분자",
+  "dom": "DNA 복제·수선",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-분자",
+  "dom": "RNA·비암호",
+  "column": "t윈도우",
+  "rows_hit": 8,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-분자",
+  "dom": "프리온",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-분자",
+  "dom": "바이러스",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-세포",
+  "dom": "세포주기",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-세포",
+  "dom": "세포사멸",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-세포",
+  "dom": "세포소기관",
+  "column": "대사_진입점",
+  "rows_hit": 2,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-세포",
+  "dom": "막수송",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-세포",
+  "dom": "신호전달 캐스케이드",
+  "column": "입자(L1)",
+  "rows_hit": 2,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-세포",
+  "dom": "세포골격",
+  "column": "수용체(L3약리)",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-세포",
+  "dom": "줄기세포",
+  "column": "음식생화학분자(L2)",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-세포",
+  "dom": "발생·Hox",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "동물계(Animalia)",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "무척추동물",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "척추동물",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "식물",
+  "column": "역할",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "진균",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "원생생물",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "고세균",
+  "column": "회로노드",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "미생물 군집",
+  "column": "대사_진입점",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "면역-선천",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "면역-적응",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "항체·면역글로불린",
+  "column": "8D차원",
+  "rows_hit": 16,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "MHC·HLA",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "사이토카인",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "염증",
+  "column": "대사_진입점",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "종양·암",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "전이·혈관신생",
+  "column": "대사경로",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "노화",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "발생학-기관형성",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-개체",
+  "dom": "생체리듬",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "소화·장",
+  "column": "대사경로",
+  "rows_hit": 2,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "순환·심장",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "호흡",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "신장·배설",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "내분비 축",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "생식",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "혈액응고",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "골격",
+  "column": "역할",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "근육",
+  "column": "뇌화학(L3)",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "피부",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "림프",
+  "column": "회로노드",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "영양·대사증후군",
+  "column": "대사경로",
+  "rows_hit": 5,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "미각",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "평형·고유감각",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "청각",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "시각",
+  "column": "역할",
+  "rows_hit": 2,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "생명-생리",
+  "dom": "후각",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "뇌·행동",
+  "dom": "뇌영역 해부",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "뇌·행동",
+  "dom": "기억·학습",
+  "column": "회로노드",
+  "rows_hit": 3,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "뇌·행동",
+  "dom": "의식",
+  "column": "암석",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "뇌·행동",
+  "dom": "감정",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "뇌·행동",
+  "dom": "중독",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "뇌·행동",
+  "dom": "정신질환 분류",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "뇌·행동",
+  "dom": "수면(확인)",
+  "column": "폐기역할",
+  "rows_hit": 32,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "뇌·행동",
+  "dom": "통증(확인)",
+  "column": "대사경로",
+  "rows_hit": 2,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "뇌·행동",
+  "dom": "언어",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "뇌·행동",
+  "dom": "음악",
+  "column": "암석류",
+  "rows_hit": 40,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "지구",
+  "dom": "결정학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "지구",
+  "dom": "광물학",
+  "column": "암석류",
+  "rows_hit": 33,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "지구",
+  "dom": "화성암(확인)",
+  "column": "암석류",
+  "rows_hit": 40,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "지구",
+  "dom": "화산",
+  "column": "암석",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "지구",
+  "dom": "지진",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "지구",
+  "dom": "판구조",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "지구",
+  "dom": "변성",
+  "column": "암석류",
+  "rows_hit": 22,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "지구",
+  "dom": "퇴적",
+  "column": "암석류",
+  "rows_hit": 30,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "지구",
+  "dom": "풍화·토양(확인)",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "지구",
+  "dom": "대기",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "지구",
+  "dom": "기후",
+  "column": "회로노드",
+  "rows_hit": 4,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "지구",
+  "dom": "해양",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "지구",
+  "dom": "빙하·빙권",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "지구",
+  "dom": "수문·하천",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "지구",
+  "dom": "지구화학 순환",
+  "column": "대사경로",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "지구",
+  "dom": "고기후",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "지구",
+  "dom": "지질연대",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "우주",
+  "dom": "우주론(확인)",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "우주",
+  "dom": "항성",
+  "column": "기원",
+  "rows_hit": 28,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "우주",
+  "dom": "은하",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "우주",
+  "dom": "행성계",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "우주",
+  "dom": "소행성·운석(확인)",
+  "column": "암석류",
+  "rows_hit": 3,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "우주",
+  "dom": "중력파",
+  "column": "입자(L1)",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "우주",
+  "dom": "블랙홀",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "우주",
+  "dom": "입자물리",
+  "column": "그룹",
+  "rows_hit": 20,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "우주",
+  "dom": "핵물리",
+  "column": "기원",
+  "rows_hit": 24,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "우주",
+  "dom": "원자·분광",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "우주",
+  "dom": "양자정보",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "우주",
+  "dom": "우주선",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "열역학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "통계역학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "유체역학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "전자기",
+  "column": "음식생화학분자(L2)",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "광학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "음향",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "재료-합금",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "반도체",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "촉매",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "고분자",
+  "column": "대사경로",
+  "rows_hit": 2,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "세라믹",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "나노",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "배터리",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "태양전지",
+  "column": "대사경로",
+  "rows_hit": 2,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "핵공학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "제어·계산",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "암호",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "통신",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "전력망",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "교통",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "도시·건축",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "측량·지도",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "물질·공학",
+  "dom": "나노의학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "농업",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "축산·수산",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "임업",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "식품가공",
+  "column": "대사경로",
+  "rows_hit": 2,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "요리",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "의약품(확인)",
+  "column": "길항제",
+  "rows_hit": 15,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "수술·중재",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "진단영상",
+  "column": "공간좌표",
+  "rows_hit": 17,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "역학·공중보건",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "법",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "정치·행정",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "군사",
+  "column": "음식생화학분자(L2)",
+  "rows_hit": 1,
+  "col_nonempty": 128,
+  "status": "partial"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "경제",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "금융",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "회계·세무",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "노동",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "무역",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "기업·경영",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "마케팅",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "교육",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "스포츠",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "놀이·게임",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "문학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "연극·영화",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "미술",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "사진",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "종교",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "신화",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "철학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "심리학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "사회학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "인류학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "고고학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "역사",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "지리",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "언어학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "수학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "논리",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "통계",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "컴퓨터과학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "인공지능",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "인지과학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "음성학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "음악이론",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "색채학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "기호학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "매체",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ },
+ {
+  "grp": "인간·사회",
+  "dom": "법의학",
+  "column": "",
+  "rows_hit": 0,
+  "col_nonempty": 0,
+  "status": "no column"
+ }
+]

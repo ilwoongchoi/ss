@@ -1,0 +1,27 @@
+id,from,to,carrier,layer,scale_from_m,scale_to_m,log_diff,reverse_open
+1,magnon,alpha산화ukraine,"타우/전자 벡터",1,1e-8,1e-8,0,이미양방
+2,alpha산화ukraine,magnon,"disulfide",1,1e-8,1e-8,0,이미양방
+3,광자분기,alpha산화ukraine,"sulfur",1,0.000001,1e-8,2,Y
+4,광자분기,methanogenesis,"공유결합",1,0.000001,0.000001,0,Y
+5,proton,광자분기,"aurora",1,8.41e-16,0.000001,9.1,Y
+6,피하프럭탄(right),phonon공간,"미상",1,1e-8,1e-8,0,Y
+7,methanogenesis,proton,"ortho-H2O",1,0.000001,8.41e-16,9.1,Y
+8,methanogenesis,죽음불안_수산화기,"para-H2O+lysozyme+π+",1,0.000001,1e-10,4,Y
+9,magnon,phonon공간,"bulk TO phonon",1,1e-8,1e-8,0,Y
+10,magnon,sodium_diphosphate,"thyroid hormone",1,1e-8,5e-10,1.3,이미양방
+11,sodium_diphosphate,magnon,"전파(radio)",1,5e-10,1e-8,1.3,이미양방
+12,phonon공간,우리엄마암,"ferritin",1,1e-8,0.01,6,이미양방
+13,우리엄마암,phonon공간,"silicon",1,0.01,1e-8,6,이미양방
+14,caffeine,비전파BZ_quasar,"일1회개방(야간)",1,1e-9,1e+26,35,이미양방
+15,비전파BZ_quasar,caffeine,"일1회개방(주간)",1,1e+26,1e-9,35,이미양방
+16,수증기1_mu_nu_막,광자분기,"W boson",1,0.0004,0.000001,2.6,Y
+17,광자분기,muon_neutrino,"오메가바리온(Ω-)",1,0.000001,2.5e-18,11.6,Y
+18,proton,죽음불안_수산화기,"중수소",1,8.41e-16,1e-10,5.1,Y
+19,phonon공간,죽음불안_수산화기,"negative pion(π-)",1,1e-8,1e-10,2,Y
+20,수증기1_mu_nu_막,비전파BZ_quasar,"Grotthuss",1,0.0004,1e+26,29.4,Y
+21,bulk_TA_optical_phonon,ferritin,"pi electron cloud",2,1e-8,1.2e-8,0.1,Y
+22,caffeine,ferritin,"중수산화+bottom quark+π+",2,1e-9,1.2e-8,1.1,이미양방
+23,ferritin,caffeine,"bicarbonate",2,1.2e-8,1e-9,1.1,이미양방
+24,magnon,bulk_TA_optical_phonon,"protium",2,1e-8,1e-8,0,Y
+25,caffeine,silicon,"peptide bond",2,1e-9,5.4e-10,0.3,Y
+26,silicon,alpha산화ukraine,"독일 비가역 beta oxidation",2,5.4e-10,1e-8,1.3,Y
