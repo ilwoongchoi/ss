@@ -1,0 +1,129 @@
+슬롯,분자,후각분류,탄소수,냄새서술,OR_1,OR_2,OR_3,OR_4,OR클래스,확립수용체,상태,방향
+1,"africa fracton rufenium 2-ETHYL-3,5-DIMETHYLPYRAZINE",O,,구운 견과·토스트 (피라진),OR001,OR002,OR003,OR385,I,,미확립,우주→몸
+2,linolenic acid,F,,음식·혼합물,OR004,OR005,OR006,OR386,II,,해당없음,몸→우주
+3,udmurt ARABINOXYLAN,P,,비휘발 색소·폴리페놀·기타,OR007,OR008,OR009,OR387,II,,해당없음,우주→몸
+4,glutamine,P,,비휘발 색소·폴리페놀·기타,OR010,OR011,OR012,OR388,II,,해당없음,몸→우주
+5,l-glutamate,F,,음식·혼합물,OR013,OR014,OR015,OR389,I,,해당없음,우주→몸
+6,theobromine 오른 bw 자기만족,P,,비휘발 색소·폴리페놀·기타,OR016,OR017,OR018,OR390,II,,해당없음,몸→우주
+7,SESAME SEED LIGNAN,F,,음식·혼합물,OR019,OR020,OR021,OR391,II,,해당없음,우주→몸
+8,GHEE BUTYRIC ACID,O,4,쉰내·치즈 (뷰티르산),OR022,OR023,OR024,OR392,II,,미확립,몸→우주
+9,VANILLIN 발암,O,8,바닐라,OR025,OR026,OR027,OR393,I,,미확립,우주→몸
+10,PELARGONIDINE GLUCOSIDE,F,,음식·혼합물,OR028,OR029,OR030,OR394,II,,해당없음,몸→우주
+11,pectin,F,,음식·혼합물,OR031,OR032,OR033,OR395,II,,해당없음,우주→몸
+12,FERULIC ACId 신맛,I,,무기·광물,OR034,OR035,OR036,OR396,II,,해당없음,몸→우주
+13,RYE MEATBALL choline,F,,음식·혼합물,OR037,OR038,OR039,,I,,해당없음,우주→몸
+14,sesquiterpene lactone,P,,비휘발 색소·폴리페놀·기타,OR040,OR041,OR042,,II,,해당없음,몸→우주
+15,globulin/isoflavone clay,F,,음식·혼합물,OR043,OR044,OR045,,II,,해당없음,우주→몸
+16,indole 3 CARBINOL,O,9,분변·흰꽃 (인돌),OR046,OR047,OR048,,II,,미확립,몸→우주
+17,peppermint menthol EPICATECHIN,O,10,"박하·청량 (멘톨, TRPM8)",OR049,OR050,OR051,,I,TRPM8,확립,우주→몸
+18,tobago dihydrocapsaicin 천천히 매워짐,O,18,"타는 매움 (다이하이드로캡사이신, TRPV1)",OR052,OR053,OR054,,II,TRPV1,확립,몸→우주
+19,GARLIC,O,,마늘·황 (알리신 계열),OR055,OR056,OR057,,II,"OR2T11 (황 계열, 문헌)",확립,우주→몸
+20,gelatin BARIUM HESPERIDINE,F,,음식·혼합물,OR058,OR059,OR060,,II,,해당없음,몸→우주
+21,theaflevins,F,,음식·혼합물,OR061,OR062,OR063,,I,,해당없음,우주→몸
+22,proanthocyanidin,F,,음식·혼합물,OR064,OR065,OR066,,II,,해당없음,몸→우주
+23,guaiacol 압축,O,7,훈연·타르 (구아이아콜),OR067,OR068,OR069,,II,,미확립,우주→몸
+24,hydrogen cyanide,P,,비휘발 색소·폴리페놀·기타,OR070,OR071,OR072,,II,,해당없음,몸→우주
+25,ANCHOVY TAURINE 왼쪽에서 탁한거 정방향으로 내려오는 중간의 명료함,F,,음식·혼합물,OR073,OR074,OR075,,I,,해당없음,우주→몸
+26,folic acid,F,,음식·혼합물,OR076,OR077,OR078,,II,,해당없음,몸→우주
+27,betanin,P,,비휘발 색소·폴리페놀·기타,OR079,OR080,OR081,,II,,해당없음,우주→몸
+28,ASTAXANTHIN,P,,비휘발 색소·폴리페놀·기타,OR082,OR083,OR084,,II,,해당없음,몸→우주
+29,cobalamin 핫핑크,F,,음식·혼합물,OR085,OR086,OR087,,I,,해당없음,우주→몸
+30,alpha carotene 스트레스-> 쾌락 충동 분기,F,,음식·혼합물,OR088,OR089,OR090,,II,,해당없음,몸→우주
+31,rutin,F,,음식·혼합물,OR091,OR092,OR093,,II,,해당없음,우주→몸
+32,NARINGENIN,F,,음식·혼합물,OR094,OR095,OR096,,II,,해당없음,몸→우주
+33,ethyl 2 mehtylutanoate 가짜 냄새,O,7,과일·사과 (에틸 2-메틸부타노에이트),OR097,OR098,OR099,,I,,미확립,우주→몸
+34,jollof rice lotaustralin,F,,음식·혼합물,OR100,OR101,OR102,,II,,해당없음,몸→우주
+35,acetic acid 똥꼬 다친데 2008년,O,2,식초 (아세트산),OR103,OR104,OR105,,II,,미확립,우주→몸
+36,arachidonic acid,S,20,아라키돈산 C20:4,OR106,OR107,OR108,,II,,해당없음,몸→우주
+37,BERBERINE,P,,비휘발 색소·폴리페놀·기타,OR109,OR110,OR111,,I,,해당없음,우주→몸
+38,high amylasedurumwheat gluten complex amylose,F,,음식·혼합물,OR112,OR113,OR114,,II,,해당없음,몸→우주
+39,CATECHIN,F,,음식·혼합물,OR115,OR116,OR117,,II,,해당없음,우주→몸
+40,APIGENIN,F,,음식·혼합물,OR118,OR119,OR120,,II,,해당없음,몸→우주
+41,SODIUM DIPHOSPHATE,I,,무기·광물,OR121,OR122,OR123,,I,,해당없음,우주→몸
+42,new guinea calcium oxalate,I,,무기·광물,OR124,OR125,OR126,,II,,해당없음,몸→우주
+43,TRANS PICEID,I,,무기·광물,OR127,OR128,OR129,,II,,해당없음,우주→몸
+44,acetic acid,O,2,식초 (아세트산),OR130,OR131,OR132,,II,,미확립,몸→우주
+45,calcium phosphate,I,,무기·광물,OR133,OR134,OR135,,I,,해당없음,우주→몸
+46,cysteine 황냄새,O,3,황 계열 전구체 (시스테인),OR136,OR137,OR138,,II,,미확립,몸→우주
+47,COUSCOUS betalain 공간이 보일듯밀듯힌 환영,F,,음식·혼합물,OR139,OR140,OR141,,II,,해당없음,우주→몸
+48,TOCOTRIENOL,F,,음식·혼합물,OR142,OR143,OR144,,II,,해당없음,몸→우주
+49,glucose2프로부족한 밥느낌.뭐랑먿어도 맛이 다달라져. 백지,F,,음식·혼합물,OR145,OR146,OR147,,I,,해당없음,우주→몸
+50,inosine diphosphate,F,,음식·혼합물,OR148,OR149,OR150,,II,,해당없음,몸→우주
+51,"phaseolin Ca3( Sr1, Ac",F,,음식·혼합물,OR151,OR152,OR153,,II,,해당없음,우주→몸
+52,hydroxytyrosol extravirgin oliveoil,F,,음식·혼합물,OR154,OR155,OR156,,II,,해당없음,몸→우주
+53,rosemarinic acid,P,,비휘발 색소·폴리페놀·기타,OR157,OR158,OR159,,I,,해당없음,우주→몸
+54,egg-ovalbumin/gluten crosslinking,F,,음식·혼합물,OR160,OR161,OR162,,II,,해당없음,몸→우주
+55,FERMENTED BEET SAUERKRAUT DUMPLING PICKLE PELARGONIDINE RUTI,F,,음식·혼합물,OR163,OR164,OR165,,II,,해당없음,우주→몸
+56,ESTRAGOLE BASIL,O,10,아니스 (에스트라골),OR166,OR167,OR168,,II,,미확립,몸→우주
+57,lauric acid,O,12,기름·베이 (라우르산),OR169,OR170,OR171,,I,,미확립,우주→몸
+58,d chiro inositol,P,,비휘발 색소·폴리페놀·기타,OR172,OR173,OR174,,II,,해당없음,몸→우주
+59,UGALI stiff maize flour coconut rice GIBBERELLIN,F,,음식·혼합물,OR175,OR176,OR177,,II,,해당없음,우주→몸
+60,proanthocyanidine caco3 blueantigree gluon 상대방을 속임/스트레스/d축물질,P,,비휘발 색소·폴리페놀·기타,OR178,OR179,OR180,,II,,해당없음,몸→우주
+61,leone(GAMBIA) - CIS PICEID(coumaric acid),F,,음식·혼합물,OR181,OR182,OR183,,I,,해당없음,우주→몸
+62,green anti blue gluon ellagitannin,F,,음식·혼합물,OR184,OR185,OR186,,II,,해당없음,몸→우주
+63,alpha pinene,O,10,송진·침엽 (알파피넨),OR187,OR188,OR189,,II,,미확립,우주→몸
+64,MALTODEXTRIN,P,,비휘발 색소·폴리페놀·기타,OR190,OR191,OR192,,II,,해당없음,몸→우주
+65,EUGENOL 페오니딘 지브,O,10,정향 (유제놀),OR193,OR194,OR195,,I,,미확립,우주→몸
+66,linamarin/gelatinised amylose,F,,음식·혼합물,OR196,OR197,OR198,,II,,해당없음,몸→우주
+67,limonene/ oleocanthatl,O,10,시트러스 (리모넨),OR199,OR200,OR201,,II,,미확립,우주→몸
+68,fructose,F,,음식·혼합물,OR202,OR203,OR204,,II,,해당없음,몸→우주
+69,rhode island,P,,비휘발 색소·폴리페놀·기타,OR205,OR206,OR207,,I,,해당없음,우주→몸
+70,CHESTNUT TANNIN,F,,음식·혼합물,OR208,OR209,OR210,,II,,해당없음,몸→우주
+71,slow cooking fava beans ghee galactomannan 고무 점성,F,,음식·혼합물,OR211,OR212,OR213,,II,,해당없음,우주→몸
+72,LYCOPENE 1-2 빨강,F,,음식·혼합물,OR214,OR215,OR216,,II,,해당없음,몸→우주
+73,GENISTEIN,F,,음식·혼합물,OR217,OR218,OR219,,I,,해당없음,우주→몸
+74,apigenidin,F,,음식·혼합물,OR220,OR221,OR222,,II,,해당없음,몸→우주
+75,MALVIDIN,F,,음식·혼합물,OR223,OR224,OR225,,II,,해당없음,우주→몸
+76,ORGENO LUTEOLIN,F,,음식·혼합물,OR226,OR227,OR228,,II,,해당없음,몸→우주
+77,beta glucan,F,,음식·혼합물,OR229,OR230,OR231,,I,,해당없음,우주→몸
+78,"arabia einsteinium 1,8 cineole 치유되는 냄새",O,10,"유칼립투스 (1,8-시네올)",OR232,OR233,OR234,,II,,미확립,몸→우주
+79,faso CIS PICEID PEANUT,F,,음식·혼합물,OR235,OR236,OR237,,II,,해당없음,우주→몸
+80,lysine,F,,음식·혼합물,OR238,OR239,OR240,,II,,해당없음,몸→우주
+81,LACTIC ACID,O,3,신맛·발효 (젖산),OR241,OR242,OR243,,I,,미확립,우주→몸
+82,POTASSIUM CHLORIDE 좋은 소금 얼음 ㅑ,I,,무기·광물,OR244,OR245,OR246,,II,,해당없음,몸→우주
+83,cherry mushroom beet slow cooked cabbage buckwheat(ASCORBIC ,F,,음식·혼합물,OR247,OR248,OR249,,II,,해당없음,우주→몸
+84,CAPSANTHIN,I,,무기·광물,OR250,OR251,OR252,,II,,해당없음,몸→우주
+85,orthophosphate 무기산 뒤에서 누가 따라오는 느낌,I,,무기·광물,OR253,OR254,OR255,,I,,해당없음,우주→몸
+86,curcumin glucuronide,F,,음식·혼합물,OR256,OR257,OR258,,II,,해당없음,몸→우주
+87,SPINACH LINOLEIC ACID AND ALPHA LINOLEIC ACID buoyancyo,S,18,리놀레산/알파리놀렌산 C18,OR259,OR260,OR261,,II,,해당없음,우주→몸
+88,cucurbitacin Ru glucoside오른손등셋째 사랑right love,F,,음식·혼합물,OR262,OR263,OR264,,II,,해당없음,몸→우주
+89,fructans 왼고추 눈사이로몰림 브릿팝 파랑 왼 단 독,F,,음식·혼합물,OR265,OR266,OR267,,I,,해당없음,우주→몸
+90,NARINGIN,F,,음식·혼합물,OR268,OR269,OR270,,II,,해당없음,몸→우주
+91,cardamom and fermented herring PETUNIDINE,O,10,카다멈+발효 청어,OR271,OR272,OR273,,II,,미확립,우주→몸
+92,L THEANINE Cr,F,,음식·혼합물,OR274,OR275,OR276,,II,,해당없음,몸→우주
+93,amylose,F,,음식·혼합물,OR277,OR278,OR279,,I,,해당없음,우주→몸
+94,korokke starch gelatinisation maillard JAPANESE sotolon,O,5,메이플·커리 (소톨론),OR280,OR281,OR282,,II,,미확립,몸→우주
+95,neodymium majorana fermion methionine,F,,음식·혼합물,OR283,OR284,OR285,,II,,해당없음,우주→몸
+96,lysozyme glucose K 맑은 역방향 숨가쁨,F,,음식·혼합물,OR286,OR287,OR288,,II,,해당없음,몸→우주
+97,BETA CAROTENe 전율 자기장,F,,음식·혼합물,OR289,OR290,OR291,,I,,해당없음,우주→몸
+98,sucrose 황 고마움,F,,음식·혼합물,OR292,OR293,OR294,,II,,해당없음,몸→우주
+99,heme,F,,음식·혼합물,OR295,OR296,OR297,,II,,해당없음,우주→몸
+100,allyl isocyanateH1 D2 antagonist. 건전한 자기만족 뒷목 trim big man으로,F,,음식·혼합물,OR298,OR299,OR300,,II,,해당없음,몸→우주
+101,citral,O,10,레몬 (시트랄),OR301,OR302,OR303,,I,,미확립,우주→몸
+102,ppp melanin dark,F,,음식·혼합물,OR304,OR305,OR306,,II,,해당없음,몸→우주
+103,DELPHINIDINE,F,,음식·혼합물,OR307,OR308,OR309,,II,,해당없음,우주→몸
+104,PHYTIC ACID,F,,음식·혼합물,OR310,OR311,OR312,,II,,해당없음,몸→우주
+105,CUMIN,O,10,커민 (쿠미날데하이드),OR313,OR314,OR315,,I,,미확립,우주→몸
+106,trimethylpyrazine,O,,구운 향 (트라이메틸피라진),OR316,OR317,OR318,,II,,미확립,몸→우주
+107,CYANIDINE GLUCOSIDE,F,,음식·혼합물,OR319,OR320,OR321,,II,,해당없음,우주→몸
+108,cholesterol,S,27,콜레스테롤,OR322,OR323,OR324,,II,,해당없음,몸→우주
+109,curium -rho dopamine,P,,비휘발 색소·폴리페놀·기타,OR325,OR326,OR327,,I,,해당없음,우주→몸
+110,rutin ( alpha tocopherol),F,,음식·혼합물,OR328,OR329,OR330,,II,,해당없음,몸→우주
+111,LECITHIN 안에서 막을친다,F,,음식·혼합물,OR331,OR332,OR333,,II,,해당없음,우주→몸
+112,"boiled or mashed potatoes, turnips kaempferol",F,,음식·혼합물,OR334,OR335,OR336,,II,,해당없음,몸→우주
+113,linalool,O,10,꽃 (리날룰),OR337,OR338,OR339,,I,,미확립,우주→몸
+114,cinnamaldehyde,O,9,계피 (신남알데하이드),OR340,OR341,OR342,,II,,미확립,몸→우주
+115,QUERCETIN,F,,음식·혼합물,OR343,OR344,OR345,,II,,해당없음,우주→몸
+116,amylopectin,F,,음식·혼합물,OR346,OR347,OR348,,II,,해당없음,몸→우주
+117,citric acid,O,6,"신맛 (구연산, 후각 약함)",OR349,OR350,OR351,,I,,미확립,우주→몸
+118,DHA,S,22,DHA C22:6,OR352,OR353,OR354,,II,,해당없음,몸→우주
+119,cyanidin 3laminaribioside orcyanidin 3 sophorosid5 glucoside,F,,음식·혼합물,OR355,OR356,OR357,,II,,해당없음,우주→몸
+120,peonidin rutinoside,F,,음식·혼합물,OR358,OR359,OR360,,II,,해당없음,몸→우주
+121,nitrous oxide,I,,감미·마취 (아산화질소),OR361,OR362,OR363,,I,,해당없음,우주→몸
+122,HERRING EPA,S,20,EPA C20:5,OR364,OR365,OR366,,II,,해당없음,몸→우주
+123,lanka piperine,O,,"후추 매움 (피페린, TRPV1)",OR367,OR368,OR369,,II,TRPV1,확립,우주→몸
+124,sulfo? clay,I,,무기·광물,OR370,OR371,OR372,,II,,해당없음,몸→우주
+125,crocin,F,,음식·혼합물,OR373,OR374,OR375,,I,,해당없음,우주→몸
+126,SORGHUM galacturonic acid/rhamnose/galactose,F,,음식·혼합물,OR376,OR377,OR378,,II,,해당없음,몸→우주
+127,potassium carbonate pi 전자구름 뭉게 rhenium,I,,무기·광물,OR379,OR380,OR381,,II,,해당없음,우주→몸
+128,capsaicin,O,,"고추 매움 (캡사이신, TRPV1)",OR382,OR383,OR384,,II,TRPV1,확립,몸→우주

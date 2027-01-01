@@ -1,0 +1,129 @@
+슬롯,역할,채널,방향,f_Hz,음이름,음정오차_cent,A가중_dB,옥타브환산대표,최근접MIDI,분자,뇌화학
+1,R1,열/포논,흡수,20.0,D#0,48.7,-50.4,40.0,15,"africa fracton rufenium 2-ETHYL-3,5-DIME",Androgen (AR)
+2,R1,열/포논,방출,20.0,D#0,48.7,-50.4,40.0,15,linolenic acid,Glutamate (NMDA)
+3,R1,산/H+,흡수,40.0,D#1,48.7,-34.5,40.0,27,udmurt ARABINOXYLAN,Glucocorticoid
+4,R1,산/H+,방출,40.0,D#1,48.7,-34.5,40.0,27,glutamine,Glucocorticoid
+5,R1,전기음성도,흡수,60.0,B1,-49.4,-27.0,60.0,35,l-glutamate,mu-Opioid (MOR)
+6,R1,전기음성도,방출,60.0,B1,-49.4,-27.0,60.0,35,theobromine 오른 bw 자기만족,Glucocorticoid
+7,R1,PDE/cAMP,흡수,80.0,D#2,48.7,-22.4,40.0,39,SESAME SEED LIGNAN,Dopamine (D5)
+8,R1,PDE/cAMP,방출,80.0,D#2,48.7,-22.4,40.0,39,GHEE BUTYRIC ACID,Glucocorticoid
+9,R1,실리콘,흡수,100.0,G2,35.0,-19.1,50.0,43,VANILLIN 발암,Glucocorticoid
+10,R1,실리콘,방출,100.0,G2,35.0,-19.1,50.0,43,PELARGONIDINE GLUCOSIDE,Glucocorticoid
+11,R1,글루볼,흡수,120.0,B2,-49.4,-16.7,60.0,47,pectin,Glucocorticoid
+12,R1,글루볼,방출,120.0,B2,-49.4,-16.7,60.0,47,FERULIC ACId 신맛,Substance P (NK1R)
+13,R1,산소,흡수,140.0,C#3,17.5,-14.8,35.0,49,RYE MEATBALL choline,Cannabinoid (CB1)
+14,R1,산소,방출,140.0,C#3,17.5,-14.8,35.0,49,sesquiterpene lactone,Glucocorticoid
+15,R1,물,흡수,160.0,D#3,48.7,-13.2,40.0,51,globulin/isoflavone clay,mu-Opioid (MOR)
+16,R1,물,방출,160.0,D#3,48.7,-13.2,40.0,51,indole 3 CARBINOL,Estrogen (ERα/ERβ)
+17,R2,열/포논,흡수,40.0,D#1,48.7,-34.5,40.0,27,peppermint menthol EPICATECHIN,Glucocorticoid
+18,R2,열/포논,방출,40.0,D#1,48.7,-34.5,40.0,27,tobago dihydrocapsaicin 천천히 매워짐,Acetylcholine (nAChR)
+19,R2,산/H+,흡수,80.0,D#2,48.7,-22.4,40.0,39,GARLIC,Dopamine (D1/D2)
+20,R2,산/H+,방출,80.0,D#2,48.7,-22.4,40.0,39,gelatin BARIUM HESPERIDINE,GABA (GABA-B)
+21,R2,전기음성도,흡수,120.0,B2,-49.4,-16.7,60.0,47,theaflevins,mu-Opioid (MOR)
+22,R2,전기음성도,방출,120.0,B2,-49.4,-16.7,60.0,47,proanthocyanidin,mu-Opioid (MOR)
+23,R2,PDE/cAMP,흡수,160.0,D#3,48.7,-13.2,40.0,51,guaiacol 압축,Dopamine
+24,R2,PDE/cAMP,방출,160.0,D#3,48.7,-13.2,40.0,51,hydrogen cyanide,mu-Opioid (MOR)
+25,R2,실리콘,흡수,200.0,G3,35.0,-10.8,50.0,55,ANCHOVY TAURINE 왼쪽에서 탁한거 정방향으로 내려오는 중간의 ,mu-Opioid (MOR)
+26,R2,실리콘,방출,200.0,G3,35.0,-10.8,50.0,55,folic acid,Dopamine (D2)
+27,R2,글루볼,흡수,240.0,B3,-49.4,-9.1,60.0,59,betanin,GABA (GABA-B)
+28,R2,글루볼,방출,240.0,B3,-49.4,-9.1,60.0,59,ASTAXANTHIN,Acetylcholine
+29,R2,산소,흡수,280.0,C#4,17.5,-7.7,35.0,61,cobalamin 핫핑크,Glutamate (NMDA)
+30,R2,산소,방출,280.0,C#4,17.5,-7.7,35.0,61,alpha carotene 스트레스-> 쾌락 충동 분기,Glucocorticoid
+31,R2,물,흡수,320.0,D#4,48.7,-6.5,40.0,63,rutin,Glutamate (NMDA)
+32,R2,물,방출,320.0,D#4,48.7,-6.5,40.0,63,NARINGENIN,mu-Opioid (MOR)
+33,R3,열/포논,흡수,80.0,D#2,48.7,-22.4,40.0,39,ethyl 2 mehtylutanoate 가짜 냄새,Acetylcholine (nAChR)
+34,R3,열/포논,방출,80.0,D#2,48.7,-22.4,40.0,39,jollof rice lotaustralin,Dopamine (D2)
+35,R3,산/H+,흡수,160.0,D#3,48.7,-13.2,40.0,51,acetic acid 똥꼬 다친데 2008년,Glucocorticoid
+36,R3,산/H+,방출,160.0,D#3,48.7,-13.2,40.0,51,arachidonic acid,mu-Opioid (MOR)
+37,R3,전기음성도,흡수,240.0,B3,-49.4,-9.1,60.0,59,BERBERINE,mu-Opioid (MOR)
+38,R3,전기음성도,방출,240.0,B3,-49.4,-9.1,60.0,59,high amylasedurumwheat gluten complex am,Acetylcholine (nAChR)
+39,R3,PDE/cAMP,흡수,320.0,D#4,48.7,-6.5,40.0,63,CATECHIN,mu-Opioid (MOR)
+40,R3,PDE/cAMP,방출,320.0,D#4,48.7,-6.5,40.0,63,APIGENIN,Dopamine (D1)
+41,R3,실리콘,흡수,400.0,G4,35.0,-4.8,50.0,67,SODIUM DIPHOSPHATE,Noradrenaline (α/β)
+42,R3,실리콘,방출,400.0,G4,35.0,-4.8,50.0,67,new guinea calcium oxalate,Glucocorticoid
+43,R3,글루볼,흡수,480.0,B4,-49.4,-3.5,60.0,71,TRANS PICEID,Glucocorticoid
+44,R3,글루볼,방출,480.0,B4,-49.4,-3.5,60.0,71,acetic acid,Glutamate (NMDA)
+45,R3,산소,흡수,560.0,C#5,17.5,-2.6,35.0,73,calcium phosphate,Cannabinoid (CB1)
+46,R3,산소,방출,560.0,C#5,17.5,-2.6,35.0,73,cysteine 황냄새,Dopamine
+47,R3,물,흡수,640.0,D#5,48.7,-1.8,40.0,75,COUSCOUS betalain 공간이 보일듯밀듯힌 환영,Acetylcholine (nAChR)
+48,R3,물,방출,640.0,D#5,48.7,-1.8,40.0,75,TOCOTRIENOL,Dopamine (D2)
+49,R4,열/포논,흡수,160.0,D#3,48.7,-13.2,40.0,51,glucose2프로부족한 밥느낌.뭐랑먿어도 맛이 다달라져. 백지,Acetylcholine
+50,R4,열/포논,방출,160.0,D#3,48.7,-13.2,40.0,51,inosine diphosphate,Glucocorticoid
+51,R4,산/H+,흡수,320.0,D#4,48.7,-6.5,40.0,63,"phaseolin Ca3( Sr1, Ac",Dopamine (D1/D2)
+52,R4,산/H+,방출,320.0,D#4,48.7,-6.5,40.0,63,hydroxytyrosol extravirgin oliveoil,Substance P (NK1R)
+53,R4,전기음성도,흡수,480.0,B4,-49.4,-3.5,60.0,71,rosemarinic acid,CCK (CCK1/CCK2)
+54,R4,전기음성도,방출,480.0,B4,-49.4,-3.5,60.0,71,egg-ovalbumin/gluten crosslinking,Acetylcholine (nAChR)
+55,R4,PDE/cAMP,흡수,640.0,D#5,48.7,-1.8,40.0,75,FERMENTED BEET SAUERKRAUT DUMPLING PICKL,Glucocorticoid
+56,R4,PDE/cAMP,방출,640.0,D#5,48.7,-1.8,40.0,75,ESTRAGOLE BASIL,Glucocorticoid
+57,R4,실리콘,흡수,800.0,G5,35.0,-0.8,50.0,79,lauric acid,Dopamine
+58,R4,실리콘,방출,800.0,G5,35.0,-0.8,50.0,79,d chiro inositol,Acetylcholine
+59,R4,글루볼,흡수,960.0,B5,-49.4,-0.1,60.0,83,UGALI stiff maize flour coconut rice GIB,Dopamine (D1)
+60,R4,글루볼,방출,960.0,B5,-49.4,-0.1,60.0,83,proanthocyanidine caco3 blueantigree glu,Dopamine (D2)
+61,R4,산소,흡수,1120.0,C#6,17.5,0.3,35.0,85,leone(GAMBIA) - CIS PICEID(coumaric acid,GABA (GABA-B)
+62,R4,산소,방출,1120.0,C#6,17.5,0.3,35.0,85,green anti blue gluon ellagitannin,Cannabinoid (CB1)
+63,R4,물,흡수,1280.0,D#6,48.7,0.6,40.0,87,alpha pinene,Acetylcholine (nAChR)
+64,R4,물,방출,1280.0,D#6,48.7,0.6,40.0,87,MALTODEXTRIN,Dopamine
+65,R5,열/포논,흡수,320.0,D#4,48.7,-6.5,40.0,63,EUGENOL 페오니딘 지브,Substance P (NK1R)
+66,R5,열/포논,방출,320.0,D#4,48.7,-6.5,40.0,63,linamarin/gelatinised amylose,Progesterone (PR)
+67,R5,산/H+,흡수,640.0,D#5,48.7,-1.8,40.0,75,limonene/ oleocanthatl,Dopamine (D1)
+68,R5,산/H+,방출,640.0,D#5,48.7,-1.8,40.0,75,fructose,Glutamate (NMDA)
+69,R5,전기음성도,흡수,960.0,B5,-49.4,-0.1,60.0,83,rhode island,Glucocorticoid
+70,R5,전기음성도,방출,960.0,B5,-49.4,-0.1,60.0,83,CHESTNUT TANNIN,Glucocorticoid
+71,R5,PDE/cAMP,흡수,1280.0,D#6,48.7,0.6,40.0,87,slow cooking fava beans ghee galactomann,Glucocorticoid
+72,R5,PDE/cAMP,방출,1280.0,D#6,48.7,0.6,40.0,87,LYCOPENE 1-2 빨강,Dopamine
+73,R5,실리콘,흡수,1600.0,G6,35.0,1.0,50.0,91,GENISTEIN,Dopamine (D1)
+74,R5,실리콘,방출,1600.0,G6,35.0,1.0,50.0,91,apigenidin,Progesterone (PR)
+75,R5,글루볼,흡수,1920.0,B6,-49.4,1.2,60.0,95,MALVIDIN,Glucocorticoid
+76,R5,글루볼,방출,1920.0,B6,-49.4,1.2,60.0,95,ORGENO LUTEOLIN,Dopamine (D2)
+77,R5,산소,흡수,2240.0,C#7,17.5,1.3,35.0,97,beta glucan,Glucocorticoid
+78,R5,산소,방출,2240.0,C#7,17.5,1.3,35.0,97,"arabia einsteinium 1,8 cineole 치유되는 냄새",Acetylcholine
+79,R5,물,흡수,2560.0,D#7,48.7,1.3,40.0,99,faso CIS PICEID PEANUT,NO/sGC
+80,R5,물,방출,2560.0,D#7,48.7,1.3,40.0,99,lysine,Glucocorticoid
+81,R6,열/포논,흡수,640.0,D#5,48.7,-1.8,40.0,75,LACTIC ACID,Glutamate (NMDA)
+82,R6,열/포논,방출,640.0,D#5,48.7,-1.8,40.0,75,POTASSIUM CHLORIDE 좋은 소금 얼음 ㅑ,Glucocorticoid
+83,R6,산/H+,흡수,1280.0,D#6,48.7,0.6,40.0,87,cherry mushroom beet slow cooked cabbage,Dopamine (D2)
+84,R6,산/H+,방출,1280.0,D#6,48.7,0.6,40.0,87,CAPSANTHIN,Substance P (NK1R)
+85,R6,전기음성도,흡수,1920.0,B6,-49.4,1.2,60.0,95,orthophosphate 무기산 뒤에서 누가 따라오는 느낌,mu-Opioid (MOR)
+86,R6,전기음성도,방출,1920.0,B6,-49.4,1.2,60.0,95,curcumin glucuronide,Glucocorticoid
+87,R6,PDE/cAMP,흡수,2560.0,D#7,48.7,1.3,40.0,99,SPINACH LINOLEIC ACID AND ALPHA LINOLEIC,Androgen (AR)
+88,R6,PDE/cAMP,방출,2560.0,D#7,48.7,1.3,40.0,99,cucurbitacin Ru glucoside오른손등셋째 사랑right ,Dopamine (D5)
+89,R6,실리콘,흡수,3200.0,G7,35.0,1.2,50.0,103,fructans 왼고추 눈사이로몰림 브릿팝 파랑 왼 단 독,Glucocorticoid
+90,R6,실리콘,방출,3200.0,G7,35.0,1.2,50.0,103,NARINGIN,Dopamine (D2)
+91,R6,글루볼,흡수,3840.0,B7,-49.4,1.0,60.0,107,cardamom and fermented herring PETUNIDIN,Glucocorticoid
+92,R6,글루볼,방출,3840.0,B7,-49.4,1.0,60.0,107,L THEANINE Cr,CCK (CCK1/CCK2)
+93,R6,산소,흡수,4480.0,C#8,17.5,0.8,35.0,109,amylose,Glucocorticoid
+94,R6,산소,방출,4480.0,C#8,17.5,0.8,35.0,109,korokke starch gelatinisation maillard J,Glutamate (NMDA)
+95,R6,물,흡수,5120.0,D#8,48.7,0.5,40.0,111,neodymium majorana fermion methionine,Dopamine (D2)
+96,R6,물,방출,5120.0,D#8,48.7,0.5,40.0,111,lysozyme glucose K 맑은 역방향 숨가쁨,Glutamate (NMDA)
+97,R7,열/포논,흡수,1280.0,D#6,48.7,0.6,40.0,87,BETA CAROTENe 전율 자기장,Glutamate (AMPA)
+98,R7,열/포논,방출,1280.0,D#6,48.7,0.6,40.0,87,sucrose 황 고마움,Cannabinoid (CB1)
+99,R7,산/H+,흡수,2560.0,D#7,48.7,1.3,40.0,99,heme,Glutamate (NMDA)
+100,R7,산/H+,방출,2560.0,D#7,48.7,1.3,40.0,99,allyl isocyanateH1 D2 antagonist. 건전한 자기,Androgen (AR)
+101,R7,전기음성도,흡수,3840.0,B7,-49.4,1.0,60.0,107,citral,Glucocorticoid
+102,R7,전기음성도,방출,3840.0,B7,-49.4,1.0,60.0,107,ppp melanin dark,Glutamate (AMPA)
+103,R7,PDE/cAMP,흡수,5120.0,D#8,48.7,0.5,40.0,111,DELPHINIDINE,Glucocorticoid
+104,R7,PDE/cAMP,방출,5120.0,D#8,48.7,0.5,40.0,111,PHYTIC ACID,mu-Opioid (MOR)
+105,R7,실리콘,흡수,6400.0,G8,35.0,-0.2,50.0,115,CUMIN,A-Muscle (Acetylcholine)
+106,R7,실리콘,방출,6400.0,G8,35.0,-0.2,50.0,115,trimethylpyrazine,Oxytocin (OXTR)
+107,R7,글루볼,흡수,7680.0,B8,-49.4,-0.9,60.0,119,CYANIDINE GLUCOSIDE,Dopamine (D2)
+108,R7,글루볼,방출,7680.0,B8,-49.4,-0.9,60.0,119,cholesterol,Thyroid hormone
+109,R7,산소,흡수,8960.0,C#9,17.5,-1.8,35.0,121,curium -rho dopamine,Glucocorticoid
+110,R7,산소,방출,8960.0,C#9,17.5,-1.8,35.0,121,rutin ( alpha tocopherol),Glucocorticoid
+111,R7,물,흡수,10240.0,D#9,48.7,-2.7,40.0,123,LECITHIN 안에서 막을친다,Progesterone (PR)
+112,R7,물,방출,10240.0,D#9,48.7,-2.7,40.0,123,"boiled or mashed potatoes, turnips kaemp",Glucocorticoid
+113,R8,열/포논,흡수,2560.0,D#7,48.7,1.3,40.0,99,linalool,Glucocorticoid
+114,R8,열/포논,방출,2560.0,D#7,48.7,1.3,40.0,99,cinnamaldehyde,Glucocorticoid
+115,R8,산/H+,흡수,5120.0,D#8,48.7,0.5,40.0,111,QUERCETIN,Dopamine (D2)
+116,R8,산/H+,방출,5120.0,D#8,48.7,0.5,40.0,111,amylopectin,Dopamine (D5)
+117,R8,전기음성도,흡수,7680.0,B8,-49.4,-0.9,60.0,119,citric acid,Cannabinoid (CB1)
+118,R8,전기음성도,방출,7680.0,B8,-49.4,-0.9,60.0,119,DHA,Glucocorticoid
+119,R8,PDE/cAMP,흡수,10240.0,D#9,48.7,-2.7,40.0,123,cyanidin 3laminaribioside orcyanidin 3 s,Glutamate (NMDA)
+120,R8,PDE/cAMP,방출,10240.0,D#9,48.7,-2.7,40.0,123,peonidin rutinoside,CCK (CCK1/CCK2)
+121,R8,실리콘,흡수,12800.0,G9,35.0,-4.5,50.0,127,nitrous oxide,Glucocorticoid
+122,R8,실리콘,방출,12800.0,G9,35.0,-4.5,50.0,127,HERRING EPA,Cannabinoid (CB1)
+123,R8,글루볼,흡수,15360.0,B9,-49.4,-6.3,60.0,131,lanka piperine,Estrogen (ERα/ERβ)
+124,R8,글루볼,방출,15360.0,B9,-49.4,-6.3,60.0,131,sulfo? clay,Glucocorticoid
+125,R8,산소,흡수,17920.0,C#10,17.5,-8.0,35.0,133,crocin,Glucocorticoid
+126,R8,산소,방출,17920.0,C#10,17.5,-8.0,35.0,133,SORGHUM galacturonic acid/rhamnose/galac,mu-Opioid (MOR)
+127,R8,물,흡수,20480.0,D#10,48.7,-9.6,40.0,135,potassium carbonate pi 전자구름 뭉게 rhenium,Progesterone (PR)
+128,R8,물,방출,20480.0,D#10,48.7,-9.6,40.0,135,capsaicin,Acetylcholine (nAChR)
