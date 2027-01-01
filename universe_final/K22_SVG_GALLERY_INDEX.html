@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>K22 SVG gallery, 14 files</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; padding: 32px; background: #0b1020; color: #e5e7eb;
+         font-family: "Noto Sans KR", "Apple SD Gothic Neo", system-ui, sans-serif; }
+  h1 { font-size: 26px; margin: 0 0 6px; }
+  .sub { color: #94a3b8; font-size: 14px; margin-bottom: 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 20px; }
+  .card { background: #131a2e; border: 1px solid #253053; border-radius: 14px; overflow: hidden; }
+  .card img { width: 100%; display: block; background: #f8fafc; }
+  .cap { padding: 12px 14px; font-size: 13px; }
+  .cap b { display: block; font-size: 14px; margin-bottom: 4px; }
+  .cap span { color: #94a3b8; }
+  .dep { border-color: #b45309; }
+  .dep .cap b::after { content: "  DEPRECATED"; color: #f59e0b; font-size: 11px; }
+  a { color: #60a5fa; text-decoration: none; }
+</style>
+</head>
+<body>
+<h1>K22 SVG gallery</h1>
+<div class="sub">14 files in <code>k22/</code>. 13 valid, 1 deprecated by <code>K22_VEC22_GLYPH_RULE.md</code> (19-axis radar, not a 22-vector glyph).</div>
+<div class="grid" id="grid"></div>
+<script>
+const base = "https://raw.githubusercontent.com/ilwoongchoi/ss/main/k22/";
+const items = [
+  ["K22_CROSSSECTION.svg", "Cross section", "layer stack through all 128 slots"],
+  ["K22_ORBITAL_GLYPHS.svg", "Orbital glyphs", "one glyph per slot, orbital notation"],
+  ["K22_SPHERE3D.svg", "Sphere 3D", "128 points on the globe, real xyz"],
+  ["K22_HELIX2D.svg", "Helix 2D", "slot order as a double helix"],
+  ["K22_APPEARANCE.svg", "Appearance", "channels and axes of the appearance set"],
+  ["K22_COLOR_PATH.svg", "Color path", "color route through the 128 slots"],
+  ["K22_CYCLE24.svg", "Cycle 24", "24-slot clock, five phases, five operators"],
+  ["K22_DERIVATION.svg", "Derivation", "derivation tree of the address bits"],
+  ["K22_EVERYDAY.svg", "Everyday", "everyday objects per slot"],
+  ["K22_LAYER_MAP.svg", "Layer map", "L1 to L4 layer map"],
+  ["K22_ORBITAL_DROPLINE.svg", "Orbital dropline", "dropline version of the orbital glyphs"],
+  ["K22_SPECTRUM.svg", "Spectrum", "frequency spectrum of the assignment"],
+  ["K22_VEC22_DROPLINE.svg", "Vector 22 dropline", "dropline version of the vector glyphs"],
+  ["K22_VEC22_GLYPHS.svg", "Vector 22 glyphs", "19-axis radar. deprecated, superseded by the 22-vector rule"]
+];
+const grid = document.getElementById("grid");
+for (const [f, name, desc] of items) {
+  const dep = f.includes("VEC22_GLYPHS");
+  const d = document.createElement("div");
+  d.className = "card" + (dep ? " dep" : "");
+  d.innerHTML = '<a href="' + base + f + '" target="_blank"><img loading="lazy" src="' + base + f + '" alt="' + name + '"></a>' +
+    '<div class="cap"><b>' + name + '</b><span>' + desc + '<br>' + f + '</span></div>';
+  grid.appendChild(d);
+}
+</script>
+</body>
+</html>
