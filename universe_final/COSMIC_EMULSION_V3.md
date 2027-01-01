@@ -614,9 +614,9 @@ $k_{10}$ = INTP×B×F 로 역산한 자리.
 | 민족·언어 형용사 | 16 | chinese, korean, swede, dane, cossacks, sami |
 | 하위 지역 | 6 | Deccan, assam, guangdong, nicobar, polynesia |
 | 약칭·오타 | 12 | sri, afghan, algeri, cote, burkina, columbia, philipines, uzbekhistan, ethiopeia, belorussia, america, south |
-| **명백한 오류** | **2** | **caffeine**, moai |
+| **명백한 오류** | **1** | moai (caffeine은 오류 아님, 아래 정정) |
 
-`caffeine`이 국가 칸에 들어 있다. `moai`는 이스터섬 석상이다. §13의 "나라 128칸 전단사, 문서 실재"는 **128개 고유값**이라는 뜻일 뿐, 국가 축이라는 뜻이 아니다. 그 서술은 철회한다.
+`caffeine`은 슬롯 69의 **분자 열** 값이다(나라 열 아님). 슬롯 69의 나라 열은 **rhode island**로 되어 있고, 이것이 정답이다(지중해 로드아일랜드). 감사가 열을 잘못 읽었다. 정정 2027-01-01. `moai`만 남은 오류다. §13의 "나라 128칸 전단사, 문서 실재"는 **128개 고유값**이라는 뜻일 뿐, 국가 축이라는 뜻이 아니다. 그 서술은 철회한다.
 
 **원소 열.** 10칸이 원소가 아니라 우주론 대상이다: 슬롯 30 primordial_black_hole, 36 exotic_matter, 49 neutron_star_matter, 52 gravitational_wave, 60 black_hole_accretion, 62 dark_matter, 71 cosmic_ray, 81 dark_energy, 108 gold_197, 124 oxygen_16. 즉 원소 격자는 118 + 10 이 아니라 **118 − 2 + 12** 구조다.
 
