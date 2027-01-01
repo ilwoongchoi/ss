@@ -1,0 +1,129 @@
+﻿K10,슬롯,원소,나라,MBTI×혈액형×성별,캐리어(b5-b7),포논8모드,음악장르,음악장르_원문,워크북_AS열(분야/장르),워크북_행,상태
+0,1,Rf(104),south,ENTP×AB×M,AB남→muon,,cinematic ambient,Entp m ab cinematic ambient,thermodynamics,119,단일
+1,2,N(7),latvia,INTP×AB×M,AB남→muon,,post metal,Intp m ab post metal,bioenrgetics,121,단일
+2,3,Y(39),estonia,ENTJ×AB×M,AB남→muon,,lucette bourdain,Entj m ab lucette bourdain,photonics,122,단일
+3,4,Re(75),cambodia,INTJ×AB×M,AB남→muon,,ambient jungle,Intj m ab ambient jungle,buoyancy tidal,124,단일
+4,5,Rg(111),singapore,ENTP×AB×F,AB여→gluon,,electroneiric french,Entp f ab electroneiric french,유기화학,125,단일
+5,6,Md(101),paraguay,ENFP×AB×M,AB남→muon,,parachutes,Enfp m ab parachutes,parachutes,127,단일
+6,7,Tc(43),greece,INTP×AB×F,AB여→gluon,,erik satie,Intp f ab erik satie,ai,128,단일
+7,8,Lu(71),nepal,INFP×AB×M,AB남→muon,,low roar,Infp m ab low roar,low roar,130,단일
+8,9,Co(27),french,ENTJ×AB×F,AB여→gluon,,eliane radigue,Entj f ab eliane radigue,soil science,131,단일
+9,10,Dy(66),egypt,INTJ×AB×F,AB여→gluon,,Drone kk,intj ab f Drone kk,condensed matter physics,133,단일
+10,11,Sn(50),cote,ENFJ×AB×M,AB남→muon,,carbon based life forms,Enfj m ab carbon based life forms,carbon based life forms,134,단일
+11,12,Zn(30),oman,ENFP×AB×F,AB여→gluon,,richard skelton + Generative ambient,Enfp f ab richard skelton || Enfp f ab Generative ambient,richard skelton,136,중복: 한 조합에 두 장르
+12,13,Mn(25),dane,INFJ×AB×M,AB남→muon,,gaussian curve,Infj m ab gaussian curve,gaussian curve,137,단일
+13,14,Am(95),cameroon,INFP×AB×F,AB여→gluon,,solfeggio,Infp f ab solfeggio,solfeggio,139,단일
+14,15,Lr(103),niger,ESTP×AB×M,AB남→muon,,,,퍼즐,140,빈칸: 붙여넣기에 없음
+15,16,Te(52),romania,ENFJ×AB×F,AB여→gluon,,chamber pop,Enfj f ab chamber pop,chamber pop,142,단일
+16,17,Rn(86),dutch,ENTP×A×M,A남→w_boson,,electronic,Entp m a electronic,carrier energy,143,단일
+17,18,Be(4),trinidad,INTP×A×M,A남→w_boson,,triphop,Intp m a triphop,bioenergetics,144,단일
+18,19,Sr(38),korean,ENTJ×A×M,A남→w_boson,,pixel music,Entj m a pixel music,semiconductor,145,단일
+19,20,Ba(56),german,INTJ×A×M,A남→w_boson,,kosmiche berliner,Intj m a kosmiche berliner,,146,단일
+20,21,B(5),myanmar,ENTP×A×F,A여→photon,,Jeroen van veenm,Entp f a Jeroen van veenm,,147,단일
+21,22,Sc(21),Deccan,ENFP×A×M,A남→w_boson,,space rock,Enfp m a space rock,space rock,148,단일
+22,23,Ir(77),jordan,INTP×A×F,A여→photon,,melodic house 투명 ben bohmer,Intp f a melodic house  투명 ben bohmer,astronomy,149,단일
+23,24,Ce(58),guyana,INFP×A×M,A남→w_boson,,boards of canada,Infp m a boards of canada,boards of canada,150,단일
+24,25,Ds(110),peru,ENTJ×A×F,A여→photon,,stellardrone,Entj f a stellardrone,,151,단일
+25,26,Pm(61),chile,INTJ×A×F,A여→photon,,Krautrock,intj f a Krautrock,,152,단일
+26,27,Cs(55),lithuania,ENFJ×A×M,A남→w_boson,,polyphonic music palestrina,Enfj m a polyphonic music palestrina,stellardrone,153,단일
+27,28,Ne(10),norway,ENFP×A×F,A여→photon,,slowcore,Enfp f a slowcore,slowcore,154,단일
+28,29,Rb(37),madagascar,INFJ×A×M,A남→w_boson,,tom odell,Infj m a tom odell,tom odell,155,단일
+29,30,primordial_black_hole_125,angola,INFP×A×F,A여→photon,,hazy,Infp f a hazy,hazy,156,단일
+30,31,Th(90),turkmenistan,ESTP×A×M,A남→w_boson,,intelligent dance music,Estp m a intelligent dance music,fight,157,단일
+31,32,Pb(82),brazil,ENFJ×A×F,A여→photon,,desert space rock(desert 여자),Enfj f a desert space rock(desert 여자),desert space rock,158,단일
+32,33,O(8),brunei,ISTP×A×M,A남→w_boson,,chillwave,Istp m a chillwave,직조,159,단일
+33,34,Na(11),nigeria,INFJ×A×F,A여→photon,,hammock,Infj f a hammock,hammock,160,단일
+34,35,Tm(69),cossacks,ESTP×A×F,A여→photon,,gregorian chant,Estp f a gregorian chant,춤,161,단일
+35,36,exotic_matter_120,andam,ESTJ×A×M,A남→w_boson,,deep tribal ambient,Estj m a deep tribal ambient,요리,162,단일
+36,37,Hs(108),iran,ISTP×A×F,A여→photon,,chillstep,Istp f a chillstep,직조,163,단일
+37,38,Br(35),algeri,ISTJ×A×M,A남→w_boson,,deep house,Istj m a deep house,,164,단일
+38,39,Ti(22),Turkey,ESTJ×A×F,A여→photon,,dreamwave,Estj f a dreamwave,biochemistry,165,단일
+39,40,Ag(47),spanish,ESFP×A×M,A남→w_boson,,chamber pop,Esfp m a chamber pop,사랑,166,단일
+40,41,Fe(26),america,ISTJ×A×F,A여→photon,bulk LO (phason) — Fe/41,neonu soul,Istj f a neonu soul,모니터링,167,단일
+41,42,Pu(94),papua,ISFP×A×M,A남→w_boson,,dark ambient,Isfp ma dark ambient,친구를 사랑해,168,단일
+42,43,Ta(73),iraq,ESFP×A×F,A여→photon,,melodic house,Esfp f a melodic house,성욕,169,단일
+43,44,Li(3),philipines,ESFJ×A×M,A남→w_boson,,adam bosarge,Esfj m a adam bosarge,불장난 욕규,170,단일
+44,45,He(2),sami,ISFP×A×F,A여→photon,,psychedelic stoner rock,Isfp fa  psychedelic stoner rock,안락함 난 폐소공포증이 없ㅇ,171,단일
+45,46,Ni(28),ethiopeia,ESFJ×A×F,A여→photon,,cyberpunk,Esfj f a cyberpunk,외로움,172,단일
+46,47,Ts(117),morocco,ISFJ×A×M,A남→w_boson,,trance,Isfj m a trance,,173,단일
+47,48,Hf(72),tanzania,ISFJ×A×F,A여→photon,,drum and bass,Isfj f a  drum and bass,,174,단일
+48,49,neutron_star_matter_121,dubai,ENTP×O×M,O남→tau,,gabor szabo,Entp m o gabor szabo,biochemistry,175,단일
+49,50,Ac(89),senegal,INTP×O×M,O남→tau,,folktronica,Intp m o folktronica,,176,단일
+50,51,Ca(20),Rwanda,ENTJ×O×M,O남→tau,bulk LA — Ca/51,indietronica,Entj m o indietronica,,177,단일
+51,52,gravitational_wave_126,albania,INTJ×O×M,O남→tau,,hania rani,Intj m o hania rani,토목공학,178,단일
+52,53,Cf(98),Azerbaijan,ENTP×O×F,O여→quark,,glitch,Entp f o glitch,,179,단일
+53,54,H(1),austria,ENFP×O×M,O남→tau,,indiefolk + GEORGE WINSTON,Enfp m o indiefolk || Enfp m o GEORGE WINSTON,indiefolk,180,중복: 한 조합에 두 장르
+54,55,Nb(41),polish,INTP×O×F,O여→quark,,cinematic orchestral,Intp f o cinematic orchestral,,181,단일
+55,56,Sg(106),armenia,INFP×O×M,O남→tau,,lewis capaldi,Infp m o lewis capaldi,lewis capaldi,182,단일
+56,57,Db(105),nicobar,ENTJ×O×F,O여→quark,,cinematic post rock,Entj f o cinematic post rock,,183,단일
+57,58,Pd(46),slovakia,INTJ×O×F,O여→quark,,broken beat,Intj f o broken beat,,184,단일
+58,59,Ar(18),kenya,ENFJ×O×M,O남→tau,,medievAl ambient,Enfj m o medievAl ambient,medieval ambient,185,단일
+59,60,black_hole_accretion_122,english,ENFP×O×F,O여→quark,,coldplay,Enfp f o coldplay,colplay,186,단일
+60,61,Fr(87),sierra,INFJ×O×M,O남→tau,,neofolk,Infj m o neofolk,neofolk,187,단일
+61,62,dark_matter_119,georgia,INFP×O×F,O여→quark,,radiohead,Infp f o radiohead,radiohead,188,단일
+62,63,C(6),bosnia,ESTP×O×M,O남→tau,,choir music,Estp m o choir music,martial arts,189,단일
+63,64,Os(76),malaysia,ENFJ×O×F,O여→quark,,meditation ambient,Enfj f o meditation ambient,meditation ambient,190,단일
+64,65,Si(14),indonesia,ISTP×O×M,O남→tau,,PROGRESSIVE ROCK,ISTP m O PROGRESSIVE ROCK,직조,191,단일
+65,66,Hg(80),venezuela,INFJ×O×F,O여→quark,,starsailor,Infj f o starsailor,starsailor,192,단일
+66,67,As(33),tunisia,ESTP×O×F,O여→quark,,dark baroque pop,Estp f o dark baroque pop,dance,193,단일
+67,68,Cu(29),libya,ESTJ×O×M,O남→tau,,tudor,Estj m o tudor,,194,단일
+68,69,Bi(83),rhode island,ISTP×O×F,O여→quark,,dark folk,Istp f o dark folk,ski,195,단일
+69,70,Bk(97),bolivia,ISTJ×O×M,O남→tau,,gerard hendrie,Istj m o gerard hendrie,,196,단일
+70,71,cosmic_ray_123,yemen,ESTJ×O×F,O여→quark,,arab funk,Estj f o arab funk,biopolymer,197,단일
+71,72,Al(13),italian,ESFP×O×M,O남→tau,,organic down tempo,Esfp m o organic down tempo,추위스트레스,198,단일
+72,73,Se(34),guangdong,ISTJ×O×F,O여→quark,,binaural beats,Istj f o binaural beats,퍼즐,199,단일
+73,74,La(57),ghana,ISFP×O×M,O남→tau,,the verb,Isfp m o the verb,요의,200,단일
+74,75,In(49),portuguese,ESFP×O×F,O여→quark,,psybient,Esfp f o psybient,갈증,201,단일
+75,76,Yb(70),mexico,ESFJ×O×M,O남→tau,,george winston,Esfj m o george winston,공포,202,단일
+76,77,Bh(107),ireland,ISFP×O×F,O여→quark,,improvisational piani + psytrance,Isfp o f improvisational piani || Isfp f o psytrance,허기,203,중복: 한 조합에 두 장르
+77,78,Es(99),saudi,ESFJ×O×F,O여→quark,,sufjan stevens,Esfj f o sufjan stevens,,204,단일
+78,79,Mc(115),burkina,ISFJ×O×M,O남→tau,,athlete,Isfj m o athlete,정신통증,205,단일
+79,80,No(102),mali,ISFJ×O×F,O여→quark,,keane,Isfj f o keane,통증,206,단일
+80,81,dark_energy_124,mongolia,ENTP×B×M,B남→higgs,,jazz fusion,Entp m b jazz fusion,,207,단일
+81,82,Eu(63),finland,INTP×B×M,B남→higgs,,tycho,Intp m b tycho,photoelectrics,208,단일
+82,83,Pr(59),ukraine,ENTJ×B×M,B남→higgs,,ethereal wave,Entj m b ethereal wave,reverse membrane engineering,209,단일
+83,84,Ra(88),serbia,INTJ×B×M,B남→higgs,,chinese ambient,Intj m b chinese ambient,electromagnetic field,210,단일
+84,85,Ho(67),canada,ENTP×B×F,B여→neutrino,,space disco,Entp f b space disco,electrical engineering,211,단일
+85,86,Tb(65),Pakistan,ENFP×B×M,B남→higgs,,bonobo,Enfp m b bonobo,bonobo,212,단일
+86,87,Fm(100),israeli,INTP×B×F,B여→neutrino,,math rock,Intp f b math rock,,213,단일
+87,88,Ru(44),namibia,INFP×B×M,B남→higgs,,fantasy synth,INFP m b fantasy synth,fantasy synth,214,단일
+88,89,Lv(116),tuvalu,ENTJ×B×F,B여→neutrino,,indian space rock,Entj f b indian space rock,비행시뮬,215,단일
+89,90,Og(118),chinese,INTJ×B×F,B여→neutrino,,vapor wave,Intj f b vapor wave,물리,216,단일
+90,91,Gd(64),swede,ENFJ×B×M,B남→higgs,,epic dungeon synth 기사도 괴도고양이 j,Enfj m b epic dungeon synth 기사도 괴도고양이 j,epic dungeon synth,217,단일
+91,92,Cr(24),taiwan,ENFP×B×F,B여→neutrino,surface LA — Cr/92,fleet foxes,Enfp f b fleet foxes,fleetfoxes,218,단일
+92,93,Zr(40),uganda,INFJ×B×M,B남→higgs,,bon iver,Infj m b bon iver,bon iver,219,단일
+93,94,Pa(91),japanese,INFP×B×F,B여→neutrino,,aeroambient,Infp  f b aeroambient,aeroambient,220,단일
+94,95,Nd(60),ecuador,ESTP×B×M,B남→higgs,,mogwai,Estp m b mogwai,공학,221,단일
+95,96,K(19),qatar,ENFJ×B×F,B여→neutrino,bulk TA — K/96,thai postrock,Enfj f b thai postrock,thai post rock,222,단일
+96,97,P(15),uzbekhistan,ISTP×B×M,B남→higgs,,dungeon synth,Istp m b dungeon synth,모니터링,223,단일
+97,98,S(16),mauritania,INFJ×B×F,B여→neutrino,,ghibbli jazz,Infj f b ghibbli jazz,ghibli jazz,224,단일
+98,99,Cl(17),kyrgyz,ESTJ×B×M,B남→higgs,,baroque,Estj m b baroque,ㅡ립토커런시,225,단일
+99,100,Po(84),bangladesh,ESTP×B×F,B여→neutrino,,retrowave,Estp f b retrowave,dark room photography,226,단일
+100,101,W(74),thai,ISTP×B×F,B여→neutrino,,japanese funk,Istp f b japanese funk,,227,단일
+101,102,At(85),croatia,ISTJ×B×M,B남→higgs,surface TA — No/102,nu jazz,Istj m b nu jazz,옥토푸시,228,단일
+102,103,Er(68),Russia,ESTJ×B×F,B여→neutrino,,Atmospheric post rock,Estj f b Atmospheric post rock,,229,단일
+103,104,Mg(12),haiti,ESFP×B×M,B남→higgs,,surf rock,Esfp m b surf rock,향수,230,단일
+104,105,Ga(31),india,ISTJ×B×F,B여→neutrino,surface LO — Ga/105,acid jazz,Istj f b acid jazz,,231,단일
+105,106,Fl(114),belorussia,ISFP×B×M,B남→higgs,,indie rock,Isfp m b indie rock,친구를 사랑해,232,단일
+106,107,Cd(48),bulgaria,ESFP×B×F,B여→neutrino,surface TO — Cd/107,neopsychedelia,Esfp f b  neopsychedelia,숨막힘,233,단일
+107,108,gold_197_placeholder,kazakhstan,ESFJ×B×M,B남→higgs,,,,발이차가워,234,빈칸: 붙여넣기에 없음
+108,109,Cm(96),columbia,ISFP×B×F,B여→neutrino,,nordic jazz,Isfp f b nordic jazz,죽은에 대한 두려움,235,단일
+109,110,Xe(54),slovenia,ESFJ×B×F,B여→neutrino,bulk TO (magnon) — Xe/110,generative ambient + doomer,Esfj f b generative ambient || Esfj f b doomer,,236,중복: 한 조합에 두 장르
+110,111,Tl(81),Uruguay,ISFJ×B×M,B남→higgs,,dj okawari,Isfj m b dj okawari,사랑,237,단일
+111,112,Au(79),scot,ISFJ×B×F,B여→neutrino,,progressive techno,Isfj f b  progressive techno,식후만족,238,단일
+112,113,Cn(112),assam,ISTP×AB×M,AB남→muon,,atmospheric dark metal,Istp m ab atmospheric dark metal,개발,239,단일
+113,114,Nh(113),syria,INFJ×AB×F,AB여→gluon,,yann tiersen,Infj f ab yann tiersen,yann tiersenn,240,단일
+114,115,Sm(62),tajikistan,ESTP×AB×F,AB여→gluon,,,,개발 자전거 ergonomic sim,241,빈칸: 붙여넣기에 없음
+115,116,Ge(32),polynesia,ESTJ×AB×M,AB남→muon,,avante garde,Estj m ab avante garde,공간스포츠,242,단일
+116,117,U(92),lebanon,ISTP×AB×F,AB여→gluon,,instrumental rock,Istp f ab instrumental rock,,243,단일
+117,118,Mt(109),mozambique,ISTJ×AB×M,AB남→muon,,medieval ambient,Istj m ab medieval ambient,dha - 미래의 내가  내공격에 방어 _ 기름 - 성욕의 반대 marksmaship 정교한 밸런스로 서핑 - 축구 스페셜영상 위에서봤을때 선수들이 패스나누는거보고 동아일체,244,단일
+118,119,F(9),moai,ESTJ×AB×F,AB여→gluon,,Experimental classical,estj f ab Experimental classical,피곤 영상프로를 ai의 유독함을 없애면서 축구스페셜 포털로 내가 의도한바를 더 잘구현하기위해할것.generative,245,단일
+119,120,V(23),macedonia,ESFP×AB×M,AB남→muon,,,Esfp m ab,축구포털,246,빈칸: 붙여넣기에 없음
+120,121,Mo(42),vietnamese,ISTJ×AB×F,AB여→gluon,,musique concrete,Istj f ab musique concrete,조각정밀모델,120,단일
+121,122,I(53),iceland,ISFP×AB×M,AB남→muon,,soundscape,Isfp m ab soundscape,자기스스로에 대한 기만없느뉴무상함,123,단일
+122,123,Sb(51),sri,ESFP×AB×F,AB여→gluon,,hypnagogic,Esfp f ab hypnagogic,과거향수,126,단일
+123,124,oxygen_16_placeholder,australia,ESFJ×AB×M,AB남→muon,,hauntology,Esfj m ab hauntology,창의욕구 공간스트레스,129,단일
+124,125,Np(93),afghan,ISFP×AB×F,AB여→gluon,,ambient buddhism,Isfp f ab ambient buddhism,죽음에 대한 두려움,132,단일
+125,126,Pt(78),chad,ESFJ×AB×F,AB여→gluon,,new age cassette,Esfj f ab new age cassette,,135,단일
+126,127,Rh(45),zambia,ISFJ×AB×M,AB남→muon,,pc music,Isfj m ab pc music,isfj m ab,138,단일
+127,128,Kr(36),bhutan,ISFJ×AB×F,AB여→gluon,,yellowbrick cinema,Isfj f ab yellowbrick cinema,,141,단일

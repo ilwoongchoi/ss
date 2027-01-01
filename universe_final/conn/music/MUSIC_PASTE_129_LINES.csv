@@ -1,0 +1,130 @@
+﻿ln,mbti,blood,sex,genre,raw
+1,INFP,B,M,fantasy synth,INFP m b fantasy synth
+2,INFP,B,F,aeroambient,Infp  f b aeroambient
+3,INFJ,B,F,ghibbli jazz,Infj f b ghibbli jazz
+4,INFJ,B,M,bon iver,Infj m b bon iver
+5,ENFP,B,M,bonobo,Enfp m b bonobo
+6,ENFP,B,F,fleet foxes,Enfp f b fleet foxes
+7,ENFJ,B,F,thai postrock,Enfj f b thai postrock
+8,ENFJ,B,M,epic dungeon synth 기사도 괴도고양이 j,Enfj m b epic dungeon synth 기사도 괴도고양이 j
+9,ISFP,B,F,nordic jazz,Isfp f b nordic jazz
+10,ISFP,B,M,indie rock,Isfp m b indie rock
+11,ISFJ,B,M,dj okawari,Isfj m b dj okawari
+12,ISFJ,B,F,progressive techno,Isfj f b  progressive techno
+13,ESFP,B,M,surf rock,Esfp m b surf rock
+14,ESFJ,B,F,generative ambient,Esfj f b generative ambient
+15,ESFJ,B,F,doomer,Esfj f b doomer
+16,ESFP,B,F,neopsychedelia,Esfp f b  neopsychedelia
+17,ISTJ,B,M,nu jazz,Istj m b nu jazz
+18,ISTJ,B,F,acid jazz,Istj f b acid jazz
+19,ISTP,B,F,japanese funk,Istp f b japanese funk
+20,ISTP,B,M,dungeon synth,Istp m b dungeon synth
+21,ESTP,B,F,retrowave,Estp f b retrowave
+22,ESTP,B,M,mogwai,Estp m b mogwai
+23,ESTJ,B,F,Atmospheric post rock,Estj f b Atmospheric post rock
+24,ESTJ,B,M,baroque,Estj m b baroque
+25,ENTP,B,M,jazz fusion,Entp m b jazz fusion
+26,ENTP,B,F,space disco,Entp f b space disco
+27,ENTJ,B,F,indian space rock,Entj f b indian space rock
+28,ENTJ,B,M,ethereal wave,Entj m b ethereal wave
+29,INTP,B,M,tycho,Intp m b tycho
+30,INTJ,B,F,vapor wave,Intj f b vapor wave
+31,INTP,B,F,math rock,Intp f b math rock
+32,INTJ,B,M,chinese ambient,Intj m b chinese ambient
+34,INFP,O,M,lewis capaldi,Infp m o lewis capaldi
+35,INFP,O,F,radiohead,Infp f o radiohead
+36,INFJ,O,F,starsailor,Infj f o starsailor
+37,INFJ,O,M,neofolk,Infj m o neofolk
+38,ENFP,O,M,indiefolk,Enfp m o indiefolk
+39,ENFP,O,F,coldplay,Enfp f o coldplay
+40,ENFP,O,M,GEORGE WINSTON,Enfp m o GEORGE WINSTON
+41,ENFJ,O,M,medievAl ambient,Enfj m o medievAl ambient
+42,ENFJ,O,F,meditation ambient,Enfj f o meditation ambient
+43,ISFP,O,F,improvisational piani,Isfp o f improvisational piani
+44,ISFP,O,M,the verb,Isfp m o the verb
+45,ESFP,O,M,organic down tempo,Esfp m o organic down tempo
+46,ESFP,O,F,psybient,Esfp f o psybient
+47,ESFJ,O,F,sufjan stevens,Esfj f o sufjan stevens
+48,ESFJ,O,M,george winston,Esfj m o george winston
+49,ISFP,O,F,psytrance,Isfp f o psytrance
+50,ISFJ,O,M,athlete,Isfj m o athlete
+51,ISFJ,O,F,keane,Isfj f o keane
+52,ISTP,O,F,dark folk,Istp f o dark folk
+53,ISTP,O,M,PROGRESSIVE ROCK,ISTP m O PROGRESSIVE ROCK
+54,ISTJ,O,F,binaural beats,Istj f o binaural beats
+55,ISTJ,O,M,gerard hendrie,Istj m o gerard hendrie
+56,ESTJ,O,M,tudor,Estj m o tudor
+57,ESTJ,O,F,arab funk,Estj f o arab funk
+58,ESTP,O,M,choir music,Estp m o choir music
+59,ESTP,O,F,dark baroque pop,Estp f o dark baroque pop
+60,ENTP,O,M,gabor szabo,Entp m o gabor szabo
+61,ENTP,O,F,glitch,Entp f o glitch
+62,ENTJ,O,F,cinematic post rock,Entj f o cinematic post rock
+63,ENTJ,O,M,indietronica,Entj m o indietronica
+64,INTP,O,M,folktronica,Intp m o folktronica
+65,INTP,O,F,cinematic orchestral,Intp f o cinematic orchestral
+66,INTJ,O,M,hania rani,Intj m o hania rani
+67,INTJ,O,F,broken beat,Intj f o broken beat
+69,INFJ,A,M,tom odell,Infj m a tom odell
+70,INFP,A,F,hazy,Infp f a hazy
+71,INFJ,A,F,hammock,Infj f a hammock
+72,INFP,A,M,boards of canada,Infp m a boards of canada
+73,ENFP,A,M,space rock,Enfp m a space rock
+74,ENFP,A,F,slowcore,Enfp f a slowcore
+75,ISFJ,A,M,trance,Isfj m a trance
+76,ISFJ,A,F,drum and bass,Isfj f a  drum and bass
+77,ENTP,A,F,Jeroen van veenm,Entp f a Jeroen van veenm
+78,ENTP,A,M,electronic,Entp m a electronic
+79,ENTJ,A,F,stellardrone,Entj f a stellardrone
+80,ENTJ,A,M,pixel music,Entj m a pixel music
+81,ENFJ,A,M,polyphonic music palestrina,Enfj m a polyphonic music palestrina
+82,ENFJ,A,F,desert space rock(desert 여자),Enfj f a desert space rock(desert 여자)
+83,ESTJ,A,F,dreamwave,Estj f a dreamwave
+84,ESTJ,A,M,deep tribal ambient,Estj m a deep tribal ambient
+85,ESTP,A,F,gregorian chant,Estp f a gregorian chant
+86,ESTP,A,M,intelligent dance music,Estp m a intelligent dance music
+87,ESFP,A,F,melodic house,Esfp f a melodic house
+88,ESFP,A,M,chamber pop,Esfp m a chamber pop
+89,ESFJ,A,F,cyberpunk,Esfj f a cyberpunk
+90,ESFJ,A,M,adam bosarge,Esfj m a adam bosarge
+91,ISFP,A,F,psychedelic stoner rock,Isfp fa  psychedelic stoner rock
+92,ISFP,A,M,dark ambient,Isfp ma dark ambient
+93,ISTJ,A,F,neonu soul,Istj f a neonu soul
+94,ISTJ,A,M,deep house,Istj m a deep house
+95,ISTP,A,M,chillwave,Istp m a chillwave
+96,ISTP,A,F,chillstep,Istp f a chillstep
+97,INTP,A,F,melodic house 투명 ben bohmer,Intp f a melodic house  투명 ben bohmer
+98,INTP,A,M,triphop,Intp m a triphop
+99,INTJ,A,M,kosmiche berliner,Intj m a kosmiche berliner
+100,INTJ,A,F,Krautrock,intj f a Krautrock
+102,INFJ,AB,M,gaussian curve,Infj m ab gaussian curve
+103,INFP,AB,M,low roar,Infp m ab low roar
+104,INFP,AB,F,solfeggio,Infp f ab solfeggio
+105,INFJ,AB,F,yann tiersen,Infj f ab yann tiersen
+106,ENFJ,AB,M,carbon based life forms,Enfj m ab carbon based life forms
+107,ENFJ,AB,F,chamber pop,Enfj f ab chamber pop
+108,ENFP,AB,F,richard skelton,Enfp f ab richard skelton
+109,ENFP,AB,M,parachutes,Enfp m ab parachutes
+110,ISFP,AB,M,soundscape,Isfp m ab soundscape
+111,ISFP,AB,F,ambient buddhism,Isfp f ab ambient buddhism
+112,ISFJ,AB,M,pc music,Isfj m ab pc music
+113,ISFJ,AB,F,yellowbrick cinema,Isfj f ab yellowbrick cinema
+114,ESFJ,AB,F,new age cassette,Esfj f ab new age cassette
+115,ESFJ,AB,M,hauntology,Esfj m ab hauntology
+116,ISTP,AB,F,instrumental rock,Istp f ab instrumental rock
+117,ISTP,AB,M,atmospheric dark metal,Istp m ab atmospheric dark metal
+118,ISTJ,AB,M,medieval ambient,Istj m ab medieval ambient
+119,ISTJ,AB,F,musique concrete,Istj f ab musique concrete
+120,ESTJ,AB,F,Experimental classical,estj f ab Experimental classical
+121,ESTJ,AB,M,avante garde,Estj m ab avante garde
+122,INTJ,AB,F,Drone kk,intj ab f Drone kk
+123,INTJ,AB,M,ambient jungle,Intj m ab ambient jungle
+124,ENTP,AB,F,electroneiric french,Entp f ab electroneiric french
+125,ENTP,AB,M,cinematic ambient,Entp m ab cinematic ambient
+126,ENTJ,AB,M,lucette bourdain,Entj m ab lucette bourdain
+127,ENTJ,AB,F,eliane radigue,Entj f ab eliane radigue
+128,INTP,AB,M,post metal,Intp m ab post metal
+129,INTP,AB,F,erik satie,Intp f ab erik satie
+130,ESFP,AB,F,hypnagogic,Esfp f ab hypnagogic
+131,ESFP,AB,M,,Esfp m ab
+132,ENFP,AB,F,Generative ambient,Enfp f ab Generative ambient

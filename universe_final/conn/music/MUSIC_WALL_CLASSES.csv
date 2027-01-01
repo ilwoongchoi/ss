@@ -1,0 +1,445 @@
+﻿장르쌍,벽수,축들,벽ID들
+(빈칸) <-> avante garde,2,"b1,b3",b1-114 b3-115
+(빈칸) <-> experimental classical,2,"b1,b3",b1-118 b3-114
+chamber pop <-> drum and bass,2,"b4,b6",b4-039 b6-015
+chamber pop <-> low roar,2,"b4,b6",b4-007 b6-007
+(빈칸) <-> adam bosarge,1,b7,b7-043
+(빈칸) <-> athlete,1,b7,b7-014
+(빈칸) <-> atmospheric dark metal,1,b2,b2-112
+(빈칸) <-> baroque,1,b5,b5-098
+(빈칸) <-> carbon based life forms,1,b3,b3-010
+(빈칸) <-> chamber pop,1,b1,b1-014
+(빈칸) <-> erik satie,1,b4,b4-006
+(빈칸) <-> ethereal wave,1,b6,b6-082
+(빈칸) <-> fantasy synth,1,b6,b6-087
+(빈칸) <-> gaussian curve,1,b2,b2-012
+(빈칸) <-> george winston,1,b6,b6-075
+(빈칸) <-> hauntology,1,b5,b5-107
+(빈칸) <-> hypnagogic,1,b4,b4-114
+(빈칸) <-> indie rock,1,b2,b2-105
+(빈칸) <-> indietronica,1,b7,b7-050
+(빈칸) <-> intelligent dance music,1,b5,b5-014
+(빈칸) <-> lewis capaldi,1,b7,b7-055
+(빈칸) <-> medieval ambient,1,b2,b2-117
+(빈칸) <-> neopsychedelia,1,b1,b1-106
+(빈칸) <-> progressive techno,1,b3,b3-107
+(빈칸) <-> retrowave,1,b4,b4-099
+(빈칸) <-> surf rock,1,b5,b5-103
+(빈칸) <-> trance,1,b6,b6-014
+(빈칸) <-> yellowbrick cinema,1,b4,b4-119
+acid jazz <-> binaural beats,1,b6,b6-072
+acid jazz <-> dungeon synth,1,b4,b4-096
+acid jazz <-> indie rock,1,b1,b1-104
+acid jazz <-> musique concrete,1,b5,b5-104
+acid jazz <-> neonu soul,1,b7,b7-040
+acid jazz <-> neopsychedelia,1,b2,b2-104
+acid jazz <-> nordic jazz,1,b3,b3-104
+adam bosarge <-> coldplay,1,b5,b5-043
+adam bosarge <-> dark ambient,1,b2,b2-041
+adam bosarge <-> deep tribal ambient,1,b4,b4-035
+adam bosarge <-> drum and bass,1,b3,b3-043
+adam bosarge <-> melodic house,1,b1,b1-042
+adam bosarge <-> richard skelton + generative ambient,1,b6,b6-011
+aeroambient <-> bon iver,1,b1,b1-092
+aeroambient <-> bonobo,1,b4,b4-085
+aeroambient <-> hazy,1,b7,b7-029
+aeroambient <-> new age cassette,1,b6,b6-093
+aeroambient <-> sufjan stevens,1,b5,b5-077
+aeroambient <-> thai postrock,1,b2,b2-093
+aeroambient <-> vapor wave,1,b3,b3-089
+ambient buddhism <-> bon iver,1,b6,b6-092
+ambient buddhism <-> instrumental rock,1,b4,b4-116
+ambient buddhism <-> musique concrete,1,b3,b3-120
+ambient buddhism <-> neofolk,1,b7,b7-060
+ambient buddhism <-> new age cassette,1,b1,b1-124
+ambient buddhism <-> nordic jazz,1,b5,b5-108
+ambient buddhism <-> pc music,1,b2,b2-124
+ambient jungle <-> deep tribal ambient,1,b6,b6-003
+ambient jungle <-> kosmiche berliner,1,b5,b5-003
+ambient jungle <-> low roar,1,b3,b3-003
+ambient jungle <-> lucette bourdain,1,b1,b1-002
+ambient jungle <-> post metal,1,b2,b2-001
+ambient jungle <-> richard skelton + generative ambient,1,b4,b4-003
+ambient jungle <-> tudor,1,b7,b7-003
+arab funk <-> athlete,1,b4,b4-070
+arab funk <-> atmospheric post rock,1,b6,b6-070
+arab funk <-> dark baroque pop,1,b3,b3-066
+arab funk <-> dark folk,1,b2,b2-068
+arab funk <-> erik satie,1,b7,b7-006
+arab funk <-> math rock,1,b5,b5-070
+arab funk <-> organic down tempo,1,b1,b1-070
+athlete <-> dj okawari,1,b6,b6-078
+athlete <-> improvisational piani + psytrance,1,b2,b2-076
+athlete <-> keane,1,b1,b1-078
+athlete <-> mogwai,1,b5,b5-078
+athlete <-> psybient,1,b3,b3-074
+atmospheric dark metal <-> dungeon synth,1,b5,b5-096
+atmospheric dark metal <-> gabor szabo,1,b7,b7-048
+atmospheric dark metal <-> instrumental rock,1,b3,b3-112
+atmospheric dark metal <-> jazz fusion,1,b6,b6-080
+atmospheric dark metal <-> musique concrete,1,b4,b4-112
+atmospheric dark metal <-> yann tiersen,1,b1,b1-112
+atmospheric post rock <-> baroque,1,b3,b3-098
+atmospheric post rock <-> dj okawari,1,b4,b4-102
+atmospheric post rock <-> dreamwave,1,b7,b7-038
+atmospheric post rock <-> experimental classical,1,b5,b5-102
+atmospheric post rock <-> japanese funk,1,b2,b2-100
+atmospheric post rock <-> surf rock,1,b1,b1-102
+avante garde <-> chinese ambient,1,b6,b6-083
+avante garde <-> hania rani,1,b7,b7-051
+avante garde <-> hauntology,1,b4,b4-115
+avante garde <-> retrowave,1,b5,b5-099
+avante garde <-> yann tiersen,1,b2,b2-113
+baroque <-> dark baroque pop,1,b6,b6-066
+baroque <-> dungeon synth,1,b2,b2-096
+baroque <-> gregorian chant,1,b7,b7-034
+baroque <-> neopsychedelia,1,b4,b4-098
+baroque <-> retrowave,1,b1,b1-098
+binaural beats <-> eliane radigue,1,b7,b7-008
+binaural beats <-> improvisational piani + psytrance,1,b3,b3-072
+binaural beats <-> indian space rock,1,b5,b5-072
+binaural beats <-> progressive rock,1,b4,b4-064
+binaural beats <-> psybient,1,b2,b2-072
+binaural beats <-> the verb,1,b1,b1-072
+boards of canada <-> desert space rock(desert 여자),1,b4,b4-023
+boards of canada <-> fantasy synth,1,b7,b7-023
+boards of canada <-> kosmiche berliner,1,b3,b3-019
+boards of canada <-> lewis capaldi,1,b6,b6-023
+boards of canada <-> low roar,1,b5,b5-007
+boards of canada <-> melodic house 투명 ben bohmer,1,b1,b1-022
+boards of canada <-> space rock,1,b2,b2-021
+bon iver <-> improvisational piani + psytrance,1,b5,b5-076
+bon iver <-> indian space rock,1,b3,b3-088
+bon iver <-> mogwai,1,b2,b2-092
+bon iver <-> space disco,1,b4,b4-084
+bon iver <-> tom odell,1,b7,b7-028
+bonobo <-> fantasy synth,1,b2,b2-085
+bonobo <-> gerard hendrie,1,b5,b5-069
+bonobo <-> medieval ambient,1,b6,b6-085
+bonobo <-> space disco,1,b1,b1-084
+bonobo <-> space rock,1,b7,b7-021
+bonobo <-> tycho,1,b3,b3-081
+broken beat <-> cinematic post rock,1,b1,b1-056
+broken beat <-> coldplay,1,b2,b2-057
+broken beat <-> dark ambient,1,b5,b5-041
+broken beat <-> folktronica,1,b4,b4-049
+broken beat <-> krautrock,1,b6,b6-025
+broken beat <-> radiohead,1,b3,b3-057
+broken beat <-> soundscape,1,b7,b7-057
+carbon based life forms <-> eliane radigue,1,b2,b2-008
+carbon based life forms <-> lucette bourdain,1,b4,b4-002
+carbon based life forms <-> melodic house,1,b6,b6-010
+carbon based life forms <-> polyphonic music palestrina,1,b5,b5-010
+carbon based life forms <-> psybient,1,b7,b7-010
+carbon based life forms <-> richard skelton + generative ambient,1,b1,b1-010
+chamber pop <-> deep house,1,b2,b2-037
+chamber pop <-> deep tribal ambient,1,b3,b3-035
+chamber pop <-> desert space rock(desert 여자),1,b5,b5-015
+chamber pop <-> dreamwave,1,b1,b1-038
+chamber pop <-> keane,1,b7,b7-015
+chamber pop <-> lewis capaldi,1,b5,b5-039
+chamber pop <-> richard skelton + generative ambient,1,b3,b3-011
+chamber pop <-> solfeggio,1,b2,b2-013
+chamber pop <-> surf rock,1,b7,b7-039
+chillstep <-> chillwave,1,b3,b3-032
+chillstep <-> deep house,1,b1,b1-036
+chillstep <-> dreamwave,1,b2,b2-036
+chillstep <-> electroneiric french,1,b6,b6-004
+chillstep <-> glitch,1,b5,b5-036
+chillstep <-> japanese funk,1,b7,b7-036
+chillstep <-> psychedelic stoner rock,1,b4,b4-036
+chillwave <-> cinematic ambient,1,b6,b6-000
+chillwave <-> dungeon synth,1,b7,b7-032
+chillwave <-> gabor szabo,1,b5,b5-032
+chillwave <-> gregorian chant,1,b2,b2-032
+chillwave <-> hammock,1,b1,b1-032
+chillwave <-> neonu soul,1,b4,b4-032
+chinese ambient <-> ethereal wave,1,b1,b1-082
+chinese ambient <-> fantasy synth,1,b3,b3-083
+chinese ambient <-> fleet foxes,1,b4,b4-083
+chinese ambient <-> kosmiche berliner,1,b7,b7-019
+chinese ambient <-> tudor,1,b5,b5-067
+chinese ambient <-> tycho,1,b2,b2-081
+choir music <-> cinematic orchestral,1,b4,b4-054
+choir music <-> intelligent dance music,1,b6,b6-030
+choir music <-> medieval ambient,1,b3,b3-058
+choir music <-> meditation ambient,1,b1,b1-062
+choir music <-> neofolk,1,b2,b2-060
+choir music <-> pc music,1,b7,b7-062
+choir music <-> trance,1,b5,b5-046
+cinematic ambient <-> electroneiric french,1,b3,b3-000
+cinematic ambient <-> electronic,1,b5,b5-000
+cinematic ambient <-> eliane radigue,1,b4,b4-000
+cinematic ambient <-> lucette bourdain,1,b2,b2-000
+cinematic ambient <-> post metal,1,b1,b1-000
+cinematic ambient <-> progressive rock,1,b7,b7-000
+cinematic orchestral <-> dreamwave,1,b5,b5-038
+cinematic orchestral <-> experimental classical,1,b7,b7-054
+cinematic orchestral <-> glitch,1,b2,b2-052
+cinematic orchestral <-> indietronica,1,b3,b3-050
+cinematic orchestral <-> lewis capaldi,1,b1,b1-054
+cinematic orchestral <-> melodic house 투명 ben bohmer,1,b6,b6-022
+cinematic post rock <-> gabor szabo,1,b4,b4-048
+cinematic post rock <-> medieval ambient,1,b2,b2-056
+cinematic post rock <-> musique concrete,1,b7,b7-056
+cinematic post rock <-> neofolk,1,b3,b3-056
+cinematic post rock <-> neonu soul,1,b5,b5-040
+cinematic post rock <-> stellardrone,1,b6,b6-024
+coldplay <-> hania rani,1,b4,b4-051
+coldplay <-> hauntology,1,b7,b7-059
+coldplay <-> medieval ambient,1,b1,b1-058
+coldplay <-> meditation ambient,1,b3,b3-059
+coldplay <-> slowcore,1,b6,b6-027
+cyberpunk <-> dark ambient,1,b3,b3-041
+cyberpunk <-> deep house,1,b4,b4-037
+cyberpunk <-> drum and bass,1,b2,b2-045
+cyberpunk <-> generative ambient + doomer,1,b7,b7-045
+cyberpunk <-> psychedelic stoner rock,1,b1,b1-044
+cyberpunk <-> radiohead,1,b5,b5-045
+cyberpunk <-> solfeggio,1,b6,b6-013
+dark ambient <-> drone kk,1,b6,b6-009
+dark ambient <-> hammock,1,b4,b4-033
+dark ambient <-> indie rock,1,b7,b7-041
+dark ambient <-> neonu soul,1,b1,b1-040
+dark baroque pop <-> ethereal wave,1,b5,b5-066
+dark baroque pop <-> lucette bourdain,1,b7,b7-002
+dark baroque pop <-> progressive rock,1,b2,b2-064
+dark baroque pop <-> psybient,1,b4,b4-066
+dark baroque pop <-> tudor,1,b1,b1-066
+dark folk <-> electroneiric french,1,b7,b7-004
+dark folk <-> gerard hendrie,1,b1,b1-068
+dark folk <-> improvisational piani + psytrance,1,b4,b4-068
+dark folk <-> japanese funk,1,b6,b6-068
+dark folk <-> progressive rock,1,b3,b3-064
+dark folk <-> space disco,1,b5,b5-068
+deep house <-> hammock,1,b3,b3-033
+deep house <-> indiefolk + george winston,1,b5,b5-037
+deep house <-> nu jazz,1,b7,b7-037
+deep house <-> parachutes,1,b6,b6-005
+deep tribal ambient <-> gregorian chant,1,b1,b1-034
+deep tribal ambient <-> hammock,1,b2,b2-033
+deep tribal ambient <-> hania rani,1,b5,b5-035
+deep tribal ambient <-> retrowave,1,b7,b7-035
+desert space rock(desert 여자) <-> hazy,1,b2,b2-029
+desert space rock(desert 여자) <-> intelligent dance music,1,b1,b1-030
+desert space rock(desert 여자) <-> meditation ambient,1,b6,b6-031
+desert space rock(desert 여자) <-> slowcore,1,b3,b3-027
+desert space rock(desert 여자) <-> thai postrock,1,b7,b7-031
+dj okawari <-> neopsychedelia,1,b3,b3-106
+dj okawari <-> nordic jazz,1,b2,b2-108
+dj okawari <-> pc music,1,b5,b5-110
+dj okawari <-> progressive techno,1,b1,b1-110
+dj okawari <-> trance,1,b7,b7-046
+dreamwave <-> erik satie,1,b6,b6-006
+dreamwave <-> gregorian chant,1,b3,b3-034
+dreamwave <-> trance,1,b4,b4-038
+drone kk <-> eliane radigue,1,b1,b1-008
+drone kk <-> krautrock,1,b5,b5-009
+drone kk <-> post metal,1,b4,b4-001
+drone kk <-> richard skelton + generative ambient,1,b2,b2-009
+drone kk <-> solfeggio,1,b3,b3-009
+drone kk <-> the verb,1,b7,b7-009
+drum and bass <-> meditation ambient,1,b5,b5-047
+drum and bass <-> progressive techno,1,b7,b7-047
+drum and bass <-> trance,1,b1,b1-046
+dungeon synth <-> ghibbli jazz,1,b1,b1-096
+dungeon synth <-> japanese funk,1,b3,b3-096
+dungeon synth <-> progressive rock,1,b6,b6-064
+electroneiric french <-> erik satie,1,b2,b2-004
+electroneiric french <-> gaussian curve,1,b4,b4-004
+electroneiric french <-> jeroen van veenm,1,b5,b5-004
+electroneiric french <-> parachutes,1,b1,b1-004
+electronic <-> gabor szabo,1,b6,b6-016
+electronic <-> jazz fusion,1,b7,b7-016
+electronic <-> jeroen van veenm,1,b3,b3-016
+electronic <-> pixel music,1,b2,b2-016
+electronic <-> stellardrone,1,b4,b4-016
+electronic <-> triphop,1,b1,b1-016
+eliane radigue <-> gaussian curve,1,b3,b3-008
+eliane radigue <-> neonu soul,1,b6,b6-008
+eliane radigue <-> stellardrone,1,b5,b5-008
+epic dungeon synth 기사도 괴도고양이 j <-> ethereal wave,1,b4,b4-082
+epic dungeon synth 기사도 괴도고양이 j <-> fleet foxes,1,b1,b1-090
+epic dungeon synth 기사도 괴도고양이 j <-> hypnagogic,1,b6,b6-090
+epic dungeon synth 기사도 괴도고양이 j <-> indian space rock,1,b2,b2-088
+epic dungeon synth 기사도 괴도고양이 j <-> mogwai,1,b3,b3-090
+epic dungeon synth 기사도 괴도고양이 j <-> polyphonic music palestrina,1,b7,b7-026
+epic dungeon synth 기사도 괴도고양이 j <-> psybient,1,b5,b5-074
+erik satie <-> low roar,1,b1,b1-006
+erik satie <-> lucette bourdain,1,b3,b3-002
+erik satie <-> melodic house 투명 ben bohmer,1,b5,b5-006
+ethereal wave <-> jazz fusion,1,b2,b2-080
+ethereal wave <-> math rock,1,b3,b3-082
+ethereal wave <-> pixel music,1,b7,b7-018
+experimental classical <-> instrumental rock,1,b2,b2-116
+experimental classical <-> math rock,1,b6,b6-086
+experimental classical <-> pc music,1,b4,b4-118
+fantasy synth <-> math rock,1,b1,b1-086
+fantasy synth <-> organic down tempo,1,b5,b5-071
+fantasy synth <-> thai postrock,1,b4,b4-087
+fleet foxes <-> george winston,1,b5,b5-075
+fleet foxes <-> hauntology,1,b6,b6-091
+fleet foxes <-> slowcore,1,b7,b7-027
+fleet foxes <-> thai postrock,1,b3,b3-091
+fleet foxes <-> vapor wave,1,b2,b2-089
+folktronica <-> gabor szabo,1,b1,b1-048
+folktronica <-> hammock,1,b5,b5-033
+folktronica <-> hania rani,1,b2,b2-049
+folktronica <-> indiefolk + george winston,1,b3,b3-049
+folktronica <-> triphop,1,b6,b6-017
+folktronica <-> yann tiersen,1,b7,b7-049
+gabor szabo <-> glitch,1,b3,b3-048
+gabor szabo <-> indietronica,1,b2,b2-048
+gaussian curve <-> improvisational piani + psytrance,1,b7,b7-012
+gaussian curve <-> psychedelic stoner rock,1,b6,b6-012
+gaussian curve <-> solfeggio,1,b1,b1-012
+gaussian curve <-> tom odell,1,b5,b5-012
+generative ambient + doomer <-> indie rock,1,b3,b3-105
+generative ambient + doomer <-> new age cassette,1,b5,b5-109
+generative ambient + doomer <-> nordic jazz,1,b1,b1-108
+generative ambient + doomer <-> nu jazz,1,b4,b4-101
+generative ambient + doomer <-> progressive techno,1,b2,b2-109
+generative ambient + doomer <-> sufjan stevens,1,b6,b6-077
+george winston <-> keane,1,b3,b3-075
+george winston <-> psybient,1,b1,b1-074
+george winston <-> richard skelton + generative ambient,1,b7,b7-011
+george winston <-> the verb,1,b2,b2-073
+george winston <-> tudor,1,b4,b4-067
+gerard hendrie <-> nu jazz,1,b6,b6-069
+gerard hendrie <-> organic down tempo,1,b2,b2-069
+gerard hendrie <-> parachutes,1,b7,b7-005
+gerard hendrie <-> starsailor,1,b3,b3-065
+gerard hendrie <-> sufjan stevens,1,b4,b4-069
+ghibbli jazz <-> hammock,1,b7,b7-033
+ghibbli jazz <-> indie rock,1,b4,b4-097
+ghibbli jazz <-> nu jazz,1,b3,b3-097
+ghibbli jazz <-> retrowave,1,b2,b2-097
+ghibbli jazz <-> starsailor,1,b6,b6-065
+ghibbli jazz <-> yann tiersen,1,b5,b5-097
+glitch <-> indiefolk + george winston,1,b1,b1-052
+glitch <-> instrumental rock,1,b7,b7-052
+glitch <-> jeroen van veenm,1,b6,b6-020
+glitch <-> neofolk,1,b4,b4-052
+gregorian chant <-> indietronica,1,b5,b5-034
+gregorian chant <-> lucette bourdain,1,b6,b6-002
+gregorian chant <-> melodic house,1,b4,b4-034
+hammock <-> post metal,1,b6,b6-001
+hania rani <-> indietronica,1,b1,b1-050
+hania rani <-> kosmiche berliner,1,b6,b6-019
+hania rani <-> lewis capaldi,1,b3,b3-051
+hauntology <-> hypnagogic,1,b1,b1-122
+hauntology <-> soundscape,1,b2,b2-121
+hauntology <-> yellowbrick cinema,1,b3,b3-123
+hazy <-> krautrock,1,b3,b3-025
+hazy <-> radiohead,1,b6,b6-029
+hazy <-> solfeggio,1,b5,b5-013
+hazy <-> space rock,1,b4,b4-021
+hazy <-> tom odell,1,b1,b1-028
+hypnagogic <-> medieval ambient,1,b7,b7-058
+hypnagogic <-> musique concrete,1,b2,b2-120
+hypnagogic <-> neopsychedelia,1,b5,b5-106
+hypnagogic <-> pc music,1,b3,b3-122
+improvisational piani + psytrance <-> nordic jazz,1,b6,b6-076
+improvisational piani + psytrance <-> sufjan stevens,1,b1,b1-076
+indian space rock <-> jazz fusion,1,b4,b4-080
+indian space rock <-> musique concrete,1,b6,b6-088
+indian space rock <-> stellardrone,1,b7,b7-024
+indian space rock <-> vapor wave,1,b1,b1-088
+indie rock <-> soundscape,1,b5,b5-105
+indie rock <-> the verb,1,b6,b6-073
+indiefolk + george winston <-> lewis capaldi,1,b2,b2-053
+indiefolk + george winston <-> medieval ambient,1,b7,b7-053
+indiefolk + george winston <-> radiohead,1,b4,b4-053
+indiefolk + george winston <-> space rock,1,b6,b6-021
+indietronica <-> medieval ambient,1,b4,b4-050
+indietronica <-> pixel music,1,b6,b6-018
+instrumental rock <-> japanese funk,1,b5,b5-100
+instrumental rock <-> medieval ambient,1,b1,b1-116
+instrumental rock <-> space disco,1,b6,b6-084
+intelligent dance music <-> melodic house 투명 ben bohmer,1,b4,b4-022
+intelligent dance music <-> mogwai,1,b7,b7-030
+intelligent dance music <-> polyphonic music palestrina,1,b3,b3-026
+intelligent dance music <-> tom odell,1,b2,b2-028
+japanese funk <-> nordic jazz,1,b4,b4-100
+japanese funk <-> nu jazz,1,b1,b1-100
+jazz fusion <-> progressive rock,1,b5,b5-064
+jazz fusion <-> space disco,1,b3,b3-080
+jazz fusion <-> tycho,1,b1,b1-080
+jeroen van veenm <-> melodic house 투명 ben bohmer,1,b2,b2-020
+jeroen van veenm <-> space disco,1,b7,b7-020
+jeroen van veenm <-> space rock,1,b1,b1-020
+jeroen van veenm <-> tom odell,1,b4,b4-020
+keane <-> organic down tempo,1,b4,b4-071
+keane <-> progressive techno,1,b6,b6-079
+keane <-> sufjan stevens,1,b2,b2-077
+keane <-> thai postrock,1,b5,b5-079
+kosmiche berliner <-> pixel music,1,b1,b1-018
+kosmiche berliner <-> slowcore,1,b4,b4-019
+kosmiche berliner <-> triphop,1,b2,b2-017
+krautrock <-> slowcore,1,b2,b2-025
+krautrock <-> stellardrone,1,b1,b1-024
+krautrock <-> triphop,1,b4,b4-017
+krautrock <-> vapor wave,1,b7,b7-025
+lewis capaldi <-> meditation ambient,1,b4,b4-055
+low roar <-> organic down tempo,1,b7,b7-007
+low roar <-> parachutes,1,b2,b2-005
+lucette bourdain <-> pixel music,1,b5,b5-002
+math rock <-> melodic house 투명 ben bohmer,1,b7,b7-022
+math rock <-> mogwai,1,b4,b4-086
+math rock <-> space disco,1,b2,b2-084
+medieval ambient <-> melodic house,1,b5,b5-042
+medieval ambient <-> new age cassette,1,b4,b4-117
+medieval ambient <-> nu jazz,1,b5,b5-101
+medieval ambient <-> polyphonic music palestrina,1,b6,b6-026
+medieval ambient <-> yann tiersen,1,b3,b3-113
+meditation ambient <-> radiohead,1,b2,b2-061
+meditation ambient <-> yellowbrick cinema,1,b7,b7-063
+melodic house <-> neonu soul,1,b2,b2-040
+melodic house <-> neopsychedelia,1,b7,b7-042
+melodic house <-> trance,1,b3,b3-042
+melodic house 투명 ben bohmer <-> pixel music,1,b3,b3-018
+mogwai <-> pc music,1,b6,b6-094
+mogwai <-> thai postrock,1,b1,b1-094
+musique concrete <-> soundscape,1,b1,b1-120
+neofolk <-> psychedelic stoner rock,1,b5,b5-044
+neofolk <-> radiohead,1,b1,b1-060
+neofolk <-> tom odell,1,b6,b6-028
+neonu soul <-> psychedelic stoner rock,1,b3,b3-040
+neopsychedelia <-> psybient,1,b6,b6-074
+new age cassette <-> radiohead,1,b7,b7-061
+new age cassette <-> soundscape,1,b3,b3-121
+new age cassette <-> yellowbrick cinema,1,b2,b2-125
+nordic jazz <-> psychedelic stoner rock,1,b7,b7-044
+nu jazz <-> surf rock,1,b2,b2-101
+organic down tempo <-> surf rock,1,b6,b6-071
+organic down tempo <-> tudor,1,b3,b3-067
+parachutes <-> post metal,1,b3,b3-001
+parachutes <-> solfeggio,1,b4,b4-005
+parachutes <-> space rock,1,b5,b5-005
+pc music <-> yellowbrick cinema,1,b1,b1-126
+pixel music <-> polyphonic music palestrina,1,b4,b4-018
+polyphonic music palestrina <-> slowcore,1,b1,b1-026
+polyphonic music palestrina <-> stellardrone,1,b2,b2-024
+post metal <-> starsailor,1,b7,b7-001
+post metal <-> triphop,1,b5,b5-001
+progressive rock <-> starsailor,1,b1,b1-064
+progressive techno <-> surf rock,1,b4,b4-103
+progressive techno <-> yellowbrick cinema,1,b5,b5-111
+psychedelic stoner rock <-> trance,1,b2,b2-044
+retrowave <-> surf rock,1,b3,b3-099
+retrowave <-> tudor,1,b6,b6-067
+richard skelton + generative ambient <-> slowcore,1,b5,b5-011
+solfeggio <-> sufjan stevens,1,b7,b7-013
+soundscape <-> vapor wave,1,b6,b6-089
+soundscape <-> yann tiersen,1,b4,b4-113
+space rock <-> triphop,1,b3,b3-017
+starsailor <-> the verb,1,b4,b4-065
+starsailor <-> tudor,1,b2,b2-065
+starsailor <-> tycho,1,b5,b5-065
+stellardrone <-> tom odell,1,b3,b3-024
+sufjan stevens <-> the verb,1,b3,b3-073
+thai postrock <-> yellowbrick cinema,1,b6,b6-095
+the verb <-> vapor wave,1,b5,b5-073
+triphop <-> tycho,1,b7,b7-017
+tycho <-> vapor wave,1,b4,b4-081
+tycho <-> yann tiersen,1,b6,b6-081
