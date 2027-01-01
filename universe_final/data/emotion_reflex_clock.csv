@@ -1,0 +1,17 @@
+﻿역할,방향,입구셀,입구시각,쌓임완료,입구활동,출구셀,출구시각,출구활동
+R1,당겨,1,00:22,2.3h,MUSIC CONCRETE,2,00:33,TOOL-ADJACENT Post metal compo
+R1,밀어,2,00:33,3.8h,TOOL-ADJACENT Post metal compo,1,00:22,MUSIC CONCRETE
+R2,당겨,17,03:22,2.3h,polar trekking,18,03:33,
+R2,밀어,18,03:33,3.8h,,17,03:22,polar trekking
+R3,당겨,33,06:22,3.8h,Art pop experimental compositi,34,06:33,베타닌 염색
+R3,밀어,34,06:33,3.8h,베타닌 염색,33,06:22,Art pop experimental compositi
+R4,당겨,49,09:22,3.8h,SYNTHWAVE ai c,50,09:33,체크 Folktronica composition
+R4,밀어,50,09:33,2.3h,체크 Folktronica composition,49,09:22,SYNTHWAVE ai c
+R5,당겨,65,12:22,3.8h,,66,12:33,Electropop composition
+R5,밀어,66,12:33,2.3h,Electropop composition,65,12:22,
+R6,당겨,81,15:22,3.8h,Progressive techno,82,15:33,
+R6,밀어,82,15:33,2.3h,,81,15:22,Progressive techno
+R7,당겨,97,18:22,3.8h,Space Rock without stoner comp,98,18:33,Indigotin 염색
+R7,밀어,98,18:33,3.8h,Indigotin 염색,97,18:22,Space Rock without stoner comp
+R8,당겨,113,21:45,2.3h,Ghibli adjacent,114,22:07,Laccainic Acid 염색
+R8,밀어,114,22:07,2.3h,Laccainic Acid 염색,113,21:45,Ghibli adjacent
