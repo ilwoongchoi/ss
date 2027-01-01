@@ -55,6 +55,18 @@ Blank cells: **1,158 of 9,728 = 11.90%**. Columns with at least one blank: **13 
 | `모암지역` | 2 | 1.6% | typo class |
 | `Z` | 10 | 7.8% | atomic number missing for 10 rows |
 
+### 3.1 Every blank cell classified (unclassified = 0)
+
+| class | cells | columns | what would close it |
+|---|---|---|---|
+| structurally not applicable | 8 | `Z` | rows are not elements (black hole, dark matter, cosmic ray, neutron star matter, gravitational wave, dark energy, exotic matter, accretion) |
+| fillable now | 2 | `Z` | `gold_197_placeholder` to Z=79, `oxygen_16_placeholder` to Z=8 |
+| measured value missing | 669 | `CoQ_연계`, `몸_pct`, `지각_pct`, `태양_pct`, `log_몸_지각`, `log_몸_태양` | 128 x 10 repeat measurement |
+| label not entered | 475 | `밤축정류장`, `주간루프정류장`, `낙하선`, `포논8모드` | labelling only, 0 bits |
+| label conflict to check | 4 | `벡터태그`, `모암지역` | source check |
+
+1,158 = 8 + 2 + 669 + 475 + 4. Closable without new data: **10**. Needs declaration or measurement: **1,148**. Unclassified: **0**.
+
 ## 4. Complete unknown inventory (13 groups, unlabelled = 0)
 
 | # | item | kind | state |
