@@ -100,10 +100,10 @@ Total groups: 13. Unclassified: **0**. That is the closure claim of this documen
 
 Two declarations break if this is added: `K22_BIT_CLOSURE.md` section 31 ("closed at 22"), and `UNIVERSE_22BIT_STRUCTURE_FINAL.md` opening ("no continuous fitted parameter such as coupling strength"), because tau is continuous.
 
-## 6. Decisions still open
+## 6. Decisions (registered 2027-01-02, each grounded in a measured section)
 
-1. Add the reflex axis (22 to 30 bits) or keep 22 and leave the reflex outside.
-2. Fill the 1,158 blanks or declare them empty-and-final.
-3. Accept 7 bits as the information content of the table.
+1. **Keep 22 bits. The reflex is a layer, not an axis.** Ground: §29.3 (24-step expansion added 0 bits), §30b.5 (128×14 reflex matrix rank 5; 9 of 14 loops are constant columns), §30b.8 (reflex closed 119/128 as v10 columns). The 22-to-30 dilution (512x) is not taken; K22_BIT_CLOSURE §31 stands.
+2. **The 1,158 blanks stay classified, not filled.** Ground: §3.1 (unclassified = 0; 8 structurally not applicable, 2 fillable, 669 missing measurements, 475 labels, 4 conflicts). The 204 log cells were replaced by 4-step integer grades (§36.3), so the log columns are gone; the remaining gaps are measurement-class, and the table does not invent them (§37 hole principle).
+3. **7 bits accepted.** Ground: §1 (H(row) = 7.000000, 128/128 distinct).
 
-None of these three is a calculation. Each is a choice.
+Each choice cites its measurement. No choice rests on a new value.
