@@ -1,0 +1,513 @@
+K10,layer_A,layer_B,bit,식별자_A,식별자_B,내용_A,내용_B
+0,0,1,0,ENTP×AB×M rh+ 동형,ENTP×AB×M rh- 동형,fracton,"africa fracton rufenium 2-ETHYL-3,5-DIMETHYLPYRAZINE"
+0,0,3,1,ENTP×AB×M rh+ 동형,ENTP×AB×M rh+ 이형,fracton,Technic Cumulic Calcisol
+0,1,2,1,ENTP×AB×M rh- 동형,ENTP×AB×M rh- 이형,"africa fracton rufenium 2-ETHYL-3,5-DIMETHYLPYRAZINE",Androgen (AR)
+0,2,3,0,ENTP×AB×M rh- 이형,ENTP×AB×M rh+ 이형,Androgen (AR),Technic Cumulic Calcisol
+1,0,1,0,INTP×AB×M rh+ 동형,INTP×AB×M rh- 동형,photon,linolenic acid
+1,0,3,1,INTP×AB×M rh+ 동형,INTP×AB×M rh+ 이형,photon,Humic Albic Arenosol
+1,1,2,1,INTP×AB×M rh- 동형,INTP×AB×M rh- 이형,linolenic acid,Glutamate (NMDA)
+1,2,3,0,INTP×AB×M rh- 이형,INTP×AB×M rh+ 이형,Glutamate (NMDA),Humic Albic Arenosol
+2,0,1,0,ENTJ×AB×M rh+ 동형,ENTJ×AB×M rh- 동형,Bogolon,udmurt ARABINOXYLAN
+2,0,3,1,ENTJ×AB×M rh+ 동형,ENTJ×AB×M rh+ 이형,Bogolon,Chromic Luvic Histosol
+2,1,2,1,ENTJ×AB×M rh- 동형,ENTJ×AB×M rh- 이형,udmurt ARABINOXYLAN,Glucocorticoid
+2,2,3,0,ENTJ×AB×M rh- 이형,ENTJ×AB×M rh+ 이형,Glucocorticoid,Chromic Luvic Histosol
+3,0,1,0,INTJ×AB×M rh+ 동형,INTJ×AB×M rh- 동형,hole plasmaron,glutamine
+3,0,3,1,INTJ×AB×M rh+ 동형,INTJ×AB×M rh+ 이형,hole plasmaron,Chromic Cumulic Lixisol
+3,1,2,1,INTJ×AB×M rh- 동형,INTJ×AB×M rh- 이형,glutamine,Glucocorticoid
+3,2,3,0,INTJ×AB×M rh- 이형,INTJ×AB×M rh+ 이형,Glucocorticoid,Chromic Cumulic Lixisol
+4,0,1,0,ENTP×AB×F rh+ 동형,ENTP×AB×F rh- 동형,polaron-,l-glutamate
+4,0,3,1,ENTP×AB×F rh+ 동형,ENTP×AB×F rh+ 이형,polaron-,Technic Albic Gleysol
+4,1,2,1,ENTP×AB×F rh- 동형,ENTP×AB×F rh- 이형,l-glutamate,mu-Opioid (MOR)
+4,2,3,0,ENTP×AB×F rh- 이형,ENTP×AB×F rh+ 이형,mu-Opioid (MOR),Technic Albic Gleysol
+5,0,1,0,ENFP×AB×M rh+ 동형,ENFP×AB×M rh- 동형,phimeson,theobromine 오른 bw 자기만족
+5,0,3,1,ENFP×AB×M rh+ 동형,ENFP×AB×M rh+ 이형,phimeson,Technic Petric Plinthosol
+5,1,2,1,ENFP×AB×M rh- 동형,ENFP×AB×M rh- 이형,theobromine 오른 bw 자기만족,Glucocorticoid
+5,2,3,0,ENFP×AB×M rh- 이형,ENFP×AB×M rh+ 이형,Glucocorticoid,Technic Petric Plinthosol
+6,0,1,0,INTP×AB×F rh+ 동형,INTP×AB×F rh- 동형,long-lived neutral kaon,SESAME SEED LIGNAN
+6,0,3,1,INTP×AB×F rh+ 동형,INTP×AB×F rh+ 이형,long-lived neutral kaon,Chromic Luvic Leptosol
+6,1,2,1,INTP×AB×F rh- 동형,INTP×AB×F rh- 이형,SESAME SEED LIGNAN,Dopamine (D5)
+6,2,3,0,INTP×AB×F rh- 이형,INTP×AB×F rh+ 이형,Dopamine (D5),Chromic Luvic Leptosol
+7,0,1,0,INFP×AB×M rh+ 동형,INFP×AB×M rh- 동형,hole polaron,GHEE BUTYRIC ACID
+7,0,3,1,INFP×AB×M rh+ 동형,INFP×AB×M rh+ 이형,hole polaron,Cutanic Petric Regosol
+7,1,2,1,INFP×AB×M rh- 동형,INFP×AB×M rh- 이형,GHEE BUTYRIC ACID,Glucocorticoid
+7,2,3,0,INFP×AB×M rh- 이형,INFP×AB×M rh+ 이형,Glucocorticoid,Cutanic Petric Regosol
+8,0,1,0,ENTJ×AB×F rh+ 동형,ENTJ×AB×F rh- 동형,phonon polariton,VANILLIN 발암
+8,0,3,1,ENTJ×AB×F rh+ 동형,ENTJ×AB×F rh+ 이형,phonon polariton,Ferric Luvic Arenosol
+8,1,2,1,ENTJ×AB×F rh- 동형,ENTJ×AB×F rh- 이형,VANILLIN 발암,Glucocorticoid
+8,2,3,0,ENTJ×AB×F rh- 이형,ENTJ×AB×F rh+ 이형,Glucocorticoid,Ferric Luvic Arenosol
+9,0,1,0,INTJ×AB×F rh+ 동형,INTJ×AB×F rh- 동형,polariton,PELARGONIDINE GLUCOSIDE
+9,0,3,1,INTJ×AB×F rh+ 동형,INTJ×AB×F rh+ 이형,polariton,Cutanic Petric Lixisol
+9,1,2,1,INTJ×AB×F rh- 동형,INTJ×AB×F rh- 이형,PELARGONIDINE GLUCOSIDE,Glucocorticoid
+9,2,3,0,INTJ×AB×F rh- 이형,INTJ×AB×F rh+ 이형,Glucocorticoid,Cutanic Petric Lixisol
+10,0,1,0,ENFJ×AB×M rh+ 동형,ENFJ×AB×M rh- 동형,-bc meson,pectin
+10,0,3,1,ENFJ×AB×M rh+ 동형,ENFJ×AB×M rh+ 이형,-bc meson,Stagnic Luvic Cryosol
+10,1,2,1,ENFJ×AB×M rh- 동형,ENFJ×AB×M rh- 이형,pectin,Glucocorticoid
+10,2,3,0,ENFJ×AB×M rh- 이형,ENFJ×AB×M rh+ 이형,Glucocorticoid,Stagnic Luvic Cryosol
+11,0,1,0,ENFP×AB×F rh+ 동형,ENFP×AB×F rh- 동형,Holon,FERULIC ACId 신맛
+11,0,3,1,ENFP×AB×F rh+ 동형,ENFP×AB×F rh+ 이형,Holon,Chromic Petric Kastanozem
+11,1,2,1,ENFP×AB×F rh- 동형,ENFP×AB×F rh- 이형,FERULIC ACId 신맛,Substance P (NK1R)
+11,2,3,0,ENFP×AB×F rh- 이형,ENFP×AB×F rh+ 이형,Substance P (NK1R),Chromic Petric Kastanozem
+12,0,1,0,INFJ×AB×M rh+ 동형,INFJ×AB×M rh- 동형,electron,RYE MEATBALL choline
+12,0,3,1,INFJ×AB×M rh+ 동형,INFJ×AB×M rh+ 이형,electron,Ferric Cumulic Gleysol
+12,1,2,1,INFJ×AB×M rh- 동형,INFJ×AB×M rh- 이형,RYE MEATBALL choline,Cannabinoid (CB1)
+12,2,3,0,INFJ×AB×M rh- 이형,INFJ×AB×M rh+ 이형,Cannabinoid (CB1),Ferric Cumulic Gleysol
+13,0,1,0,INFP×AB×F rh+ 동형,INFP×AB×F rh- 동형,neutral kaon,sesquiterpene lactone
+13,0,3,1,INFP×AB×F rh+ 동형,INFP×AB×F rh+ 이형,neutral kaon,Technic Petric Retisol
+13,1,2,1,INFP×AB×F rh- 동형,INFP×AB×F rh- 이형,sesquiterpene lactone,Glucocorticoid
+13,2,3,0,INFP×AB×F rh- 이형,INFP×AB×F rh+ 이형,Glucocorticoid,Technic Petric Retisol
+14,0,1,0,ESTP×AB×M rh+ 동형,ESTP×AB×M rh- 동형,cascade hyperon,globulin/isoflavone clay
+14,0,3,1,ESTP×AB×M rh+ 동형,ESTP×AB×M rh+ 이형,cascade hyperon,Technic Cumulic Plinthosol
+14,1,2,1,ESTP×AB×M rh- 동형,ESTP×AB×M rh- 이형,globulin/isoflavone clay,mu-Opioid (MOR)
+14,2,3,0,ESTP×AB×M rh- 이형,ESTP×AB×M rh+ 이형,mu-Opioid (MOR),Technic Cumulic Plinthosol
+15,0,1,0,ENFJ×AB×F rh+ 동형,ENFJ×AB×F rh- 동형,positive pion,indole 3 CARBINOL
+15,0,3,1,ENFJ×AB×F rh+ 동형,ENFJ×AB×F rh+ 이형,positive pion,Thionic Cumulic Alisol
+15,1,2,1,ENFJ×AB×F rh- 동형,ENFJ×AB×F rh- 이형,indole 3 CARBINOL,Estrogen (ERα/ERβ)
+15,2,3,0,ENFJ×AB×F rh- 이형,ENFJ×AB×F rh+ 이형,Estrogen (ERα/ERβ),Thionic Cumulic Alisol
+16,0,1,0,ENTP×A×M rh+ 동형,ENTP×A×M rh- 동형,glueball,peppermint menthol EPICATECHIN
+16,0,3,1,ENTP×A×M rh+ 동형,ENTP×A×M rh+ 이형,glueball,Oxyaquic Petric Calcisol
+16,1,2,1,ENTP×A×M rh- 동형,ENTP×A×M rh- 이형,peppermint menthol EPICATECHIN,Glucocorticoid
+16,2,3,0,ENTP×A×M rh- 이형,ENTP×A×M rh+ 이형,Glucocorticoid,Oxyaquic Petric Calcisol
+17,0,1,0,INTP×A×M rh+ 동형,INTP×A×M rh- 동형,tau anti neutrino,tobago dihydrocapsaicin 천천히 매워짐
+17,0,3,1,INTP×A×M rh+ 동형,INTP×A×M rh+ 이형,tau anti neutrino,Calcaric Albic Planosol
+17,1,2,1,INTP×A×M rh- 동형,INTP×A×M rh- 이형,tobago dihydrocapsaicin 천천히 매워짐,Acetylcholine (nAChR)
+17,2,3,0,INTP×A×M rh- 이형,INTP×A×M rh+ 이형,Acetylcholine (nAChR),Calcaric Albic Planosol
+18,0,1,0,ENTJ×A×M rh+ 동형,ENTJ×A×M rh- 동형,electron neutrino,GARLIC
+18,0,3,1,ENTJ×A×M rh+ 동형,ENTJ×A×M rh+ 이형,electron neutrino,Calcaric Albic Andosol
+18,1,2,1,ENTJ×A×M rh- 동형,ENTJ×A×M rh- 이형,GARLIC,Dopamine (D1/D2)
+18,2,3,0,ENTJ×A×M rh- 이형,ENTJ×A×M rh+ 이형,Dopamine (D1/D2),Calcaric Albic Andosol
+19,0,1,0,INTJ×A×M rh+ 동형,INTJ×A×M rh- 동형,W boson,gelatin BARIUM HESPERIDINE
+19,0,3,1,INTJ×A×M rh+ 동형,INTJ×A×M rh+ 이형,W boson,Calcaric Albic Retisol
+19,1,2,1,INTJ×A×M rh- 동형,INTJ×A×M rh- 이형,gelatin BARIUM HESPERIDINE,GABA (GABA-B)
+19,2,3,0,INTJ×A×M rh- 이형,INTJ×A×M rh+ 이형,GABA (GABA-B),Calcaric Albic Retisol
+20,0,1,0,ENTP×A×F rh+ 동형,ENTP×A×F rh- 동형,semi-Dirac electron,theaflevins
+20,0,3,1,ENTP×A×F rh+ 동형,ENTP×A×F rh+ 이형,semi-Dirac electron,Brunic Albic Solonetz
+20,1,2,1,ENTP×A×F rh- 동형,ENTP×A×F rh- 이형,theaflevins,mu-Opioid (MOR)
+20,2,3,0,ENTP×A×F rh- 이형,ENTP×A×F rh+ 이형,mu-Opioid (MOR),Brunic Albic Solonetz
+21,0,1,0,ENFP×A×M rh+ 동형,ENFP×A×M rh- 동형,D-meson,proanthocyanidin
+21,0,3,1,ENFP×A×M rh+ 동형,ENFP×A×M rh+ 이형,D-meson,Chromic Cumulic Planosol
+21,1,2,1,ENFP×A×M rh- 동형,ENFP×A×M rh- 이형,proanthocyanidin,mu-Opioid (MOR)
+21,2,3,0,ENFP×A×M rh- 이형,ENFP×A×M rh+ 이형,mu-Opioid (MOR),Chromic Cumulic Planosol
+22,0,1,0,INTP×A×F rh+ 동형,INTP×A×F rh- 동형,small polaron,guaiacol 압축
+22,0,3,1,INTP×A×F rh+ 동형,INTP×A×F rh+ 이형,small polaron,Chromic Luvic Regosol
+22,1,2,1,INTP×A×F rh- 동형,INTP×A×F rh- 이형,guaiacol 압축,Dopamine
+22,2,3,0,INTP×A×F rh- 이형,INTP×A×F rh+ 이형,Dopamine,Chromic Luvic Regosol
+23,0,1,0,INFP×A×M rh+ 동형,INFP×A×M rh- 동형,프로톤홀,hydrogen cyanide
+23,0,3,1,INFP×A×M rh+ 동형,INFP×A×M rh+ 이형,프로톤홀,Cutanic Petric Nitisol
+23,1,2,1,INFP×A×M rh- 동형,INFP×A×M rh- 이형,hydrogen cyanide,mu-Opioid (MOR)
+23,2,3,0,INFP×A×M rh- 이형,INFP×A×M rh+ 이형,mu-Opioid (MOR),Cutanic Petric Nitisol
+24,0,1,0,ENTJ×A×F rh+ 동형,ENTJ×A×F rh- 동형,polaron+,ANCHOVY TAURINE 왼쪽에서 탁한거 정방향으로 내려오는 중간의 명료함
+24,0,3,1,ENTJ×A×F rh+ 동형,ENTJ×A×F rh+ 이형,polaron+,Technic Petric Gleysol
+24,1,2,1,ENTJ×A×F rh- 동형,ENTJ×A×F rh- 이형,ANCHOVY TAURINE 왼쪽에서 탁한거 정방향으로 내려오는 중간의 명료함,mu-Opioid (MOR)
+24,2,3,0,ENTJ×A×F rh- 이형,ENTJ×A×F rh+ 이형,mu-Opioid (MOR),Technic Petric Gleysol
+25,0,1,0,INTJ×A×F rh+ 동형,INTJ×A×F rh- 동형,Leviton,folic acid
+25,0,3,1,INTJ×A×F rh+ 동형,INTJ×A×F rh+ 이형,Leviton,Cutanic Cumulic Leptosol
+25,1,2,1,INTJ×A×F rh- 동형,INTJ×A×F rh- 이형,folic acid,Dopamine (D2)
+25,2,3,0,INTJ×A×F rh- 이형,INTJ×A×F rh+ 이형,Dopamine (D2),Cutanic Cumulic Leptosol
+26,0,1,0,ENFJ×A×M rh+ 동형,ENFJ×A×M rh- 동형,down quark,betanin
+26,0,3,1,ENFJ×A×M rh+ 동형,ENFJ×A×M rh+ 이형,down quark,Sodic Albic Umbrisol
+26,1,2,1,ENFJ×A×M rh- 동형,ENFJ×A×M rh- 이형,betanin,GABA (GABA-B)
+26,2,3,0,ENFJ×A×M rh- 이형,ENFJ×A×M rh+ 이형,GABA (GABA-B),Sodic Albic Umbrisol
+27,0,1,0,ENFP×A×F rh+ 동형,ENFP×A×F rh- 동형,antihelium,ASTAXANTHIN
+27,0,3,1,ENFP×A×F rh+ 동형,ENFP×A×F rh+ 이형,antihelium,Oxyaquic Cumulic Gypsisol
+27,1,2,1,ENFP×A×F rh- 동형,ENFP×A×F rh- 이형,ASTAXANTHIN,Acetylcholine
+27,2,3,0,ENFP×A×F rh- 이형,ENFP×A×F rh+ 이형,Acetylcholine,Oxyaquic Cumulic Gypsisol
+28,0,1,0,INFJ×A×M rh+ 동형,INFJ×A×M rh- 동형,up quark,cobalamin 핫핑크
+28,0,3,1,INFJ×A×M rh+ 동형,INFJ×A×M rh+ 이형,up quark,Sodic Albic Acrisol
+28,1,2,1,INFJ×A×M rh- 동형,INFJ×A×M rh- 이형,cobalamin 핫핑크,Glutamate (NMDA)
+28,2,3,0,INFJ×A×M rh- 이형,INFJ×A×M rh+ 이형,Glutamate (NMDA),Sodic Albic Acrisol
+29,0,1,0,INFP×A×F rh+ 동형,INFP×A×F rh- 동형,원문 PDF에 별도 매핑 없음,alpha carotene 스트레스-> 쾌락 충동 분기
+29,0,3,1,INFP×A×F rh+ 동형,INFP×A×F rh+ 이형,원문 PDF에 별도 매핑 없음,Garbic Technosol (앙골라)
+29,1,2,1,INFP×A×F rh- 동형,INFP×A×F rh- 이형,alpha carotene 스트레스-> 쾌락 충동 분기,Glucocorticoid
+29,2,3,0,INFP×A×F rh- 이형,INFP×A×F rh+ 이형,Glucocorticoid,Garbic Technosol (앙골라)
+30,0,1,0,ESTP×A×M rh+ 동형,ESTP×A×M rh- 동형,bottom quark,rutin
+30,0,3,1,ESTP×A×M rh+ 동형,ESTP×A×M rh+ 이형,bottom quark,Technic Petric Cryosol
+30,1,2,1,ESTP×A×M rh- 동형,ESTP×A×M rh- 이형,rutin,Glutamate (NMDA)
+30,2,3,0,ESTP×A×M rh- 이형,ESTP×A×M rh+ 이형,Glutamate (NMDA),Technic Petric Cryosol
+31,0,1,0,ENFJ×A×F rh+ 동형,ENFJ×A×F rh- 동형,bipolaron,NARINGENIN
+31,0,3,1,ENFJ×A×F rh+ 동형,ENFJ×A×F rh+ 이형,bipolaron,Stagnic Petric Durisol
+31,1,2,1,ENFJ×A×F rh- 동형,ENFJ×A×F rh- 이형,NARINGENIN,mu-Opioid (MOR)
+31,2,3,0,ENFJ×A×F rh- 이형,ENFJ×A×F rh+ 이형,mu-Opioid (MOR),Stagnic Petric Durisol
+32,0,1,0,ISTP×A×M rh+ 동형,ISTP×A×M rh- 동형,anyon,ethyl 2 mehtylutanoate 가짜 냄새
+32,0,3,1,ISTP×A×M rh+ 동형,ISTP×A×M rh+ 이형,anyon,Thionic Albic Phaeozem
+32,1,2,1,ISTP×A×M rh- 동형,ISTP×A×M rh- 이형,ethyl 2 mehtylutanoate 가짜 냄새,Acetylcholine (nAChR)
+32,2,3,0,ISTP×A×M rh- 이형,ISTP×A×M rh+ 이형,Acetylcholine (nAChR),Thionic Albic Phaeozem
+33,0,1,0,INFJ×A×F rh+ 동형,INFJ×A×F rh- 동형,W+,jollof rice lotaustralin
+33,0,3,1,INFJ×A×F rh+ 동형,INFJ×A×F rh+ 이형,W+,Sodic Petric Solonetz
+33,1,2,1,INFJ×A×F rh- 동형,INFJ×A×F rh- 이형,jollof rice lotaustralin,Dopamine (D2)
+33,2,3,0,INFJ×A×F rh- 이형,INFJ×A×F rh+ 이형,Dopamine (D2),Sodic Petric Solonetz
+34,0,1,0,ESTP×A×F rh+ 동형,ESTP×A×F rh- 동형,polaron (plasmon?),acetic acid 똥꼬 다친데 2008년
+34,0,3,1,ESTP×A×F rh+ 동형,ESTP×A×F rh+ 이형,polaron (plasmon?),Cutanic Albic Lixisol
+34,1,2,1,ESTP×A×F rh- 동형,ESTP×A×F rh- 이형,acetic acid 똥꼬 다친데 2008년,Glucocorticoid
+34,2,3,0,ESTP×A×F rh- 이형,ESTP×A×F rh+ 이형,Glucocorticoid,Cutanic Albic Lixisol
+35,0,1,0,ESTJ×A×M rh+ 동형,ESTJ×A×M rh- 동형,원문 PDF에 별도 매핑 없음,arachidonic acid
+35,0,3,1,ESTJ×A×M rh+ 동형,ESTJ×A×M rh+ 이형,원문 PDF에 별도 매핑 없음,Escalic Anthrosol (안다만)
+35,1,2,1,ESTJ×A×M rh- 동형,ESTJ×A×M rh- 이형,arachidonic acid,mu-Opioid (MOR)
+35,2,3,0,ESTJ×A×M rh- 이형,ESTJ×A×M rh+ 이형,mu-Opioid (MOR),Escalic Anthrosol (안다만)
+36,0,1,0,ISTP×A×F rh+ 동형,ISTP×A×F rh- 동형,bottomonium upsilon meson,BERBERINE
+36,0,3,1,ISTP×A×F rh+ 동형,ISTP×A×F rh+ 이형,bottomonium upsilon meson,Technic Albic Cryosol
+36,1,2,1,ISTP×A×F rh- 동형,ISTP×A×F rh- 이형,BERBERINE,mu-Opioid (MOR)
+36,2,3,0,ISTP×A×F rh- 이형,ISTP×A×F rh+ 이형,mu-Opioid (MOR),Technic Albic Cryosol
+37,0,1,0,ISTJ×A×M rh+ 동형,ISTJ×A×M rh- 동형,muon,high amylasedurumwheat gluten complex amylose
+37,0,3,1,ISTJ×A×M rh+ 동형,ISTJ×A×M rh+ 이형,muon,Salic Albic Fluvisol
+37,1,2,1,ISTJ×A×M rh- 동형,ISTJ×A×M rh- 이형,high amylasedurumwheat gluten complex amylose,Acetylcholine (nAChR)
+37,2,3,0,ISTJ×A×M rh- 이형,ISTJ×A×M rh+ 이형,Acetylcholine (nAChR),Salic Albic Fluvisol
+38,0,1,0,ESTJ×A×F rh+ 동형,ESTJ×A×F rh- 동형,surface phonon polariton,CATECHIN
+38,0,3,1,ESTJ×A×F rh+ 동형,ESTJ×A×F rh+ 이형,surface phonon polariton,Chromic Petric Andosol
+38,1,2,1,ESTJ×A×F rh- 동형,ESTJ×A×F rh- 이형,CATECHIN,mu-Opioid (MOR)
+38,2,3,0,ESTJ×A×F rh- 이형,ESTJ×A×F rh+ 이형,mu-Opioid (MOR),Chromic Petric Andosol
+39,0,1,0,ESFP×A×M rh+ 동형,ESFP×A×M rh- 동형,+dislon,APIGENIN
+39,0,3,1,ESFP×A×M rh+ 동형,ESFP×A×M rh+ 이형,+dislon,Chromic Petric Technosol
+39,1,2,1,ESFP×A×M rh- 동형,ESFP×A×M rh- 이형,APIGENIN,Dopamine (D1)
+39,2,3,0,ESFP×A×M rh- 이형,ESFP×A×M rh+ 이형,Dopamine (D1),Chromic Petric Technosol
+40,0,1,0,ISTJ×A×F rh+ 동형,ISTJ×A×F rh- 동형,phason / Stonewall Jackson (bulk longitudinal optical phonon),SODIUM DIPHOSPHATE
+40,0,3,1,ISTJ×A×F rh+ 동형,ISTJ×A×F rh+ 이형,phason / Stonewall Jackson (bulk longitudinal optical phonon),Ferric Ferralsol
+40,1,2,1,ISTJ×A×F rh- 동형,ISTJ×A×F rh- 이형,SODIUM DIPHOSPHATE,Noradrenaline (α/β)
+40,2,3,0,ISTJ×A×F rh- 이형,ISTJ×A×F rh+ 이형,Noradrenaline (α/β),Ferric Ferralsol
+41,0,1,0,ISFP×A×M rh+ 동형,ISFP×A×M rh- 동형,plasmariton,new guinea calcium oxalate
+41,0,3,1,ISFP×A×M rh+ 동형,ISFP×A×M rh+ 이형,plasmariton,Petric Calcisol
+41,1,2,1,ISFP×A×M rh- 동형,ISFP×A×M rh- 이형,new guinea calcium oxalate,Glucocorticoid
+41,2,3,0,ISFP×A×M rh- 이형,ISFP×A×M rh+ 이형,Glucocorticoid,Petric Calcisol
+42,0,1,0,ESFP×A×F rh+ 동형,ESFP×A×F rh- 동형,neutral D meson,TRANS PICEID
+42,0,3,1,ESFP×A×F rh+ 동형,ESFP×A×F rh+ 이형,neutral D meson,Chromic Petric Fluvisol
+42,1,2,1,ESFP×A×F rh- 동형,ESFP×A×F rh- 이형,TRANS PICEID,Glucocorticoid
+42,2,3,0,ESFP×A×F rh- 이형,ESFP×A×F rh+ 이형,Glucocorticoid,Chromic Petric Fluvisol
+43,0,1,0,ESFJ×A×M rh+ 동형,ESFJ×A×M rh- 동형,antineutron,acetic acid
+43,0,3,1,ESFJ×A×M rh+ 동형,ESFJ×A×M rh+ 이형,antineutron,Sodic Petric Gypsisol
+43,1,2,1,ESFJ×A×M rh- 동형,ESFJ×A×M rh- 이형,acetic acid,Glutamate (NMDA)
+43,2,3,0,ESFJ×A×M rh- 이형,ESFJ×A×M rh+ 이형,Glutamate (NMDA),Sodic Petric Gypsisol
+44,0,1,0,ISFP×A×F rh+ 동형,ISFP×A×F rh- 동형,antitriton,calcium phosphate
+44,0,3,1,ISFP×A×F rh+ 동형,ISFP×A×F rh+ 이형,antitriton,Oxyaquic Luvic Gypsisol
+44,1,2,1,ISFP×A×F rh- 동형,ISFP×A×F rh- 이형,calcium phosphate,Cannabinoid (CB1)
+44,2,3,0,ISFP×A×F rh- 이형,ISFP×A×F rh+ 이형,Cannabinoid (CB1),Oxyaquic Luvic Gypsisol
+45,0,1,0,ESFJ×A×F rh+ 동형,ESFJ×A×F rh- 동형,fracton sub-dimensional particle,cysteine 황냄새
+45,0,3,1,ESFJ×A×F rh+ 동형,ESFJ×A×F rh+ 이형,fracton sub-dimensional particle,Ferric Luvic Phaeozem
+45,1,2,1,ESFJ×A×F rh- 동형,ESFJ×A×F rh- 이형,cysteine 황냄새,Dopamine
+45,2,3,0,ESFJ×A×F rh- 이형,ESFJ×A×F rh+ 이형,Dopamine,Ferric Luvic Phaeozem
+46,0,1,0,ISFJ×A×M rh+ 동형,ISFJ×A×M rh- 동형,B-zero meson,COUSCOUS betalain 공간이 보일듯밀듯힌 환영
+46,0,3,1,ISFJ×A×M rh+ 동형,ISFJ×A×M rh+ 이형,B-zero meson,Technic Petric Vertisol
+46,1,2,1,ISFJ×A×M rh- 동형,ISFJ×A×M rh- 이형,COUSCOUS betalain 공간이 보일듯밀듯힌 환영,Acetylcholine (nAChR)
+46,2,3,0,ISFJ×A×M rh- 이형,ISFJ×A×M rh+ 이형,Acetylcholine (nAChR),Technic Petric Vertisol
+47,0,1,0,ISFJ×A×F rh+ 동형,ISFJ×A×F rh- 동형,configuron,TOCOTRIENOL
+47,0,3,1,ISFJ×A×F rh+ 동형,ISFJ×A×F rh+ 이형,configuron,Chromic Luvic Durisol
+47,1,2,1,ISFJ×A×F rh- 동형,ISFJ×A×F rh- 이형,TOCOTRIENOL,Dopamine (D2)
+47,2,3,0,ISFJ×A×F rh- 이형,ISFJ×A×F rh+ 이형,Dopamine (D2),Chromic Luvic Durisol
+48,0,1,0,ENTP×O×M rh+ 동형,ENTP×O×M rh- 동형,원문 PDF에 별도 매핑 없음,glucose2프로부족한 밥느낌.뭐랑먿어도 맛이 다달라져. 백지
+48,0,3,1,ENTP×O×M rh+ 동형,ENTP×O×M rh+ 이형,원문 PDF에 별도 매핑 없음,Irragric Anthrosol (두바이 글루코스)
+48,1,2,1,ENTP×O×M rh- 동형,ENTP×O×M rh- 이형,glucose2프로부족한 밥느낌.뭐랑먿어도 맛이 다달라져. 백지,Acetylcholine
+48,2,3,0,ENTP×O×M rh- 이형,ENTP×O×M rh+ 이형,Acetylcholine,Irragric Anthrosol (두바이 글루코스)
+49,0,1,0,INTP×O×M rh+ 동형,INTP×O×M rh- 동형,tau neutrino,inosine diphosphate
+49,0,3,1,INTP×O×M rh+ 동형,INTP×O×M rh+ 이형,tau neutrino,Technic Albic Durisol
+49,1,2,1,INTP×O×M rh- 동형,INTP×O×M rh- 이형,inosine diphosphate,Glucocorticoid
+49,2,3,0,INTP×O×M rh- 이형,INTP×O×M rh+ 이형,Glucocorticoid,Technic Albic Durisol
+50,0,1,0,ENTJ×O×M rh+ 동형,ENTJ×O×M rh- 동형,km oo (bulk longitudinal acoustic phonon),"phaseolin Ca3( Sr1, Ac"
+50,0,3,1,ENTJ×O×M rh+ 동형,ENTJ×O×M rh+ 이형,km oo (bulk longitudinal acoustic phonon),Calcaric Chernozem
+50,1,2,1,ENTJ×O×M rh- 동형,ENTJ×O×M rh- 이형,"phaseolin Ca3( Sr1, Ac",Dopamine (D1/D2)
+50,2,3,0,ENTJ×O×M rh- 이형,ENTJ×O×M rh+ 이형,Dopamine (D1/D2),Calcaric Chernozem
+51,0,1,0,INTJ×O×M rh+ 동형,INTJ×O×M rh- 동형,원문 PDF에 별도 매핑 없음,hydroxytyrosol extravirgin oliveoil
+51,0,3,1,INTJ×O×M rh+ 동형,INTJ×O×M rh+ 이형,원문 PDF에 별도 매핑 없음,Gelic Cryosol 3단 (알바니아)
+51,1,2,1,INTJ×O×M rh- 동형,INTJ×O×M rh- 이형,hydroxytyrosol extravirgin oliveoil,Substance P (NK1R)
+51,2,3,0,INTJ×O×M rh- 이형,INTJ×O×M rh+ 이형,Substance P (NK1R),Gelic Cryosol 3단 (알바니아)
+52,0,1,0,ENTP×O×F rh+ 동형,ENTP×O×F rh- 동형,phimeson (exciton),rosemarinic acid
+52,0,3,1,ENTP×O×F rh+ 동형,ENTP×O×F rh+ 이형,phimeson (exciton),Technic Petric Anthrosol
+52,1,2,1,ENTP×O×F rh- 동형,ENTP×O×F rh- 이형,rosemarinic acid,CCK (CCK1/CCK2)
+52,2,3,0,ENTP×O×F rh- 이형,ENTP×O×F rh+ 이형,CCK (CCK1/CCK2),Technic Petric Anthrosol
+53,0,1,0,ENFP×O×M rh+ 동형,ENFP×O×M rh- 동형,프로톤,egg-ovalbumin/gluten crosslinking
+53,0,3,1,ENFP×O×M rh+ 동형,ENFP×O×M rh+ 이형,프로톤,Humic Albic Nitisol
+53,1,2,1,ENFP×O×M rh- 동형,ENFP×O×M rh- 이형,egg-ovalbumin/gluten crosslinking,Acetylcholine (nAChR)
+53,2,3,0,ENFP×O×M rh- 이형,ENFP×O×M rh+ 이형,Acetylcholine (nAChR),Humic Albic Nitisol
+54,0,1,0,INTP×O×F rh+ 동형,INTP×O×F rh- 동형,neutral pion,FERMENTED BEET SAUERKRAUT DUMPLING PICKLE PELARGONIDINE RUTINOSIDE
+54,0,3,1,INTP×O×F rh+ 동형,INTP×O×F rh+ 이형,neutral pion,Chromic Petric Alisol
+54,1,2,1,INTP×O×F rh- 동형,INTP×O×F rh- 이형,FERMENTED BEET SAUERKRAUT DUMPLING PICKLE PELARGONIDINE RUTINOSIDE,Glucocorticoid
+54,2,3,0,INTP×O×F rh- 이형,INTP×O×F rh+ 이형,Glucocorticoid,Chromic Petric Alisol
+55,0,1,0,INFP×O×M rh+ 동형,INFP×O×M rh- 동형,hopfion,ESTRAGOLE BASIL
+55,0,3,1,INFP×O×M rh+ 동형,INFP×O×M rh+ 이형,hopfion,Technic Cumulic Histosol
+55,1,2,1,INFP×O×M rh- 동형,INFP×O×M rh- 이형,ESTRAGOLE BASIL,Glucocorticoid
+55,2,3,0,INFP×O×M rh- 이형,INFP×O×M rh+ 이형,Glucocorticoid,Technic Cumulic Histosol
+56,0,1,0,ENTJ×O×F rh+ 동형,ENTJ×O×F rh- 동형,omega meson,lauric acid
+56,0,3,1,ENTJ×O×F rh+ 동형,ENTJ×O×F rh+ 이형,omega meson,Technic Luvic Acrisol
+56,1,2,1,ENTJ×O×F rh- 동형,ENTJ×O×F rh- 이형,lauric acid,Dopamine
+56,2,3,0,ENTJ×O×F rh- 이형,ENTJ×O×F rh+ 이형,Dopamine,Technic Luvic Acrisol
+57,0,1,0,INTJ×O×F rh+ 동형,INTJ×O×F rh- 동형,large polaron,d chiro inositol
+57,0,3,1,INTJ×O×F rh+ 동형,INTJ×O×F rh+ 이형,large polaron,Chromic Cumulic Regosol
+57,1,2,1,INTJ×O×F rh- 동형,INTJ×O×F rh- 이형,d chiro inositol,Acetylcholine
+57,2,3,0,INTJ×O×F rh- 이형,INTJ×O×F rh+ 이형,Acetylcholine,Chromic Cumulic Regosol
+58,0,1,0,ENFJ×O×M rh+ 동형,ENFJ×O×M rh- 동형,antideuteron,UGALI stiff maize flour coconut rice GIBBERELLIN
+58,0,3,1,ENFJ×O×M rh+ 동형,ENFJ×O×M rh+ 이형,antideuteron,Oxyaquic Albic Gypsisol
+58,1,2,1,ENFJ×O×M rh- 동형,ENFJ×O×M rh- 이형,UGALI stiff maize flour coconut rice GIBBERELLIN,Dopamine (D1)
+58,2,3,0,ENFJ×O×M rh- 이형,ENFJ×O×M rh+ 이형,Dopamine (D1),Oxyaquic Albic Gypsisol
+59,0,1,0,ENFP×O×F rh+ 동형,ENFP×O×F rh- 동형,원문 PDF에 별도 매핑 없음,proanthocyanidine caco3 blueantigree gluon 상대방을 속임/스트레스/d축물질부여
+59,0,3,1,ENFP×O×F rh+ 동형,ENFP×O×F rh+ 이형,원문 PDF에 별도 매핑 없음,Urbic Anthrosol (영국)
+59,1,2,1,ENFP×O×F rh- 동형,ENFP×O×F rh- 이형,proanthocyanidine caco3 blueantigree gluon 상대방을 속임/스트레스/d축물질부여,Dopamine (D2)
+59,2,3,0,ENFP×O×F rh- 이형,ENFP×O×F rh+ 이형,Dopamine (D2),Urbic Anthrosol (영국)
+60,0,1,0,INFJ×O×M rh+ 동형,INFJ×O×M rh- 동형,strange,leone(GAMBIA) - CIS PICEID(coumaric acid)
+60,0,3,1,INFJ×O×M rh+ 동형,INFJ×O×M rh+ 이형,strange,Sodic Albic Plinthosol
+60,1,2,1,INFJ×O×M rh- 동형,INFJ×O×M rh- 이형,leone(GAMBIA) - CIS PICEID(coumaric acid),GABA (GABA-B)
+60,2,3,0,INFJ×O×M rh- 이형,INFJ×O×M rh+ 이형,GABA (GABA-B),Sodic Albic Plinthosol
+61,0,1,0,INFP×O×F rh+ 동형,INFP×O×F rh- 동형,원문 PDF에 별도 매핑 없음,green anti blue gluon ellagitannin
+61,0,3,1,INFP×O×F rh+ 동형,INFP×O×F rh+ 이형,원문 PDF에 별도 매핑 없음,Terric Anthrosol (조지아)
+61,1,2,1,INFP×O×F rh- 동형,INFP×O×F rh- 이형,green anti blue gluon ellagitannin,Cannabinoid (CB1)
+61,2,3,0,INFP×O×F rh- 이형,INFP×O×F rh+ 이형,Cannabinoid (CB1),Terric Anthrosol (조지아)
+62,0,1,0,ESTP×O×M rh+ 동형,ESTP×O×M rh- 동형,antiproton,alpha pinene
+62,0,3,1,ESTP×O×M rh+ 동형,ESTP×O×M rh+ 이형,antiproton,Humic Albic Leptosol
+62,1,2,1,ESTP×O×M rh- 동형,ESTP×O×M rh- 이형,alpha pinene,Acetylcholine (nAChR)
+62,2,3,0,ESTP×O×M rh- 이형,ESTP×O×M rh+ 이형,Acetylcholine (nAChR),Humic Albic Leptosol
+63,0,1,0,ENFJ×O×F rh+ 동형,ENFJ×O×F rh- 동형,soliton,MALTODEXTRIN
+63,0,3,1,ENFJ×O×F rh+ 동형,ENFJ×O×F rh+ 이형,soliton,Chromic Luvic Luvisol
+63,1,2,1,ENFJ×O×F rh- 동형,ENFJ×O×F rh- 이형,MALTODEXTRIN,Dopamine
+63,2,3,0,ENFJ×O×F rh- 이형,ENFJ×O×F rh+ 이형,Dopamine,Chromic Luvic Luvisol
+64,0,1,0,ISTP×O×M rh+ 동형,ISTP×O×M rh- 동형,Pine's demon,EUGENOL 페오니딘 지브
+64,0,3,1,ISTP×O×M rh+ 동형,ISTP×O×M rh+ 이형,Pine's demon,Brunic Albic Kastanozem
+64,1,2,1,ISTP×O×M rh- 동형,ISTP×O×M rh- 이형,EUGENOL 페오니딘 지브,Substance P (NK1R)
+64,2,3,0,ISTP×O×M rh- 이형,ISTP×O×M rh+ 이형,Substance P (NK1R),Brunic Albic Kastanozem
+65,0,1,0,INFJ×O×F rh+ 동형,INFJ×O×F rh- 동형,전자 안티뉴트리노,linamarin/gelatinised amylose
+65,0,3,1,INFJ×O×F rh+ 동형,INFJ×O×F rh+ 이형,전자 안티뉴트리노,Chromic Albic Gleysol
+65,1,2,1,INFJ×O×F rh- 동형,INFJ×O×F rh- 이형,linamarin/gelatinised amylose,Progesterone (PR)
+65,2,3,0,INFJ×O×F rh- 이형,INFJ×O×F rh+ 이형,Progesterone (PR),Chromic Albic Gleysol
+66,0,1,0,ESTP×O×F rh+ 동형,ESTP×O×F rh- 동형,eta-c meson,limonene/ oleocanthatl
+66,0,3,1,ESTP×O×F rh+ 동형,ESTP×O×F rh+ 이형,eta-c meson,Brunic Luvic Vitrisol
+66,1,2,1,ESTP×O×F rh- 동형,ESTP×O×F rh- 이형,limonene/ oleocanthatl,Dopamine (D1)
+66,2,3,0,ESTP×O×F rh- 이형,ESTP×O×F rh+ 이형,Dopamine (D1),Brunic Luvic Vitrisol
+67,0,1,0,ESTJ×O×M rh+ 동형,ESTJ×O×M rh- 동형,Z boson,fructose
+67,0,3,1,ESTJ×O×M rh+ 동형,ESTJ×O×M rh+ 이형,Z boson,Chromic Albic Alisol
+67,1,2,1,ESTJ×O×M rh- 동형,ESTJ×O×M rh- 이형,fructose,Glutamate (NMDA)
+67,2,3,0,ESTJ×O×M rh- 이형,ESTJ×O×M rh+ 이형,Glutamate (NMDA),Chromic Albic Alisol
+68,0,1,0,ISTP×O×F rh+ 동형,ISTP×O×F rh- 동형,composite fermion,caffeine
+68,0,3,1,ISTP×O×F rh+ 동형,ISTP×O×F rh+ 이형,composite fermion,Stagnic Petric Planosol
+68,1,2,1,ISTP×O×F rh- 동형,ISTP×O×F rh- 이형,caffeine,Glucocorticoid
+68,2,3,0,ISTP×O×F rh- 이형,ISTP×O×F rh+ 이형,Glucocorticoid,Stagnic Petric Planosol
+69,0,1,0,ISTJ×O×M rh+ 동형,ISTJ×O×M rh- 동형,rho-zero,CHESTNUT TANNIN
+69,0,3,1,ISTJ×O×M rh+ 동형,ISTJ×O×M rh+ 이형,rho-zero,Technic Petric Acrisol
+69,1,2,1,ISTJ×O×M rh- 동형,ISTJ×O×M rh- 이형,CHESTNUT TANNIN,Glucocorticoid
+69,2,3,0,ISTJ×O×M rh- 이형,ISTJ×O×M rh+ 이형,Glucocorticoid,Technic Petric Acrisol
+70,0,1,0,ESTJ×O×F rh+ 동형,ESTJ×O×F rh- 동형,원문 PDF에 별도 매핑 없음,slow cooking fava beans ghee galactomannan 고무 점성
+70,0,3,1,ESTJ×O×F rh+ 동형,ESTJ×O×F rh+ 이형,원문 PDF에 별도 매핑 없음,Mollic Chernozem (예멘 갈락토만난)
+70,1,2,1,ESTJ×O×F rh- 동형,ESTJ×O×F rh- 이형,slow cooking fava beans ghee galactomannan 고무 점성,Glucocorticoid
+70,2,3,0,ESTJ×O×F rh- 이형,ESTJ×O×F rh+ 이형,Glucocorticoid,Mollic Chernozem (예멘 갈락토만난)
+71,0,1,0,ESFP×O×M rh+ 동형,ESFP×O×M rh- 동형,Ds-meson,LYCOPENE 1-2 빨강
+71,0,3,1,ESFP×O×M rh+ 동형,ESFP×O×M rh+ 이형,Ds-meson,Stagnic Luvic Planosol
+71,1,2,1,ESFP×O×M rh- 동형,ESFP×O×M rh- 이형,LYCOPENE 1-2 빨강,Dopamine
+71,2,3,0,ESFP×O×M rh- 이형,ESFP×O×M rh+ 이형,Dopamine,Stagnic Luvic Planosol
+72,0,1,0,ISTJ×O×F rh+ 동형,ISTJ×O×F rh- 동형,-dislon,GENISTEIN
+72,0,3,1,ISTJ×O×F rh+ 동형,ISTJ×O×F rh+ 이형,-dislon,Thionic Luvic Technosol
+72,1,2,1,ISTJ×O×F rh- 동형,ISTJ×O×F rh- 이형,GENISTEIN,Dopamine (D1)
+72,2,3,0,ISTJ×O×F rh- 이형,ISTJ×O×F rh+ 이형,Dopamine (D1),Thionic Luvic Technosol
+73,0,1,0,ISFP×O×M rh+ 동형,ISFP×O×M rh- 동형,skyrmion,apigenidin
+73,0,3,1,ISFP×O×M rh+ 동형,ISFP×O×M rh+ 이형,skyrmion,Chromic Albic Histosol
+73,1,2,1,ISFP×O×M rh- 동형,ISFP×O×M rh- 이형,apigenidin,Progesterone (PR)
+73,2,3,0,ISFP×O×M rh- 이형,ISFP×O×M rh+ 이형,Progesterone (PR),Chromic Albic Histosol
+74,0,1,0,ESFP×O×F rh+ 동형,ESFP×O×F rh- 동형,charmonium,MALVIDIN
+74,0,3,1,ESFP×O×F rh+ 동형,ESFP×O×F rh+ 이형,charmonium,Stagnic Petric Vitrisol
+74,1,2,1,ESFP×O×F rh- 동형,ESFP×O×F rh- 이형,MALVIDIN,Glucocorticoid
+74,2,3,0,ESFP×O×F rh- 이형,ESFP×O×F rh+ 이형,Glucocorticoid,Stagnic Petric Vitrisol
+75,0,1,0,ESFJ×O×M rh+ 동형,ESFJ×O×M rh- 동형,electron quasiparticle,ORGENO LUTEOLIN
+75,0,3,1,ESFJ×O×M rh+ 동형,ESFJ×O×M rh+ 이형,electron quasiparticle,Cutanic Albic Regosol
+75,1,2,1,ESFJ×O×M rh- 동형,ESFJ×O×M rh- 이형,ORGENO LUTEOLIN,Dopamine (D2)
+75,2,3,0,ESFJ×O×M rh- 이형,ESFJ×O×M rh+ 이형,Dopamine (D2),Cutanic Albic Regosol
+76,0,1,0,ISFP×O×F rh+ 동형,ISFP×O×F rh- 동형,+bc meson,beta glucan
+76,0,3,1,ISFP×O×F rh+ 동형,ISFP×O×F rh+ 이형,+bc meson,Technic Cumulic Cryosol
+76,1,2,1,ISFP×O×F rh- 동형,ISFP×O×F rh- 이형,beta glucan,Glucocorticoid
+76,2,3,0,ISFP×O×F rh- 이형,ISFP×O×F rh+ 이형,Glucocorticoid,Technic Cumulic Cryosol
+77,0,1,0,ESFJ×O×F rh+ 동형,ESFJ×O×F rh- 동형,omega baryon (biexciton),"arabia einsteinium 1,8 cineole 치유되는 냄새"
+77,0,3,1,ESFJ×O×F rh+ 동형,ESFJ×O×F rh+ 이형,omega baryon (biexciton),Technic Luvic Anthrosol
+77,1,2,1,ESFJ×O×F rh- 동형,ESFJ×O×F rh- 이형,"arabia einsteinium 1,8 cineole 치유되는 냄새",Acetylcholine
+77,2,3,0,ESFJ×O×F rh- 이형,ESFJ×O×F rh+ 이형,Acetylcholine,Technic Luvic Anthrosol
+78,0,1,0,ISFJ×O×M rh+ 동형,ISFJ×O×M rh- 동형,J/psi meson; 'right d2 ... 공허',faso CIS PICEID PEANUT
+78,0,3,1,ISFJ×O×M rh+ 동형,ISFJ×O×M rh+ 이형,J/psi meson; 'right d2 ... 공허',Technic Cumulic Vitrisol
+78,1,2,1,ISFJ×O×M rh- 동형,ISFJ×O×M rh- 이형,faso CIS PICEID PEANUT,NO/sGC
+78,2,3,0,ISFJ×O×M rh- 이형,ISFJ×O×M rh+ 이형,NO/sGC,Technic Cumulic Vitrisol
+79,0,1,0,ISFJ×O×F rh+ 동형,ISFJ×O×F rh- 동형,omega baryon (surface transverse acoustic phonon),lysine
+79,0,3,1,ISFJ×O×F rh+ 동형,ISFJ×O×F rh+ 이형,omega baryon (surface transverse acoustic phonon),Technic Luvic Plinthosol
+79,1,2,1,ISFJ×O×F rh- 동형,ISFJ×O×F rh- 이형,lysine,Glucocorticoid
+79,2,3,0,ISFJ×O×F rh- 이형,ISFJ×O×F rh+ 이형,Glucocorticoid,Technic Luvic Plinthosol
+80,0,1,0,ENTP×B×M rh+ 동형,ENTP×B×M rh- 동형,원문 PDF에 별도 매핑 없음,LACTIC ACID
+80,0,3,1,ENTP×B×M rh+ 동형,ENTP×B×M rh+ 이형,원문 PDF에 별도 매핑 없음,Plaggic Anthrosol (몽골)
+80,1,2,1,ENTP×B×M rh- 동형,ENTP×B×M rh- 이형,LACTIC ACID,Glutamate (NMDA)
+80,2,3,0,ENTP×B×M rh- 이형,ENTP×B×M rh+ 이형,Glutamate (NMDA),Plaggic Anthrosol (몽골)
+81,0,1,0,INTP×B×M rh+ 동형,INTP×B×M rh- 동형,negative D meson,POTASSIUM CHLORIDE 좋은 소금 얼음 ㅑ
+81,0,3,1,INTP×B×M rh+ 동형,INTP×B×M rh+ 이형,negative D meson,Cutanic Luvic Umbrisol
+81,1,2,1,INTP×B×M rh- 동형,INTP×B×M rh- 이형,POTASSIUM CHLORIDE 좋은 소금 얼음 ㅑ,Glucocorticoid
+81,2,3,0,INTP×B×M rh- 이형,INTP×B×M rh+ 이형,Glucocorticoid,Cutanic Luvic Umbrisol
+82,0,1,0,ENTJ×B×M rh+ 동형,ENTJ×B×M rh- 동형,roton,cherry mushroom beet slow cooked cabbage buckwheat(ASCORBIC ACID)
+82,0,3,1,ENTJ×B×M rh+ 동형,ENTJ×B×M rh+ 이형,roton,Cutanic Petric Luvisol
+82,1,2,1,ENTJ×B×M rh- 동형,ENTJ×B×M rh- 이형,cherry mushroom beet slow cooked cabbage buckwheat(ASCORBIC ACID),Dopamine (D2)
+82,2,3,0,ENTJ×B×M rh- 이형,ENTJ×B×M rh+ 이형,Dopamine (D2),Cutanic Petric Luvisol
+83,0,1,0,INTJ×B×M rh+ 동형,INTJ×B×M rh- 동형,gluon,CAPSANTHIN
+83,0,3,1,INTJ×B×M rh+ 동형,INTJ×B×M rh+ 이형,gluon,Hypercalcic Albic Calcisol
+83,1,2,1,INTJ×B×M rh- 동형,INTJ×B×M rh- 이형,CAPSANTHIN,Substance P (NK1R)
+83,2,3,0,INTJ×B×M rh- 이형,INTJ×B×M rh+ 이형,Substance P (NK1R),Hypercalcic Albic Calcisol
+84,0,1,0,ENTP×B×F rh+ 동형,ENTP×B×F rh- 동형,electron plasmaron,orthophosphate 무기산 뒤에서 누가 따라오는 느낌
+84,0,3,1,ENTP×B×F rh+ 동형,ENTP×B×F rh+ 이형,electron plasmaron,Cutanic Luvic Lixisol
+84,1,2,1,ENTP×B×F rh- 동형,ENTP×B×F rh- 이형,orthophosphate 무기산 뒤에서 누가 따라오는 느낌,mu-Opioid (MOR)
+84,2,3,0,ENTP×B×F rh- 이형,ENTP×B×F rh+ 이형,mu-Opioid (MOR),Cutanic Luvic Lixisol
+85,0,1,0,ENFP×B×M rh+ 동형,ENFP×B×M rh- 동형,eta-prime meson,curcumin glucuronide
+85,0,3,1,ENFP×B×M rh+ 동형,ENFP×B×M rh+ 이형,eta-prime meson,Cutanic Cumulic Podzol
+85,1,2,1,ENFP×B×M rh- 동형,ENFP×B×M rh- 이형,curcumin glucuronide,Glucocorticoid
+85,2,3,0,ENFP×B×M rh- 이형,ENFP×B×M rh+ 이형,Glucocorticoid,Cutanic Cumulic Podzol
+86,0,1,0,INTP×B×F rh+ 동형,INTP×B×F rh- 동형,cascade hyperon (exciton-polariton),SPINACH LINOLEIC ACID AND ALPHA LINOLEIC ACID buoyancyo
+86,0,3,1,INTP×B×F rh+ 동형,INTP×B×F rh+ 이형,cascade hyperon (exciton-polariton),Technic Cumulic Anthrosol
+86,1,2,1,INTP×B×F rh- 동형,INTP×B×F rh- 이형,SPINACH LINOLEIC ACID AND ALPHA LINOLEIC ACID buoyancyo,Androgen (AR)
+86,2,3,0,INTP×B×F rh- 이형,INTP×B×F rh+ 이형,Androgen (AR),Technic Cumulic Anthrosol
+87,0,1,0,INFP×B×M rh+ 동형,INFP×B×M rh- 동형,negative pion,cucurbitacin Ru glucoside오른손등셋째 사랑right love
+87,0,3,1,INFP×B×M rh+ 동형,INFP×B×M rh+ 이형,negative pion,Chromic Luvic Alisol
+87,1,2,1,INFP×B×M rh- 동형,INFP×B×M rh- 이형,cucurbitacin Ru glucoside오른손등셋째 사랑right love,Dopamine (D5)
+87,2,3,0,INFP×B×M rh- 이형,INFP×B×M rh+ 이형,Dopamine (D5),Chromic Luvic Alisol
+88,0,1,0,ENTJ×B×F rh+ 동형,ENTJ×B×F rh- 동형,Bc+ meson,fructans 왼고추 눈사이로몰림 브릿팝 파랑 왼 단 독
+88,0,3,1,ENTJ×B×F rh+ 동형,ENTJ×B×F rh+ 이형,Bc+ meson,Technic Luvic Vertisol
+88,1,2,1,ENTJ×B×F rh- 동형,ENTJ×B×F rh- 이형,fructans 왼고추 눈사이로몰림 브릿팝 파랑 왼 단 독,Glucocorticoid
+88,2,3,0,ENTJ×B×F rh- 이형,ENTJ×B×F rh+ 이형,Glucocorticoid,Technic Luvic Vertisol
+89,0,1,0,INTJ×B×F rh+ 동형,INTJ×B×F rh- 동형,top quark,NARINGIN
+89,0,3,1,INTJ×B×F rh+ 동형,INTJ×B×F rh+ 이형,top quark,Technic Albic Vertisol
+89,1,2,1,INTJ×B×F rh- 동형,INTJ×B×F rh- 이형,NARINGIN,Dopamine (D2)
+89,2,3,0,INTJ×B×F rh- 이형,INTJ×B×F rh+ 이형,Dopamine (D2),Technic Albic Vertisol
+90,0,1,0,ENFJ×B×M rh+ 동형,ENFJ×B×M rh- 동형,gamma photon,cardamom and fermented herring PETUNIDINE
+90,0,3,1,ENFJ×B×M rh+ 동형,ENFJ×B×M rh+ 이형,gamma photon,Chromic Cumulic Histosol
+90,1,2,1,ENFJ×B×M rh- 동형,ENFJ×B×M rh- 이형,cardamom and fermented herring PETUNIDINE,Glucocorticoid
+90,2,3,0,ENFJ×B×M rh- 이형,ENFJ×B×M rh+ 이형,Glucocorticoid,Chromic Cumulic Histosol
+91,0,1,0,ENFP×B×F rh+ 동형,ENFP×B×F rh- 동형,surface longitudinal acoustic phonon,L THEANINE Cr
+91,0,3,1,ENFP×B×F rh+ 동형,ENFP×B×F rh+ 이형,surface longitudinal acoustic phonon,Ferric Petric Cambisol
+91,1,2,1,ENFP×B×F rh- 동형,ENFP×B×F rh- 이형,L THEANINE Cr,CCK (CCK1/CCK2)
+91,2,3,0,ENFP×B×F rh- 이형,ENFP×B×F rh+ 이형,CCK (CCK1/CCK2),Ferric Petric Cambisol
+92,0,1,0,INFJ×B×M rh+ 동형,INFJ×B×M rh- 동형,Spinon,amylose
+92,0,3,1,INFJ×B×M rh+ 동형,INFJ×B×M rh+ 이형,Spinon,Chromic Luvic Kastanozem
+92,1,2,1,INFJ×B×M rh- 동형,INFJ×B×M rh- 이형,amylose,Glucocorticoid
+92,2,3,0,INFJ×B×M rh- 이형,INFJ×B×M rh+ 이형,Glucocorticoid,Chromic Luvic Kastanozem
+93,0,1,0,INFP×B×F rh+ 동형,INFP×B×F rh- 동형,-kaon,korokke starch gelatinisation maillard JAPANESE sotolon
+93,0,3,1,INFP×B×F rh+ 동형,INFP×B×F rh+ 이형,-kaon,Technic Luvic Retisol
+93,1,2,1,INFP×B×F rh- 동형,INFP×B×F rh- 이형,korokke starch gelatinisation maillard JAPANESE sotolon,Glutamate (NMDA)
+93,2,3,0,INFP×B×F rh- 이형,INFP×B×F rh+ 이형,Glutamate (NMDA),Technic Luvic Retisol
+94,0,1,0,ESTP×B×M rh+ 동형,ESTP×B×M rh- 동형,Majorana fermion,neodymium majorana fermion methionine
+94,0,3,1,ESTP×B×M rh+ 동형,ESTP×B×M rh+ 이형,Majorana fermion,Cutanic Cumulic Phaeozem
+94,1,2,1,ESTP×B×M rh- 동형,ESTP×B×M rh- 이형,neodymium majorana fermion methionine,Dopamine (D2)
+94,2,3,0,ESTP×B×M rh- 이형,ESTP×B×M rh+ 이형,Dopamine (D2),Cutanic Cumulic Phaeozem
+95,0,1,0,ENFJ×B×F rh+ 동형,ENFJ×B×F rh- 동형,gravitational wave analogue (bulk transverse acoustic phonon),lysozyme glucose K 맑은 역방향 숨가쁨
+95,0,3,1,ENFJ×B×F rh+ 동형,ENFJ×B×F rh+ 이형,gravitational wave analogue (bulk transverse acoustic phonon),Sodic Albic Luvisol
+95,1,2,1,ENFJ×B×F rh- 동형,ENFJ×B×F rh- 이형,lysozyme glucose K 맑은 역방향 숨가쁨,Glutamate (NMDA)
+95,2,3,0,ENFJ×B×F rh- 이형,ENFJ×B×F rh+ 이형,Glutamate (NMDA),Sodic Albic Luvisol
+96,0,1,0,ISTP×B×M rh+ 동형,ISTP×B×M rh- 동형,B boson,BETA CAROTENe 전율 자기장
+96,0,3,1,ISTP×B×M rh+ 동형,ISTP×B×M rh+ 이형,B boson,Mollic Solonchak
+96,1,2,1,ISTP×B×M rh- 동형,ISTP×B×M rh- 이형,BETA CAROTENe 전율 자기장,Glutamate (AMPA)
+96,2,3,0,ISTP×B×M rh- 이형,ISTP×B×M rh+ 이형,Glutamate (AMPA),Mollic Solonchak
+97,0,1,0,INFJ×B×F rh+ 동형,INFJ×B×F rh- 동형,positron,sucrose 황 고마움
+97,0,3,1,INFJ×B×F rh+ 동형,INFJ×B×F rh+ 이형,positron,Thionic Albic Technosol
+97,1,2,1,INFJ×B×F rh- 동형,INFJ×B×F rh- 이형,sucrose 황 고마움,Cannabinoid (CB1)
+97,2,3,0,INFJ×B×F rh- 이형,INFJ×B×F rh+ 이형,Cannabinoid (CB1),Thionic Albic Technosol
+98,0,1,0,ESTJ×B×M rh+ 동형,ESTJ×B×M rh- 동형,중성자,heme
+98,0,3,1,ESTJ×B×M rh+ 동형,ESTJ×B×M rh+ 이형,중성자,Salic Albic Cambisol
+98,1,2,1,ESTJ×B×M rh- 동형,ESTJ×B×M rh- 이형,heme,Glutamate (NMDA)
+98,2,3,0,ESTJ×B×M rh- 이형,ESTJ×B×M rh+ 이형,Glutamate (NMDA),Salic Albic Cambisol
+99,0,1,0,ESTP×B×F rh+ 동형,ESTP×B×F rh- 동형,helical Dirac fermion,allyl isocyanateH1 D2 antagonist. 건전한 자기만족 뒷목 trim big man으로 big woman
+99,0,3,1,ESTP×B×F rh+ 동형,ESTP×B×F rh+ 이형,helical Dirac fermion,Luvic Solonetz
+99,1,2,1,ESTP×B×F rh- 동형,ESTP×B×F rh- 이형,allyl isocyanateH1 D2 antagonist. 건전한 자기만족 뒷목 trim big man으로 big woman,Androgen (AR)
+99,2,3,0,ESTP×B×F rh- 이형,ESTP×B×F rh+ 이형,Androgen (AR),Luvic Solonetz
+100,0,1,0,ISTP×B×F rh+ 동형,ISTP×B×F rh- 동형,strange neutral B meson,citral
+100,0,3,1,ISTP×B×F rh+ 동형,ISTP×B×F rh+ 이형,strange neutral B meson,Chromic Luvic Fluvisol
+100,1,2,1,ISTP×B×F rh- 동형,ISTP×B×F rh- 이형,citral,Glucocorticoid
+100,2,3,0,ISTP×B×F rh- 이형,ISTP×B×F rh+ 이형,Glucocorticoid,Chromic Luvic Fluvisol
+101,0,1,0,ISTJ×B×M rh+ 동형,ISTJ×B×M rh- 동형,K-short meson,ppp melanin dark
+101,0,3,1,ISTJ×B×M rh+ 동형,ISTJ×B×M rh+ 이형,K-short meson,Salic Petric Umbrisol
+101,1,2,1,ISTJ×B×M rh- 동형,ISTJ×B×M rh- 이형,ppp melanin dark,Glutamate (AMPA)
+101,2,3,0,ISTJ×B×M rh- 이형,ISTJ×B×M rh+ 이형,Glutamate (AMPA),Salic Petric Umbrisol
+102,0,1,0,ESTJ×B×F rh+ 동형,ESTJ×B×F rh- 동형,exciton polariton,DELPHINIDINE
+102,0,3,1,ESTJ×B×F rh+ 동형,ESTJ×B×F rh+ 이형,exciton polariton,Chromic Vertisol
+102,1,2,1,ESTJ×B×F rh- 동형,ESTJ×B×F rh- 이형,DELPHINIDINE,Glucocorticoid
+102,2,3,0,ESTJ×B×F rh- 이형,ESTJ×B×F rh+ 이형,Glucocorticoid,Chromic Vertisol
+103,0,1,0,ESFP×B×M rh+ 동형,ESFP×B×M rh- 동형,tau,PHYTIC ACID
+103,0,3,1,ESFP×B×M rh+ 동형,ESFP×B×M rh+ 이형,tau,Calcaric Albic Anthrosol
+103,1,2,1,ESFP×B×M rh- 동형,ESFP×B×M rh- 이형,PHYTIC ACID,mu-Opioid (MOR)
+103,2,3,0,ESFP×B×M rh- 이형,ESFP×B×M rh+ 이형,mu-Opioid (MOR),Calcaric Albic Anthrosol
+104,0,1,0,ISTJ×B×F rh+ 동형,ISTJ×B×F rh- 동형,charm quark (surface longitudinal optical phonon),CUMIN
+104,0,3,1,ISTJ×B×F rh+ 동형,ISTJ×B×F rh+ 이형,charm quark (surface longitudinal optical phonon),Stagnic Albic Vitrisol
+104,1,2,1,ISTJ×B×F rh- 동형,ISTJ×B×F rh- 이형,CUMIN,A-Muscle (Acetylcholine)
+104,2,3,0,ISTJ×B×F rh- 이형,ISTJ×B×F rh+ 이형,A-Muscle (Acetylcholine),Stagnic Albic Vitrisol
+105,0,1,0,ISFP×B×M rh+ 동형,ISFP×B×M rh- 동형,Bs-zero meson,trimethylpyrazine
+105,0,3,1,ISFP×B×M rh+ 동형,ISFP×B×M rh+ 이형,Bs-zero meson,Technic Cumulic Vertisol
+105,1,2,1,ISFP×B×M rh- 동형,ISFP×B×M rh- 이형,trimethylpyrazine,Oxytocin (OXTR)
+105,2,3,0,ISFP×B×M rh- 이형,ISFP×B×M rh+ 이형,Oxytocin (OXTR),Technic Cumulic Vertisol
+106,0,1,0,ESFP×B×F rh+ 동형,ESFP×B×F rh- 동형,surface transverse optical phonon,CYANIDINE GLUCOSIDE
+106,0,3,1,ESFP×B×F rh+ 동형,ESFP×B×F rh+ 이형,surface transverse optical phonon,Chromic Cumulic Technosol
+106,1,2,1,ESFP×B×F rh- 동형,ESFP×B×F rh- 이형,CYANIDINE GLUCOSIDE,Dopamine (D2)
+106,2,3,0,ESFP×B×F rh- 이형,ESFP×B×F rh+ 이형,Dopamine (D2),Chromic Cumulic Technosol
+107,0,1,0,ESFJ×B×M rh+ 동형,ESFJ×B×M rh- 동형,원문 PDF에 별도 매핑 없음,cholesterol
+107,0,3,1,ESFJ×B×M rh+ 동형,ESFJ×B×M rh+ 이형,원문 PDF에 별도 매핑 없음,Colluvic Calcisol 5슬롯 (카자흐 콜레스테롤)
+107,1,2,1,ESFJ×B×M rh- 동형,ESFJ×B×M rh- 이형,cholesterol,Thyroid hormone
+107,2,3,0,ESFJ×B×M rh- 이형,ESFJ×B×M rh+ 이형,Thyroid hormone,Colluvic Calcisol 5슬롯 (카자흐 콜레스테롤)
+108,0,1,0,ISFP×B×F rh+ 동형,ISFP×B×F rh- 동형,-rho,curium -rho dopamine
+108,0,3,1,ISFP×B×F rh+ 동형,ISFP×B×F rh+ 이형,-rho,Technic Cumulic Retisol
+108,1,2,1,ISFP×B×F rh- 동형,ISFP×B×F rh- 이형,curium -rho dopamine,Glucocorticoid
+108,2,3,0,ISFP×B×F rh- 이형,ISFP×B×F rh+ 이형,Glucocorticoid,Technic Cumulic Retisol
+109,0,1,0,ESFJ×B×F rh+ 동형,ESFJ×B×F rh- 동형,magnon (bulk transverse optical phonon),rutin ( alpha tocopherol)
+109,0,3,1,ESFJ×B×F rh+ 동형,ESFJ×B×F rh+ 이형,magnon (bulk transverse optical phonon),Oxyaquic Petric Podzol
+109,1,2,1,ESFJ×B×F rh- 동형,ESFJ×B×F rh- 이형,rutin ( alpha tocopherol),Glucocorticoid
+109,2,3,0,ESFJ×B×F rh- 이형,ESFJ×B×F rh+ 이형,Glucocorticoid,Oxyaquic Petric Podzol
+110,0,1,0,ISFJ×B×M rh+ 동형,ISFJ×B×M rh- 동형,B+ meson,LECITHIN 안에서 막을친다
+110,0,3,1,ISFJ×B×M rh+ 동형,ISFJ×B×M rh+ 이형,B+ meson,Stagnic Cumulic Durisol
+110,1,2,1,ISFJ×B×M rh- 동형,ISFJ×B×M rh- 이형,LECITHIN 안에서 막을친다,Progesterone (PR)
+110,2,3,0,ISFJ×B×M rh- 이형,ISFJ×B×M rh+ 이형,Progesterone (PR),Stagnic Cumulic Durisol
+111,0,1,0,ISFJ×B×F rh+ 동형,ISFJ×B×F rh- 동형,positive D meson,"boiled or mashed potatoes, turnips kaempferol"
+111,0,3,1,ISFJ×B×F rh+ 동형,ISFJ×B×F rh+ 이형,positive D meson,Chromic Cumulic Umbrisol
+111,1,2,1,ISFJ×B×F rh- 동형,ISFJ×B×F rh- 이형,"boiled or mashed potatoes, turnips kaempferol",Glucocorticoid
+111,2,3,0,ISFJ×B×F rh- 이형,ISFJ×B×F rh+ 이형,Glucocorticoid,Chromic Cumulic Umbrisol
+112,0,1,0,ISTP×AB×M rh+ 동형,ISTP×AB×M rh- 동형,dropleton,linalool
+112,0,3,1,ISTP×AB×M rh+ 동형,ISTP×AB×M rh+ 이형,dropleton,Technic Luvic Calcisol
+112,1,2,1,ISTP×AB×M rh- 동형,ISTP×AB×M rh- 이형,linalool,Glucocorticoid
+112,2,3,0,ISTP×AB×M rh- 이형,ISTP×AB×M rh+ 이형,Glucocorticoid,Technic Luvic Calcisol
+113,0,1,0,INFJ×AB×F rh+ 동형,INFJ×AB×F rh- 동형,Dirac electron,cinnamaldehyde
+113,0,3,1,INFJ×AB×F rh+ 동형,INFJ×AB×F rh+ 이형,Dirac electron,Technic Cumulic Solonetz
+113,1,2,1,INFJ×AB×F rh- 동형,INFJ×AB×F rh- 이형,cinnamaldehyde,Glucocorticoid
+113,2,3,0,INFJ×AB×F rh- 이형,INFJ×AB×F rh+ 이형,Glucocorticoid,Technic Cumulic Solonetz
+114,0,1,0,ESTP×AB×F rh+ 동형,ESTP×AB×F rh- 동형,eta meson,QUERCETIN
+114,0,3,1,ESTP×AB×F rh+ 동형,ESTP×AB×F rh+ 이형,eta meson,Cutanic Luvic Podzol
+114,1,2,1,ESTP×AB×F rh- 동형,ESTP×AB×F rh- 이형,QUERCETIN,Dopamine (D2)
+114,2,3,0,ESTP×AB×F rh- 이형,ESTP×AB×F rh+ 이형,Dopamine (D2),Cutanic Luvic Podzol
+115,0,1,0,ESTJ×AB×M rh+ 동형,ESTJ×AB×M rh- 동형,intersubband polariton,amylopectin
+115,0,3,1,ESTJ×AB×M rh+ 동형,ESTJ×AB×M rh+ 이형,intersubband polariton,Brunic Petric Arenosol
+115,1,2,1,ESTJ×AB×M rh- 동형,ESTJ×AB×M rh- 이형,amylopectin,Dopamine (D5)
+115,2,3,0,ESTJ×AB×M rh- 이형,ESTJ×AB×M rh+ 이형,Dopamine (D5),Brunic Petric Arenosol
+116,0,1,0,ISTP×AB×F rh+ 동형,ISTP×AB×F rh- 동형,plexciton,citric acid
+116,0,3,1,ISTP×AB×F rh+ 동형,ISTP×AB×F rh+ 이형,plexciton,Cumulic Regosol
+116,1,2,1,ISTP×AB×F rh- 동형,ISTP×AB×F rh- 이형,citric acid,Cannabinoid (CB1)
+116,2,3,0,ISTP×AB×F rh- 이형,ISTP×AB×F rh+ 이형,Cannabinoid (CB1),Cumulic Regosol
+117,0,1,0,ISTJ×AB×M rh+ 동형,ISTJ×AB×M rh- 동형,electron hole,DHA
+117,0,3,1,ISTJ×AB×M rh+ 동형,ISTJ×AB×M rh+ 이형,electron hole,Technic Luvic Gleysol
+117,1,2,1,ISTJ×AB×M rh- 동형,ISTJ×AB×M rh- 이형,DHA,Glucocorticoid
+117,2,3,0,ISTJ×AB×M rh- 이형,ISTJ×AB×M rh+ 이형,Glucocorticoid,Technic Luvic Gleysol
+118,0,1,0,ESTJ×AB×F rh+ 동형,ESTJ×AB×F rh- 동형,axion,cyanidin 3laminaribioside orcyanidin 3 sophorosid5 glucoside
+118,0,3,1,ESTJ×AB×F rh+ 동형,ESTJ×AB×F rh+ 이형,axion,Salic Albic Podzol
+118,1,2,1,ESTJ×AB×F rh- 동형,ESTJ×AB×F rh- 이형,cyanidin 3laminaribioside orcyanidin 3 sophorosid5 glucoside,Glutamate (NMDA)
+118,2,3,0,ESTJ×AB×F rh- 이형,ESTJ×AB×F rh+ 이형,Glutamate (NMDA),Salic Albic Podzol
+119,0,1,0,ESFP×AB×M rh+ 동형,ESFP×AB×M rh- 동형,plasmariton (랩2),peonidin rutinoside
+119,0,3,1,ESFP×AB×M rh+ 동형,ESFP×AB×M rh+ 이형,plasmariton (랩2),Chromic Cumulic Arenosol
+119,1,2,1,ESFP×AB×M rh- 동형,ESFP×AB×M rh- 이형,peonidin rutinoside,CCK (CCK1/CCK2)
+119,2,3,0,ESFP×AB×M rh- 이형,ESFP×AB×M rh+ 이형,CCK (CCK1/CCK2),Chromic Cumulic Arenosol
+120,0,1,0,ISTJ×AB×F rh+ 동형,ISTJ×AB×F rh- 동형,Orbiton,nitrous oxide
+120,0,3,1,ISTJ×AB×F rh+ 동형,ISTJ×AB×F rh+ 이형,Orbiton,Chromic Cumulic Kastanozem
+120,1,2,1,ISTJ×AB×F rh- 동형,ISTJ×AB×F rh- 이형,nitrous oxide,Glucocorticoid
+120,2,3,0,ISTJ×AB×F rh- 이형,ISTJ×AB×F rh+ 이형,Glucocorticoid,Chromic Cumulic Kastanozem
+121,0,1,0,ISFP×AB×M rh+ 동형,ISFP×AB×M rh- 동형,trion,HERRING EPA
+121,0,3,1,ISFP×AB×M rh+ 동형,ISFP×AB×M rh+ 이형,trion,Salic Petric Gleysol
+121,1,2,1,ISFP×AB×M rh- 동형,ISFP×AB×M rh- 이형,HERRING EPA,Cannabinoid (CB1)
+121,2,3,0,ISFP×AB×M rh- 이형,ISFP×AB×M rh+ 이형,Cannabinoid (CB1),Salic Petric Gleysol
+122,0,1,0,ESFP×AB×F rh+ 동형,ESFP×AB×F rh- 동형,oscillon,lanka piperine
+122,0,3,1,ESFP×AB×F rh+ 동형,ESFP×AB×F rh+ 이형,oscillon,Brunic Petric Histosol
+122,1,2,1,ESFP×AB×F rh- 동형,ESFP×AB×F rh- 이형,lanka piperine,Estrogen (ERα/ERβ)
+122,2,3,0,ESFP×AB×F rh- 이형,ESFP×AB×F rh+ 이형,Estrogen (ERα/ERβ),Brunic Petric Histosol
+123,0,1,0,ESFJ×AB×M rh+ 동형,ESFJ×AB×M rh- 동형,원문 PDF에 별도 매핑 없음,sulfo? clay
+123,0,3,1,ESFJ×AB×M rh+ 동형,ESFJ×AB×M rh+ 이형,원문 PDF에 별도 매핑 없음,Hydric Technosol (호주 O₂)
+123,1,2,1,ESFJ×AB×M rh- 동형,ESFJ×AB×M rh- 이형,sulfo? clay,Glucocorticoid
+123,2,3,0,ESFJ×AB×M rh- 이형,ESFJ×AB×M rh+ 이형,Glucocorticoid,Hydric Technosol (호주 O₂)
+124,0,1,0,ISFP×AB×F rh+ 동형,ISFP×AB×F rh- 동형,rho+,crocin
+124,0,3,1,ISFP×AB×F rh+ 동형,ISFP×AB×F rh+ 이형,rho+,Technic Cumulic Acrisol
+124,1,2,1,ISFP×AB×F rh- 동형,ISFP×AB×F rh- 이형,crocin,Glucocorticoid
+124,2,3,0,ISFP×AB×F rh- 이형,ISFP×AB×F rh+ 이형,Glucocorticoid,Technic Cumulic Acrisol
+125,0,1,0,ESFJ×AB×F rh+ 동형,ESFJ×AB×F rh- 동형,cooper pair,SORGHUM galacturonic acid/rhamnose/galactose
+125,0,3,1,ESFJ×AB×F rh+ 동형,ESFJ×AB×F rh+ 이형,cooper pair,Chromic Cumulic Luvisol
+125,1,2,1,ESFJ×AB×F rh- 동형,ESFJ×AB×F rh- 이형,SORGHUM galacturonic acid/rhamnose/galactose,mu-Opioid (MOR)
+125,2,3,0,ESFJ×AB×F rh- 이형,ESFJ×AB×F rh+ 이형,mu-Opioid (MOR),Chromic Cumulic Luvisol
+126,0,1,0,ISFJ×AB×M rh+ 동형,ISFJ×AB×M rh- 동형,magnetic monopole in spin ice,potassium carbonate pi 전자구름 뭉게 rhenium
+126,0,3,1,ISFJ×AB×M rh+ 동형,ISFJ×AB×M rh+ 이형,magnetic monopole in spin ice,Chromic Cumulic Fluvisol
+126,1,2,1,ISFJ×AB×M rh- 동형,ISFJ×AB×M rh- 이형,potassium carbonate pi 전자구름 뭉게 rhenium,Progesterone (PR)
+126,2,3,0,ISFJ×AB×M rh- 이형,ISFJ×AB×M rh+ 이형,Progesterone (PR),Chromic Cumulic Fluvisol
+127,0,1,0,ISFJ×AB×F rh+ 동형,ISFJ×AB×F rh- 동형,antiprotonium,capsaicin
+127,0,3,1,ISFJ×AB×F rh+ 동형,ISFJ×AB×F rh+ 이형,antiprotonium,Oxyaquic Petric Leptosol
+127,1,2,1,ISFJ×AB×F rh- 동형,ISFJ×AB×F rh- 이형,capsaicin,Acetylcholine (nAChR)
+127,2,3,0,ISFJ×AB×F rh- 이형,ISFJ×AB×F rh+ 이형,Acetylcholine (nAChR),Oxyaquic Petric Leptosol
