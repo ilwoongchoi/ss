@@ -597,6 +597,25 @@ L.1의 계열 규칙 원문(분자별 배정)은 문서에 없고 개수만 등�
 
 **다음 계산(L.5 OH 규칙의 분자별 적용)을 위한 검증 포인트**: 재유도된 페놀·테르펜 83칸 안에는 O-배당체가 약 12개 있다(glucoside 10·43·79·86·88·107, piceid 43·61·79 등). L.5 기록의 페놀·테르펜 중립은 3칸뿐이다. 배당체=중립 규칙과 배당체 12개가 양립하지 않으므로, OH 적용 시 배당체 처리가 원본과 다를 수 있다. 이 갈림길이 L.5 재현의 첫 확인 대상이다.
 
+### L.13 현 정본 분자에 대한 구획 배정 (2027-01-02, 등록 규칙 전수 적용)
+
+L.2~L.5의 원본 배정은 v4 시대 분자를 기준으로 해서 현 정본(K22_MASTER_FULL_128.csv)과 회원이 다르다(L.12 정정 참조). 등록된 규칙을 현 128분자에 다시 적용했다. 규칙: O-배당체 → 중립. 아글리콘 OH ≥ 4 → 좌(선형 수소결합 사슬), 2~3 → 중립, ≤ 1 → 우(소수·분지). 지질: 포화·스테롤·인지질·비타민E → 좌, 불포화 지방산 → 중립. 탄수화물 비배당체와 산은 규칙이 미등록(L.4)이라 미정.
+
+**배정표 (128/128):**
+
+- 중립 28: 배당체 15(10·20·31·43·55·61·79·86·88·90·107·110·119·120·125, rutin·crocin 포함) + 불포화 지방산 5(2·36·87·118·122) + OH 2~3 8(74 apigenidin 3 · 40 apigenin 3 · 32 naringenin 3 · 73 genistein 3 · 52 hydroxytyrosol 2 · 28 astaxanthin 2 · 47 betalain 2 · 27 betanin 2)
+- 좌 17: 지질 4(48 tocotrienol · 57 lauric · 108 cholesterol · 111 lecithin) + OH ≥ 4 13(21 theaflavin · 22·60 proanthocyanidin · 39 catechin · 17 epicatechin · 62 ellagitannin · 70 chestnut tannin · 75 malvidin 4 · 91 petunidine 5 · 103 delphinidine 6 · 115 quercetin 5 · 112 kaempferol 4 · 76 luteolin 4)
+- 우 40: OH ≤ 1 40(1·106 pyrazine, 6 theobromine, 69 caffeine, 9 vanillin, 23 guaiacol, 63 pinene, 67 limonene·oleocanthal, 78 cineole, 101 citral, 113 linalool, 105 cumin, 123 piperine, 114 cinnamaldehyde, 56 estragole, 65 eugenol, 128 capsaicin, 18 dihydrocapsaicin, 94 sotolon, 33 ester, 100 isocyanate, 24 HCN, 34 lotaustralin, 16 I3C, 37 berberine, 19 garlic, 25 taurine, 84 capsanthin, 30·97 carotene, 72 lycopene, 92 theanine, 14 sesquiterpene lactone, 7 sesame lignan, 4·5·13·46·80·95 아미노산·콜린)
+- 미정 43: heme(99) · melanin(102) · sulfo clay(124) + 탄수화물 비배당체 16(3·11·38·49·58·64·66·68·71·77·89·93·96·98·116·126) + 산 16(8·12·26·35·41·42·44·45·50·53·81·83·85·104·117·127) + 기타 7(82 KCl · 121 N₂O · 109 dopamine · 59 gibberellin 복합 · 54 ovalbumin · 51 phaseolin · 29 cobalamin)
+
+**L.11 투영 재계산 (새 라벨 기준):**
+
+- 경로 내 쌍(미정 제외) 10쌍 중 일치 7: TRPV1(18·128 우·우) · 탄닌(22·70 좌·좌) · 베타라인(27·47 중립·중립) · 안토시아닌 배당체(107·119·120 중립×3) 전부 동질. 플라본(40 중립 · 76 좌)과 안토시아닌 phase II(74 중립 · 75·103 좌)만 혼합.
+- 진입점 내 쌍 37쌍 중 일치 23 (원소 규칙 라벨의 19/36보다 상승): CYP 산화 우 5·중립 1(일치 10/15), 접합 좌 3·중립 3(일치 6/15), CYP·접합 우×3(3/3), UGT·COMT 좌×2(1/1), 가수분해·접합 중립×3(3/3).
+- 허브 투영: CYP 산화 = 우 우세(5/6), 접합 = 좌·중립 균형(3·3). 화학 라벨이 원소 라벨보다 대사경로 구조를 더 잘 담는다.
+
+**요약**: 좌 17 · 중립 28 · 우 40 · 미정 43. 미정 43은 값이 없어서가 아니라 규칙이 미등록인 것이다(탄수화물 비배당체 배향 규칙, 산 사슬 길이 규칙). 이 두 규칙이 등록되는 순간 미정 43은 0이 된다. 규칙 자체는 L.4가 이미 예고한 남은 일이다.
+
 ## M. 파일 정본 대장 (전 문서 읽고 확정)
 
 전 문서 786,829자를 한 번에 읽고 확정했다. 대상: `ALL_DOCS_MERGED.md` 429,320자(36문서) + `root_docs.md` 236,515자(11문서) + `k22_docs.md` 192,804자(26문서).
