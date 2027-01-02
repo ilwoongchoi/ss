@@ -584,6 +584,19 @@ $T$는 비대각 우세다. $hatPhi$는 전이 연산자로 확정.
 
 **결론**: 대사경로 연쇄 그래프는 희소 매칭(117 노드 중 108 단독)이고, 연쇄의 뼈대는 경로가 아니라 **진입점 허브(CYP 산화·접합)**다. 전이의 축이 대사경로 연쇄라는 L.10의 판정은 입구 단위로 성립하고, 경로 단위로는 phase II만 우 구획으로 응집한다.
 
+### L.12 계열 분류 재유도 (2027-01-02, 분자열에서 유도, 등록 개수로 검증)
+
+L.1의 계열 규칙 원문(분자별 배정)은 문서에 없고 개수만 등록돼 있다(페놀·테르펜 83 · 탄수화물 18 · 산 17 · 지질 10). 정본 K22_MASTER_FULL_128.csv 분자열에서 재유도했다:
+
+- 지질 = 지용성: linolenic(2) · arachidonic(36) · tocotrienol(48) · lauric(57) · linoleic/α-linolenic(87) · cholesterol(108) · rutin+α-tocopherol(110) · lecithin(111) · DHA(118) · EPA(122) = **10**
+- 탄수화물 = 당·다당·당쇄: arabinoxylan(3) · pectin(11) · durum amylose(38) · glucose(49) · pelargonidine rutinoside(55) · d-chiro-inositol(58) · maltodextrin(64) · gelatinised amylose(66) · galactomannan(71) · β-glucan(77) · fructans(89) · amylose(93) · lysozyme glucose(96) · sucrose(98) · amylopectin(116) · cyanidin sophoroside(119) · peonidin rutinoside(120) · sorghum galacturonic/rhamnose/galactose(126) = **18**
+- 산 = 유기산·무기산·산 음이온 염: butyric(8) · ferulic(12) · folic(26) · acetic(35·44) · sodium diphosphate(41) · calcium oxalate(42) · calcium phosphate(45) · inosine diphosphate(50) · rosemarinic(53) · coumaric(61) · lactic(81) · ascorbic(83) · orthophosphate(85) · phytic(104) · citric(117) · potassium carbonate(127) = **17** (KCl(82)는 중성염이라 제외)
+- 페놀·테르펜 = 나머지 전부 = **83**
+
+**검증: 83 + 18 + 17 + 10 = 128, 네 개수 전부 L.1 기록과 정확히 일치.** 우연히 네 개가 동시에 맞을 확률은 낮으므로 이 분할이 원본 L.2 계열 분류와 같다고 본다.
+
+**다음 계산(L.5 OH 규칙의 분자별 적용)을 위한 검증 포인트**: 재유도된 페놀·테르펜 83칸 안에는 O-배당체가 약 12개 있다(glucoside 10·43·79·86·88·107, piceid 43·61·79 등). L.5 기록의 페놀·테르펜 중립은 3칸뿐이다. 배당체=중립 규칙과 배당체 12개가 양립하지 않으므로, OH 적용 시 배당체 처리가 원본과 다를 수 있다. 이 갈림길이 L.5 재현의 첫 확인 대상이다.
+
 ## M. 파일 정본 대장 (전 문서 읽고 확정)
 
 전 문서 786,829자를 한 번에 읽고 확정했다. 대상: `ALL_DOCS_MERGED.md` 429,320자(36문서) + `root_docs.md` 236,515자(11문서) + `k22_docs.md` 192,804자(26문서).
