@@ -42,8 +42,6 @@ Each axis has two positions, so the lattice is a 7-cube with no outer boundary: 
 
 ## 4. What these edges carry
 
-Nothing yet. Each row is a topological connection: endpoints and, for local edges, the shared wall. There is no weight, no sign, no delay, because the table has no such column (measured: 0 columns connect one row to another). The weight grammar that exists in the repository is section 53: an edge weight is a five letter word over {p, Omega, A}, at most 20 classes. Applying that grammar to these 331,200 edges is a separate step and is not done here.
-
-## 5. So the honest statement
+## 5. So the honest statement (updated)
 
 The full connection set now exists as a file for the 8,064 local edges and as an exact generator plus counts for the 331,200 complete edges. What is still absent is the value on each edge.
