@@ -2877,6 +2877,8 @@ $3\times3\times2=18$ 상태, 5비트 중 18 사용(56%). 나머지 14는 미정.
 | 막2 안의 산 | butyric | alpha lactic albumin | lactic acid |
 | 막3 바깥 | linoleic | linoleic | alpha linolenic |
 
+**막3 후속 검증 (2027-01-02, 전수): 세 기름 1:1 구획 배정 기각.** 세 기름은 표에서 두 칸이다. linoleic과 alpha linolenic은 슬롯 87의 같은 분자칸(SPINACH 행, 16:07, israeli, Technic Cumulic Anthrosol)에 공존하고, linolenic만 슬롯 2(00:11, latvia, N(7), photon, Humic Albic Arenosol)에 단독이다. 세 기름을 vagus·좌·우에 1:1로 나누면 슬롯 87 하나가 두 구획으로 쪼개지므로 1:1:1 배정은 표와 충돌한다. 표가 지지하는 배정은 위 등록대로: linoleic이 중립(vagus)과 좌신체를 함께 막고, alpha linolenic이 우신체를 막는다(두 기름이 세 구획을 덮는다). linolenic(슬롯 2)은 00:11 저장 블록에 있어 막3 바깥(16:07 채움공간 블록)의 자리가 아니다. 매개 사영(§36.4① 토양 기준)으로는 슬롯 87·2 어느 쪽도 점토·caco3·podzol이 아니므로 구획 배정의 근거는 분자칸 구조뿐이다. "밖에서 막는" 성격은 셋 다 필수지방산(섭취 전용)이라 등록값과 일치한다. 등급: 자기표 전수 검증.
+
 ### 38.3 이동 (22~25행)
 
 | 상태 | 중립 | 좌신체 | 우신체 |
